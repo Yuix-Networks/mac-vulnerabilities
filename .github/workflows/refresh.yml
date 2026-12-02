@@ -1,0 +1,80 @@
+name: Daily refresh
+
+# Rebuild the current and previous month from the vendors' advisories. Vendors publish on any day,
+# and they edit advisories for a while after (late CVE IDs), so both months are read again daily.
+on:
+  schedule:
+    - cron: "30 5 * * *"
+  workflow_dispatch:
+    inputs:
+      since:
+        description: "YYYY-MM to rebuild from (default: last month)"
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Test
+        run: |
+          pip install pytest
+          pytest -q
+
+      - name: Build
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          before=$(( $(wc -l < data/vulnerabilities.csv) - 1 ))
+          echo "BEFORE=$before" >> "$GITHUB_ENV"
+          python tools/build.py ${{ inputs.since }} 2>&1 | tee /tmp/build.log
+          exit ${PIPESTATUS[0]}
+
+      - name: Sanity-check the result
+        # Nobody reviews this commit. Vendors add fixes, they rarely remove them: a build that loses
+        # more than 2% of the rows means a parser broke on a changed page, not a real change.
+        run: |
+          after=$(( $(wc -l < data/vulnerabilities.csv) - 1 ))
+          echo "rows: $BEFORE -> $after"
+          if [ "$after" -lt $(( BEFORE * 98 / 100 )) ]; then
+            echo "Lost more than 2% of the rows. Not committing."
+            exit 1
+          fi
+
+      - name: Commit
+        run: |
+          if git diff --quiet -- data/monthly data/vulnerabilities.csv; then
+            echo "No new or changed fixes." | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          {
+            echo "data: refresh from the vendors' advisories"
+            echo
+            cat /tmp/build.log
+          } > /tmp/commit-message
+          git commit -F /tmp/commit-message
+          git push
+
+      - name: Report
+        if: always()
+        run: |
+          {
+            echo '## Build log'
+            echo '```'
+            cat /tmp/build.log 2>/dev/null || echo '(no log)'
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"

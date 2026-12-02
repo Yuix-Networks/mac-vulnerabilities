@@ -1,0 +1,73 @@
+date,product,vendor,id,severity,exploited,fixed_in,advisory,title,url
+2024-11-26,Thunderbird,Mozilla,CVE-2024-11708,low,,133,MFSA 2024-67,Data race with PlaybackParams,https://www.mozilla.org/en-US/security/advisories/mfsa2024-67/
+2024-11-26,Thunderbird,Mozilla,CVE-2024-11706,low,,133,MFSA 2024-67,Null Pointer Dereference in PKCS#12 Utility,https://www.mozilla.org/en-US/security/advisories/mfsa2024-67/
+2024-11-26,Thunderbird,Mozilla,CVE-2024-11705,low,,133,MFSA 2024-67,Null Pointer Dereference in NSC_DeriveKey,https://www.mozilla.org/en-US/security/advisories/mfsa2024-67/
+2024-11-26,Thunderbird,Mozilla,CVE-2024-11704,low,,133,MFSA 2024-67,Potential Double-Free Vulnerability in PKCS#7 Decryption Handling,https://www.mozilla.org/en-US/security/advisories/mfsa2024-67/
+2024-11-26,Thunderbird,Mozilla,CVE-2024-11702,medium,,133,MFSA 2024-67,Inadequate Clipboard Protection in Private Browsing Mode on Android,https://www.mozilla.org/en-US/security/advisories/mfsa2024-67/
+2024-11-26,Thunderbird,Mozilla,CVE-2024-11701,medium,,133,MFSA 2024-67,Misleading Address Bar State During Navigation Interruption,https://www.mozilla.org/en-US/security/advisories/mfsa2024-67/
+2024-11-26,Thunderbird,Mozilla,CVE-2024-11700,medium,,133,MFSA 2024-67,Potential Tapjacking Exploit for Intent Confirmation on Android,https://www.mozilla.org/en-US/security/advisories/mfsa2024-67/
+2024-11-26,Thunderbird,Mozilla,CVE-2024-11699,high,,133,MFSA 2024-67,"Memory safety bugs fixed in Firefox 133, Thunderbird 133, Firefox ESR 128.5, and Thunderbird 128.5",https://www.mozilla.org/en-US/security/advisories/mfsa2024-67/
+2024-11-26,Thunderbird,Mozilla,CVE-2024-11698,low,,133,MFSA 2024-67,Fullscreen Lock-Up When Modal Dialog Interrupts Transition on macOS,https://www.mozilla.org/en-US/security/advisories/mfsa2024-67/
+2024-11-26,Thunderbird,Mozilla,CVE-2024-11697,low,,133,MFSA 2024-67,Improper Keypress Handling in Executable File Confirmation Dialog,https://www.mozilla.org/en-US/security/advisories/mfsa2024-67/
+2024-11-26,Thunderbird,Mozilla,CVE-2024-11696,medium,,133,MFSA 2024-67,Unhandled Exception in Add-on Signature Verification,https://www.mozilla.org/en-US/security/advisories/mfsa2024-67/
+2024-11-26,Thunderbird,Mozilla,CVE-2024-11695,medium,,133,MFSA 2024-67,URL Bar Spoofing via Manipulated Punycode and Whitespace Characters,https://www.mozilla.org/en-US/security/advisories/mfsa2024-67/
+2024-11-26,Thunderbird,Mozilla,CVE-2024-11694,medium,,133,MFSA 2024-67,CSP Bypass and XSS Exposure via Web Compatibility Shims,https://www.mozilla.org/en-US/security/advisories/mfsa2024-67/
+2024-11-26,Thunderbird,Mozilla,CVE-2024-11693,medium,,133,MFSA 2024-67,Download Protections were bypassed by .library-ms files on Windows,https://www.mozilla.org/en-US/security/advisories/mfsa2024-67/
+2024-11-26,Thunderbird,Mozilla,CVE-2024-11692,medium,,133,MFSA 2024-67,Select list elements could be shown over another site,https://www.mozilla.org/en-US/security/advisories/mfsa2024-67/
+2024-11-26,Thunderbird,Mozilla,CVE-2024-11691,high,,133,MFSA 2024-67,Out-of-bounds write in Apple GPU drivers via WebGL,https://www.mozilla.org/en-US/security/advisories/mfsa2024-67/
+2024-11-26,Thunderbird,Mozilla,CVE-2024-11699,high,,128.5,MFSA 2024-68,"Memory safety bugs fixed in Firefox 133, Thunderbird 133, Firefox ESR 128.5, and Thunderbird 128.5",https://www.mozilla.org/en-US/security/advisories/mfsa2024-68/
+2024-11-26,Thunderbird,Mozilla,CVE-2024-11698,low,,128.5,MFSA 2024-68,Fullscreen Lock-Up When Modal Dialog Interrupts Transition on macOS,https://www.mozilla.org/en-US/security/advisories/mfsa2024-68/
+2024-11-26,Thunderbird,Mozilla,CVE-2024-11697,low,,128.5,MFSA 2024-68,Improper Keypress Handling in Executable File Confirmation Dialog,https://www.mozilla.org/en-US/security/advisories/mfsa2024-68/
+2024-11-26,Thunderbird,Mozilla,CVE-2024-11696,medium,,128.5,MFSA 2024-68,Unhandled Exception in Add-on Signature Verification,https://www.mozilla.org/en-US/security/advisories/mfsa2024-68/
+2024-11-26,Thunderbird,Mozilla,CVE-2024-11695,medium,,128.5,MFSA 2024-68,URL Bar Spoofing via Manipulated Punycode and Whitespace Characters,https://www.mozilla.org/en-US/security/advisories/mfsa2024-68/
+2024-11-26,Thunderbird,Mozilla,CVE-2024-11694,medium,,128.5,MFSA 2024-68,CSP Bypass and XSS Exposure via Web Compatibility Shims,https://www.mozilla.org/en-US/security/advisories/mfsa2024-68/
+2024-11-26,Thunderbird,Mozilla,CVE-2024-11693,medium,,128.5,MFSA 2024-68,Download Protections were bypassed by .library-ms files on Windows,https://www.mozilla.org/en-US/security/advisories/mfsa2024-68/
+2024-11-26,Thunderbird,Mozilla,CVE-2024-11692,medium,,128.5,MFSA 2024-68,Select list elements could be shown over another site,https://www.mozilla.org/en-US/security/advisories/mfsa2024-68/
+2024-11-26,Thunderbird,Mozilla,CVE-2024-11691,high,,128.5,MFSA 2024-68,Out-of-bounds write in Apple GPU drivers via WebGL,https://www.mozilla.org/en-US/security/advisories/mfsa2024-68/
+2024-11-26,Firefox ESR,Mozilla,CVE-2024-11699,high,,128.5,MFSA 2024-64,"Memory safety bugs fixed in Firefox 133, Firefox ESR 128.5, and Thunderbird 128.5",https://www.mozilla.org/en-US/security/advisories/mfsa2024-64/
+2024-11-26,Firefox ESR,Mozilla,CVE-2024-11698,low,,128.5,MFSA 2024-64,Fullscreen Lock-Up When Modal Dialog Interrupts Transition on macOS,https://www.mozilla.org/en-US/security/advisories/mfsa2024-64/
+2024-11-26,Firefox ESR,Mozilla,CVE-2024-11697,low,,128.5,MFSA 2024-64,Improper Keypress Handling in Executable File Confirmation Dialog,https://www.mozilla.org/en-US/security/advisories/mfsa2024-64/
+2024-11-26,Firefox ESR,Mozilla,CVE-2024-11696,medium,,128.5,MFSA 2024-64,Unhandled Exception in Add-on Signature Verification,https://www.mozilla.org/en-US/security/advisories/mfsa2024-64/
+2024-11-26,Firefox ESR,Mozilla,CVE-2024-11695,medium,,128.5,MFSA 2024-64,URL Bar Spoofing via Manipulated Punycode and Whitespace Characters,https://www.mozilla.org/en-US/security/advisories/mfsa2024-64/
+2024-11-26,Firefox ESR,Mozilla,CVE-2024-11694,medium,,128.5,MFSA 2024-64,CSP Bypass and XSS Exposure via Web Compatibility Shims,https://www.mozilla.org/en-US/security/advisories/mfsa2024-64/
+2024-11-26,Firefox ESR,Mozilla,CVE-2024-11693,medium,,128.5,MFSA 2024-64,Download Protections were bypassed by .library-ms files on Windows,https://www.mozilla.org/en-US/security/advisories/mfsa2024-64/
+2024-11-26,Firefox ESR,Mozilla,CVE-2024-11692,medium,,128.5,MFSA 2024-64,Select list elements could be shown over another site,https://www.mozilla.org/en-US/security/advisories/mfsa2024-64/
+2024-11-26,Firefox ESR,Mozilla,CVE-2024-11691,high,,128.5,MFSA 2024-64,Out-of-bounds write in Apple GPU drivers via WebGL,https://www.mozilla.org/en-US/security/advisories/mfsa2024-64/
+2024-11-26,Firefox ESR,Mozilla,CVE-2024-11694,medium,,115.18,MFSA 2024-65,CSP Bypass and XSS Exposure via Web Compatibility Shims,https://www.mozilla.org/en-US/security/advisories/mfsa2024-65/
+2024-11-26,Firefox ESR,Mozilla,CVE-2024-11691,high,,115.18,MFSA 2024-65,Out-of-bounds write in Apple GPU drivers via WebGL,https://www.mozilla.org/en-US/security/advisories/mfsa2024-65/
+2024-11-26,Firefox,Mozilla,CVE-2024-11708,low,,133,MFSA 2024-63,Data race with PlaybackParams,https://www.mozilla.org/en-US/security/advisories/mfsa2024-63/
+2024-11-26,Firefox,Mozilla,CVE-2024-11706,low,,133,MFSA 2024-63,Null Pointer Dereference in PKCS#12 Utility,https://www.mozilla.org/en-US/security/advisories/mfsa2024-63/
+2024-11-26,Firefox,Mozilla,CVE-2024-11705,low,,133,MFSA 2024-63,Null Pointer Dereference in NSC_DeriveKey,https://www.mozilla.org/en-US/security/advisories/mfsa2024-63/
+2024-11-26,Firefox,Mozilla,CVE-2024-11704,low,,133,MFSA 2024-63,Potential Double-Free Vulnerability in PKCS#7 Decryption Handling,https://www.mozilla.org/en-US/security/advisories/mfsa2024-63/
+2024-11-26,Firefox,Mozilla,CVE-2024-11703,medium,,133,MFSA 2024-63,Password access without authentication via PIN bypass on Android,https://www.mozilla.org/en-US/security/advisories/mfsa2024-63/
+2024-11-26,Firefox,Mozilla,CVE-2024-11702,medium,,133,MFSA 2024-63,Inadequate Clipboard Protection in Private Browsing Mode on Android,https://www.mozilla.org/en-US/security/advisories/mfsa2024-63/
+2024-11-26,Firefox,Mozilla,CVE-2024-11701,medium,,133,MFSA 2024-63,Misleading Address Bar State During Navigation Interruption,https://www.mozilla.org/en-US/security/advisories/mfsa2024-63/
+2024-11-26,Firefox,Mozilla,CVE-2024-11700,medium,,133,MFSA 2024-63,Potential Tapjacking Exploit for Intent Confirmation on Android,https://www.mozilla.org/en-US/security/advisories/mfsa2024-63/
+2024-11-26,Firefox,Mozilla,CVE-2024-11699,high,,133,MFSA 2024-63,"Memory safety bugs fixed in Firefox 133, Firefox ESR 128.5, and Thunderbird 128.5",https://www.mozilla.org/en-US/security/advisories/mfsa2024-63/
+2024-11-26,Firefox,Mozilla,CVE-2024-11698,low,,133,MFSA 2024-63,Fullscreen Lock-Up When Modal Dialog Interrupts Transition on macOS,https://www.mozilla.org/en-US/security/advisories/mfsa2024-63/
+2024-11-26,Firefox,Mozilla,CVE-2024-11697,low,,133,MFSA 2024-63,Improper Keypress Handling in Executable File Confirmation Dialog,https://www.mozilla.org/en-US/security/advisories/mfsa2024-63/
+2024-11-26,Firefox,Mozilla,CVE-2024-11696,medium,,133,MFSA 2024-63,Unhandled Exception in Add-on Signature Verification,https://www.mozilla.org/en-US/security/advisories/mfsa2024-63/
+2024-11-26,Firefox,Mozilla,CVE-2024-11695,medium,,133,MFSA 2024-63,URL Bar Spoofing via Manipulated Punycode and Whitespace Characters,https://www.mozilla.org/en-US/security/advisories/mfsa2024-63/
+2024-11-26,Firefox,Mozilla,CVE-2024-11694,medium,,133,MFSA 2024-63,CSP Bypass and XSS Exposure via Web Compatibility Shims,https://www.mozilla.org/en-US/security/advisories/mfsa2024-63/
+2024-11-26,Firefox,Mozilla,CVE-2024-11693,medium,,133,MFSA 2024-63,Download Protections were bypassed by .library-ms files on Windows,https://www.mozilla.org/en-US/security/advisories/mfsa2024-63/
+2024-11-26,Firefox,Mozilla,CVE-2024-11692,medium,,133,MFSA 2024-63,Select list elements could be shown over another site,https://www.mozilla.org/en-US/security/advisories/mfsa2024-63/
+2024-11-26,Firefox,Mozilla,CVE-2024-11691,high,,133,MFSA 2024-63,Out-of-bounds write in Apple GPU drivers via WebGL,https://www.mozilla.org/en-US/security/advisories/mfsa2024-63/
+2024-11-25,Joplin,Joplin,CVE-2024-53268,high,,3.0.3,GHSA-pc5v-xp44-5mgv,Lack of validation on openExternal allows XSS,https://github.com/laurent22/joplin/security/advisories/GHSA-pc5v-xp44-5mgv
+2024-11-19,macOS,Apple,CVE-2024-44309,,,Sequoia 15.1.1,macOS Sequoia 15.1.1,WebKit: Processing maliciously crafted web content may lead to a cross site scripting attack. Apple is aware of a report that this issue may have been actively exploited on Intel-based Mac systems.,https://support.apple.com/en-us/121753
+2024-11-19,macOS,Apple,CVE-2024-44308,,,Sequoia 15.1.1,macOS Sequoia 15.1.1,JavaScriptCore: Processing maliciously crafted web content may lead to arbitrary code execution. Apple is aware of a report that this issue may have been actively exploited on Intel-based Mac systems.,https://support.apple.com/en-us/121753
+2024-11-19,Safari,Apple,CVE-2024-44309,,,18.1.1,Safari 18.1.1,WebKit: Processing maliciously crafted web content may lead to a cross site scripting attack. Apple is aware of a report that this issue may have been actively exploited on Intel-based Mac systems.,https://support.apple.com/en-us/121756
+2024-11-19,Safari,Apple,CVE-2024-44308,,,18.1.1,Safari 18.1.1,JavaScriptCore: Processing maliciously crafted web content may lead to arbitrary code execution. Apple is aware of a report that this issue may have been actively exploited on Intel-based Mac systems.,https://support.apple.com/en-us/121756
+2024-11-19,Google Chrome,Google,CVE-2024-11395,high,,131.0.6778.85,Chrome 131.0.6778.85,Type Confusion in V8,https://chromereleases.googleblog.com/2024/11/stable-channel-update-for-desktop_19.html
+2024-11-14,Joplin,Joplin,CVE-2024-49362,high,,3.1,GHSA-hff8-hjwv-j9q7,XSS on <a> Link in markdown preview,https://github.com/laurent22/joplin/security/advisories/GHSA-hff8-hjwv-j9q7
+2024-11-12,Thunderbird,Mozilla,CVE-2024-11159,high,,132.0.1,MFSA 2024-62,Potential disclosure of plaintext in OpenPGP encrypted message,https://www.mozilla.org/en-US/security/advisories/mfsa2024-62/
+2024-11-12,Thunderbird,Mozilla,CVE-2024-11159,high,,128.4.3,MFSA 2024-61,Potential disclosure of plaintext in OpenPGP encrypted message,https://www.mozilla.org/en-US/security/advisories/mfsa2024-61/
+2024-11-12,Google Chrome,Google,CVE-2024-11117,low,,131.0.6778.69,Chrome 131.0.6778.69,Inappropriate implementation in FileSystem,https://chromereleases.googleblog.com/2024/11/stable-channel-update-for-desktop_12.html
+2024-11-12,Google Chrome,Google,CVE-2024-11116,medium,,131.0.6778.69,Chrome 131.0.6778.69,Inappropriate implementation in Paint,https://chromereleases.googleblog.com/2024/11/stable-channel-update-for-desktop_12.html
+2024-11-12,Google Chrome,Google,CVE-2024-11115,medium,,131.0.6778.69,Chrome 131.0.6778.69,Insufficient policy enforcement in Navigation,https://chromereleases.googleblog.com/2024/11/stable-channel-update-for-desktop_12.html
+2024-11-12,Google Chrome,Google,CVE-2024-11114,medium,,131.0.6778.69,Chrome 131.0.6778.69,Inappropriate implementation in Views,https://chromereleases.googleblog.com/2024/11/stable-channel-update-for-desktop_12.html
+2024-11-12,Google Chrome,Google,CVE-2024-11113,medium,,131.0.6778.69,Chrome 131.0.6778.69,Use after free in Accessibility,https://chromereleases.googleblog.com/2024/11/stable-channel-update-for-desktop_12.html
+2024-11-12,Google Chrome,Google,CVE-2024-11112,medium,,131.0.6778.69,Chrome 131.0.6778.69,Use after free in Media,https://chromereleases.googleblog.com/2024/11/stable-channel-update-for-desktop_12.html
+2024-11-12,Google Chrome,Google,CVE-2024-11111,medium,,131.0.6778.69,Chrome 131.0.6778.69,Inappropriate implementation in Autofill,https://chromereleases.googleblog.com/2024/11/stable-channel-update-for-desktop_12.html
+2024-11-12,Google Chrome,Google,CVE-2024-11110,high,,131.0.6778.69,Chrome 131.0.6778.69,Inappropriate implementation in Blink,https://chromereleases.googleblog.com/2024/11/stable-channel-update-for-desktop_12.html
+2024-11-05,Google Chrome,Google,CVE-2024-10827,high,,130.0.6723.116,Chrome 130.0.6723.116,Use after free in Serial,https://chromereleases.googleblog.com/2024/11/stable-channel-update-for-desktop.html
+2024-11-05,Google Chrome,Google,CVE-2024-10826,high,,130.0.6723.116,Chrome 130.0.6723.116,Use after free in Family Experiences,https://chromereleases.googleblog.com/2024/11/stable-channel-update-for-desktop.html

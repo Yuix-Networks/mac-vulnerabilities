@@ -1,0 +1,24 @@
+# Rendered by GitHub as a "Cite this repository" button.
+cff-version: 1.2.0
+title: "Mac vulnerabilities: every security fix in macOS and popular Mac apps, from the vendors' advisories"
+message: "If you use this dataset, please cite it and link to the vendors' advisories it is built from."
+type: dataset
+authors:
+  - name: Yuix Networks Inc
+    website: "https://yuix.org"
+repository-code: "https://github.com/Yuix-Networks/mac-vulnerabilities"
+url: "https://www.tidymymac.com/security-report/"
+abstract: >-
+  One row per security fix (CVE, or the vendor's advisory ID when there is no CVE) per fixed
+  release of macOS, Safari, Xcode, Google Chrome, Firefox, Firefox ESR, Thunderbird, Visual Studio
+  Code, Zed, KeePassXC, Joplin and VLC, since January 2024, with the vendor's severity rating and
+  whether the vendor said the hole was exploited before the fix. Rebuilt daily from Apple's,
+  Google's, Mozilla's, GitHub's and VideoLAN's own security advisories.
+keywords:
+  - macOS
+  - vulnerabilities
+  - CVE
+  - security advisories
+  - zero-day
+  - open data
+license: CC-BY-4.0

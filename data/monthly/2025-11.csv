@@ -1,0 +1,310 @@
+date,product,vendor,id,severity,exploited,fixed_in,advisory,title,url
+2025-11-17,Google Chrome,Google,CVE-2025-13224,high,,142.0.7444.176,Chrome 142.0.7444.176,Type Confusion in V8,https://chromereleases.googleblog.com/2025/11/stable-channel-update-for-desktop_17.html
+2025-11-17,Google Chrome,Google,CVE-2025-13223,high,yes,142.0.7444.176,Chrome 142.0.7444.176,Type Confusion in V8,https://chromereleases.googleblog.com/2025/11/stable-channel-update-for-desktop_17.html
+2025-11-13,Thunderbird,Mozilla,CVE-2025-13027,high,,145,MFSA 2025-90,Memory safety bugs fixed in Firefox 145 and Thunderbird 145,https://www.mozilla.org/en-US/security/advisories/mfsa2025-90/
+2025-11-13,Thunderbird,Mozilla,CVE-2025-13026,high,,145,MFSA 2025-90,Sandbox escape due to incorrect boundary conditions in the Graphics: WebGPU component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-90/
+2025-11-13,Thunderbird,Mozilla,CVE-2025-13025,high,,145,MFSA 2025-90,Incorrect boundary conditions in the Graphics: WebGPU component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-90/
+2025-11-13,Thunderbird,Mozilla,CVE-2025-13024,high,,145,MFSA 2025-90,JIT miscompilation in the JavaScript Engine: JIT component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-90/
+2025-11-13,Thunderbird,Mozilla,CVE-2025-13023,high,,145,MFSA 2025-90,Sandbox escape due to incorrect boundary conditions in the Graphics: WebGPU component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-90/
+2025-11-13,Thunderbird,Mozilla,CVE-2025-13022,high,,145,MFSA 2025-90,Incorrect boundary conditions in the Graphics: WebGPU component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-90/
+2025-11-13,Thunderbird,Mozilla,CVE-2025-13021,high,,145,MFSA 2025-90,Incorrect boundary conditions in the Graphics: WebGPU component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-90/
+2025-11-13,Thunderbird,Mozilla,CVE-2025-13020,medium,,145,MFSA 2025-90,Use-after-free in the WebRTC: Audio/Video component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-90/
+2025-11-13,Thunderbird,Mozilla,CVE-2025-13019,medium,,145,MFSA 2025-90,Same-origin policy bypass in the DOM: Workers component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-90/
+2025-11-13,Thunderbird,Mozilla,CVE-2025-13018,medium,,145,MFSA 2025-90,Mitigation bypass in the DOM: Security component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-90/
+2025-11-13,Thunderbird,Mozilla,CVE-2025-13017,medium,,145,MFSA 2025-90,Same-origin policy bypass in the DOM: Notifications component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-90/
+2025-11-13,Thunderbird,Mozilla,CVE-2025-13016,high,,145,MFSA 2025-90,Incorrect boundary conditions in the JavaScript: WebAssembly component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-90/
+2025-11-13,Thunderbird,Mozilla,CVE-2025-13014,medium,,145,MFSA 2025-90,Use-after-free in the Audio/Video component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-90/
+2025-11-13,Thunderbird,Mozilla,CVE-2025-13013,medium,,145,MFSA 2025-90,Mitigation bypass in the DOM: Core & HTML component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-90/
+2025-11-13,Thunderbird,Mozilla,CVE-2025-13012,high,,145,MFSA 2025-90,Race condition in the Graphics component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-90/
+2025-11-12,Thunderbird,Mozilla,CVE-2025-13020,medium,,140.5,MFSA 2025-91,Use-after-free in the WebRTC: Audio/Video component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-91/
+2025-11-12,Thunderbird,Mozilla,CVE-2025-13019,medium,,140.5,MFSA 2025-91,Same-origin policy bypass in the DOM: Workers component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-91/
+2025-11-12,Thunderbird,Mozilla,CVE-2025-13018,medium,,140.5,MFSA 2025-91,Mitigation bypass in the DOM: Security component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-91/
+2025-11-12,Thunderbird,Mozilla,CVE-2025-13017,medium,,140.5,MFSA 2025-91,Same-origin policy bypass in the DOM: Notifications component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-91/
+2025-11-12,Thunderbird,Mozilla,CVE-2025-13016,high,,140.5,MFSA 2025-91,Incorrect boundary conditions in the JavaScript: WebAssembly component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-91/
+2025-11-12,Thunderbird,Mozilla,CVE-2025-13014,medium,,140.5,MFSA 2025-91,Use-after-free in the Audio/Video component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-91/
+2025-11-12,Thunderbird,Mozilla,CVE-2025-13013,medium,,140.5,MFSA 2025-91,Mitigation bypass in the DOM: Core & HTML component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-91/
+2025-11-12,Thunderbird,Mozilla,CVE-2025-13012,high,,140.5,MFSA 2025-91,Race condition in the Graphics component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-91/
+2025-11-11,Google Chrome,Google,CVE-2025-13042,high,,142.0.7444.162,Chrome 142.0.7444.162,Inappropriate implementation in V8,https://chromereleases.googleblog.com/2025/11/stable-channel-update-for-desktop_11.html
+2025-11-11,Firefox ESR,Mozilla,CVE-2025-13020,medium,,140.5,MFSA 2025-88,Use-after-free in the WebRTC: Audio/Video component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-88/
+2025-11-11,Firefox ESR,Mozilla,CVE-2025-13019,medium,,140.5,MFSA 2025-88,Same-origin policy bypass in the DOM: Workers component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-88/
+2025-11-11,Firefox ESR,Mozilla,CVE-2025-13018,medium,,140.5,MFSA 2025-88,Mitigation bypass in the DOM: Security component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-88/
+2025-11-11,Firefox ESR,Mozilla,CVE-2025-13017,medium,,140.5,MFSA 2025-88,Same-origin policy bypass in the DOM: Notifications component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-88/
+2025-11-11,Firefox ESR,Mozilla,CVE-2025-13016,high,,140.5,MFSA 2025-88,Incorrect boundary conditions in the JavaScript: WebAssembly component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-88/
+2025-11-11,Firefox ESR,Mozilla,CVE-2025-13015,low,,140.5,MFSA 2025-88,Spoofing issue in Firefox,https://www.mozilla.org/en-US/security/advisories/mfsa2025-88/
+2025-11-11,Firefox ESR,Mozilla,CVE-2025-13014,medium,,140.5,MFSA 2025-88,Use-after-free in the Audio/Video component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-88/
+2025-11-11,Firefox ESR,Mozilla,CVE-2025-13013,medium,,140.5,MFSA 2025-88,Mitigation bypass in the DOM: Core & HTML component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-88/
+2025-11-11,Firefox ESR,Mozilla,CVE-2025-13012,high,,140.5,MFSA 2025-88,Race condition in the Graphics component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-88/
+2025-11-11,Firefox ESR,Mozilla,CVE-2025-13015,low,,115.30,MFSA 2025-89,Spoofing issue in Firefox,https://www.mozilla.org/en-US/security/advisories/mfsa2025-89/
+2025-11-11,Firefox ESR,Mozilla,CVE-2025-13014,medium,,115.30,MFSA 2025-89,Use-after-free in the Audio/Video component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-89/
+2025-11-11,Firefox ESR,Mozilla,CVE-2025-13013,medium,,115.30,MFSA 2025-89,Mitigation bypass in the DOM: Core & HTML component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-89/
+2025-11-11,Firefox ESR,Mozilla,CVE-2025-13012,high,,115.30,MFSA 2025-89,Race condition in the Graphics component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-89/
+2025-11-11,Firefox,Mozilla,CVE-2025-13027,high,,145,MFSA 2025-87,Memory safety bugs fixed in Firefox 145 and Thunderbird 145,https://www.mozilla.org/en-US/security/advisories/mfsa2025-87/
+2025-11-11,Firefox,Mozilla,CVE-2025-13026,high,,145,MFSA 2025-87,Sandbox escape due to incorrect boundary conditions in the Graphics: WebGPU component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-87/
+2025-11-11,Firefox,Mozilla,CVE-2025-13025,high,,145,MFSA 2025-87,Incorrect boundary conditions in the Graphics: WebGPU component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-87/
+2025-11-11,Firefox,Mozilla,CVE-2025-13024,high,,145,MFSA 2025-87,JIT miscompilation in the JavaScript Engine: JIT component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-87/
+2025-11-11,Firefox,Mozilla,CVE-2025-13023,high,,145,MFSA 2025-87,Sandbox escape due to incorrect boundary conditions in the Graphics: WebGPU component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-87/
+2025-11-11,Firefox,Mozilla,CVE-2025-13022,high,,145,MFSA 2025-87,Incorrect boundary conditions in the Graphics: WebGPU component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-87/
+2025-11-11,Firefox,Mozilla,CVE-2025-13021,high,,145,MFSA 2025-87,Incorrect boundary conditions in the Graphics: WebGPU component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-87/
+2025-11-11,Firefox,Mozilla,CVE-2025-13020,medium,,145,MFSA 2025-87,Use-after-free in the WebRTC: Audio/Video component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-87/
+2025-11-11,Firefox,Mozilla,CVE-2025-13019,medium,,145,MFSA 2025-87,Same-origin policy bypass in the DOM: Workers component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-87/
+2025-11-11,Firefox,Mozilla,CVE-2025-13018,medium,,145,MFSA 2025-87,Mitigation bypass in the DOM: Security component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-87/
+2025-11-11,Firefox,Mozilla,CVE-2025-13017,medium,,145,MFSA 2025-87,Same-origin policy bypass in the DOM: Notifications component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-87/
+2025-11-11,Firefox,Mozilla,CVE-2025-13016,high,,145,MFSA 2025-87,Incorrect boundary conditions in the JavaScript: WebAssembly component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-87/
+2025-11-11,Firefox,Mozilla,CVE-2025-13015,low,,145,MFSA 2025-87,Spoofing issue in Firefox,https://www.mozilla.org/en-US/security/advisories/mfsa2025-87/
+2025-11-11,Firefox,Mozilla,CVE-2025-13014,medium,,145,MFSA 2025-87,Use-after-free in the Audio/Video component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-87/
+2025-11-11,Firefox,Mozilla,CVE-2025-13013,medium,,145,MFSA 2025-87,Mitigation bypass in the DOM: Core & HTML component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-87/
+2025-11-11,Firefox,Mozilla,CVE-2025-13012,high,,145,MFSA 2025-87,Race condition in the Graphics component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-87/
+2025-11-05,Google Chrome,Google,CVE-2025-12729,medium,,142.0.7444.134,Chrome 142.0.7444.134,Inappropriate implementation in Omnibox,https://chromereleases.googleblog.com/2025/11/stable-channel-update-for-desktop.html
+2025-11-05,Google Chrome,Google,CVE-2025-12728,medium,,142.0.7444.134,Chrome 142.0.7444.134,Inappropriate implementation in Omnibox,https://chromereleases.googleblog.com/2025/11/stable-channel-update-for-desktop.html
+2025-11-05,Google Chrome,Google,CVE-2025-12727,high,,142.0.7444.134,Chrome 142.0.7444.134,Inappropriate implementation in V8,https://chromereleases.googleblog.com/2025/11/stable-channel-update-for-desktop.html
+2025-11-05,Google Chrome,Google,CVE-2025-12726,high,,142.0.7444.134,Chrome 142.0.7444.134,Inappropriate implementation in Views,https://chromereleases.googleblog.com/2025/11/stable-channel-update-for-desktop.html
+2025-11-05,Google Chrome,Google,CVE-2025-12725,high,,142.0.7444.134,Chrome 142.0.7444.134,Out of bounds write in WebGPU,https://chromereleases.googleblog.com/2025/11/stable-channel-update-for-desktop.html
+2025-11-03,macOS,Apple,CVE-2025-6442,,,Tahoe 26.1,macOS Tahoe 26.1,Ruby: Multiple issues in ruby,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-53906,,,Tahoe 26.1,macOS Tahoe 26.1,Vim: A path handling issue was addressed with improved validation,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-46316,,,Tahoe 26.1,macOS Tahoe 26.1,QuickLook: Processing a maliciously crafted Pages document may result in unexpected termination or disclosure of process memory,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-46315,,,Tahoe 26.1,macOS Tahoe 26.1,Disk Images: An app may be able to access protected user data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-46313,,,Tahoe 26.1,macOS Tahoe 26.1,App Store: An app may be able to access sensitive user data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43520,,,Tahoe 26.1,macOS Tahoe 26.1,Kernel: A malicious application may be able to cause unexpected system termination or write kernel memory,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43510,,,Tahoe 26.1,macOS Tahoe 26.1,Kernel: A malicious application may cause unexpected changes in memory shared between processes,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43508,,,Tahoe 26.1,macOS Tahoe 26.1,Phone: An app may be able to access sensitive user data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43507,,,Tahoe 26.1,macOS Tahoe 26.1,Find My: An app may be able to fingerprint the user,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43506,,,Tahoe 26.1,macOS Tahoe 26.1,Networking: iCloud Private Relay may not activate when more than one user is logged in at the same time,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43503,,,Tahoe 26.1,macOS Tahoe 26.1,Safari: Visiting a malicious website may lead to user interface spoofing,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43502,,,Tahoe 26.1,macOS Tahoe 26.1,Safari: An app may be able to bypass certain Privacy preferences,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43500,,,Tahoe 26.1,macOS Tahoe 26.1,Sandbox Profiles: An app may be able to access sensitive user data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43499,,,Tahoe 26.1,macOS Tahoe 26.1,Shortcuts: An app may be able to access sensitive user data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43498,,,Tahoe 26.1,macOS Tahoe 26.1,FileProvider: An app may be able to access sensitive user data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43497,,,Tahoe 26.1,macOS Tahoe 26.1,BackBoardServices: An app may be able to break out of its sandbox,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43496,,,Tahoe 26.1,macOS Tahoe 26.1,Mail Drafts: Remote content may be loaded even when the 'Load Remote Images' setting is turned off,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43494,,,Tahoe 26.1,macOS Tahoe 26.1,Mail: An attacker may be able to cause a persistent denial-of-service,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43493,,,Tahoe 26.1,macOS Tahoe 26.1,Safari: Visiting a malicious website may lead to address bar spoofing,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43481,,,Tahoe 26.1,macOS Tahoe 26.1,Disk Images: An app may be able to break out of its sandbox,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43480,,,Tahoe 26.1,macOS Tahoe 26.1,WebKit: A malicious website may exfiltrate data cross-origin,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43479,,,Tahoe 26.1,macOS Tahoe 26.1,CoreServices: An app may be able to access sensitive user data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43478,,,Tahoe 26.1,macOS Tahoe 26.1,ASP TCP: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43477,,,Tahoe 26.1,macOS Tahoe 26.1,Siri: An app may be able to access sensitive user data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43476,,,Tahoe 26.1,macOS Tahoe 26.1,SharedFileList: An app may be able to break out of its sandbox,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43474,,,Tahoe 26.1,macOS Tahoe 26.1,GPU Drivers: An app may be able to cause unexpected system termination or read kernel memory,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43473,,,Tahoe 26.1,macOS Tahoe 26.1,Shortcuts: An app may be able to access sensitive user data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43472,,,Tahoe 26.1,macOS Tahoe 26.1,zsh: An app may be able to gain root privileges,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43471,,,Tahoe 26.1,macOS Tahoe 26.1,Admin Framework: An app may be able to access sensitive user data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43470,,,Tahoe 26.1,macOS Tahoe 26.1,Disk Images: A standard user may be able to view files made from a disk image belonging to an administrator,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43469,,,Tahoe 26.1,macOS Tahoe 26.1,NSSpellChecker: An app may be able to access sensitive user data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43468,,,Tahoe 26.1,macOS Tahoe 26.1,AppleMobileFileIntegrity: An app may be able to access sensitive user data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43467,,,Tahoe 26.1,macOS Tahoe 26.1,Installer: An app may be able to gain root privileges,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43466,,,Tahoe 26.1,macOS Tahoe 26.1,AppleMobileFileIntegrity: An app may be able to access sensitive user data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43465,,,Tahoe 26.1,macOS Tahoe 26.1,ATS: An app may be able to access sensitive user data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43464,,,Tahoe 26.1,macOS Tahoe 26.1,dyld: Visiting a website may lead to an app denial-of-service,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43463,,,Tahoe 26.1,macOS Tahoe 26.1,StorageKit: An app may be able to access sensitive user data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43462,,,Tahoe 26.1,macOS Tahoe 26.1,Apple Neural Engine: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43461,,,Tahoe 26.1,macOS Tahoe 26.1,configd: An app may be able to access protected user data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43458,,,Tahoe 26.1,macOS Tahoe 26.1,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43457,,,Tahoe 26.1,macOS Tahoe 26.1,WebKit: Processing maliciously crafted web content may lead to an unexpected Safari crash,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43455,,,Tahoe 26.1,macOS Tahoe 26.1,Apple Account: A malicious app may be able to take a screenshot of sensitive information in embedded views,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43448,,,Tahoe 26.1,macOS Tahoe 26.1,CloudKit: An app may be able to break out of its sandbox,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43447,,,Tahoe 26.1,macOS Tahoe 26.1,Apple Neural Engine: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43446,,,Tahoe 26.1,macOS Tahoe 26.1,Assets: An app may be able to modify protected parts of the file system,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43445,,,Tahoe 26.1,macOS Tahoe 26.1,CoreText: Processing a maliciously crafted media file may lead to unexpected app termination or corrupt process memory,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43444,,,Tahoe 26.1,macOS Tahoe 26.1,Installer: An app may be able to fingerprint the user,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43443,,,Tahoe 26.1,macOS Tahoe 26.1,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43441,,,Tahoe 26.1,macOS Tahoe 26.1,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43440,,,Tahoe 26.1,macOS Tahoe 26.1,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43438,,,Tahoe 26.1,macOS Tahoe 26.1,WebKit: Processing maliciously crafted web content may lead to an unexpected Safari crash,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43436,,,Tahoe 26.1,macOS Tahoe 26.1,CoreServices: An app may be able to enumerate a user's installed apps,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43435,,,Tahoe 26.1,macOS Tahoe 26.1,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43434,,,Tahoe 26.1,macOS Tahoe 26.1,WebKit: Processing maliciously crafted web content may lead to an unexpected Safari crash,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43433,,,Tahoe 26.1,macOS Tahoe 26.1,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43432,,,Tahoe 26.1,macOS Tahoe 26.1,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43431,,,Tahoe 26.1,macOS Tahoe 26.1,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43430,,,Tahoe 26.1,macOS Tahoe 26.1,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43429,,,Tahoe 26.1,macOS Tahoe 26.1,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43427,,,Tahoe 26.1,macOS Tahoe 26.1,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43426,,,Tahoe 26.1,macOS Tahoe 26.1,Contacts: An app may be able to access sensitive user data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43425,,,Tahoe 26.1,macOS Tahoe 26.1,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43424,,,Tahoe 26.1,macOS Tahoe 26.1,Multi-Touch: A malicious HID device may cause an unexpected process crash,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43423,,,Tahoe 26.1,macOS Tahoe 26.1,Audio: An attacker with physical access to an unlocked device paired with a Mac may be able to view sensitive user information in system logging,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43421,,,Tahoe 26.1,macOS Tahoe 26.1,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43420,,,Tahoe 26.1,macOS Tahoe 26.1,Dock: An app may be able to access sensitive user data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43414,,,Tahoe 26.1,macOS Tahoe 26.1,Shortcuts: A shortcut may be able to access files that are normally inaccessible to the Shortcuts app,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43413,,,Tahoe 26.1,macOS Tahoe 26.1,libxpc: A sandboxed app may be able to observe system-wide network connections,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43412,,,Tahoe 26.1,macOS Tahoe 26.1,TCC: An app may be able to break out of its sandbox,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43411,,,Tahoe 26.1,macOS Tahoe 26.1,PackageKit: An app may be able to access user-sensitive data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43409,,,Tahoe 26.1,macOS Tahoe 26.1,Spotlight: An app may be able to access sensitive user data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43408,,,Tahoe 26.1,macOS Tahoe 26.1,Share Sheet: An attacker with physical access may be able to access contacts from the lock screen,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43407,,,Tahoe 26.1,macOS Tahoe 26.1,Assets: An app may be able to break out of its sandbox,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43406,,,Tahoe 26.1,macOS Tahoe 26.1,Sandbox: An app may be able to access sensitive user data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43405,,,Tahoe 26.1,macOS Tahoe 26.1,Photos: An app may be able to access user-sensitive data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43404,,,Tahoe 26.1,macOS Tahoe 26.1,Sandbox: An app may be able to access sensitive user data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43402,,,Tahoe 26.1,macOS Tahoe 26.1,WindowServer: An app may be able to cause unexpected system termination or corrupt process memory,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43401,,,Tahoe 26.1,macOS Tahoe 26.1,CoreAnimation: A remote attacker may be able to cause a denial-of-service,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43399,,,Tahoe 26.1,macOS Tahoe 26.1,Siri: An app may be able to access protected user data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43398,,,Tahoe 26.1,macOS Tahoe 26.1,Kernel: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43397,,,Tahoe 26.1,macOS Tahoe 26.1,SoftwareUpdate: An app may be able to cause a denial-of-service,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43396,,,Tahoe 26.1,macOS Tahoe 26.1,Installer: A sandboxed app may be able to access sensitive user data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43395,,,Tahoe 26.1,macOS Tahoe 26.1,configd: An app may be able to access protected user data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43394,,,Tahoe 26.1,macOS Tahoe 26.1,bootp: An app may be able to access protected user data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43393,,,Tahoe 26.1,macOS Tahoe 26.1,quarantine: An app may be able to break out of its sandbox,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43392,,,Tahoe 26.1,macOS Tahoe 26.1,WebKit Canvas: A website may exfiltrate image data cross-origin,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43391,,,Tahoe 26.1,macOS Tahoe 26.1,Photos: An app may be able to access sensitive user data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43390,,,Tahoe 26.1,macOS Tahoe 26.1,AppleMobileFileIntegrity: An app may be able to access user-sensitive data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43389,,,Tahoe 26.1,macOS Tahoe 26.1,Notes: An app may be able to access sensitive user data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43388,,,Tahoe 26.1,macOS Tahoe 26.1,AppleMobileFileIntegrity: An app may be able to access sensitive user data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43387,,,Tahoe 26.1,macOS Tahoe 26.1,DiskArbitration: A malicious app may be able to gain root privileges,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43386,,,Tahoe 26.1,macOS Tahoe 26.1,Model I/O: Processing a maliciously crafted media file may lead to unexpected app termination or corrupt process memory,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43385,,,Tahoe 26.1,macOS Tahoe 26.1,Model I/O: Processing a maliciously crafted media file may lead to unexpected app termination or corrupt process memory,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43384,,,Tahoe 26.1,macOS Tahoe 26.1,Model I/O: Processing a maliciously crafted media file may lead to unexpected app termination or corrupt process memory,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43383,,,Tahoe 26.1,macOS Tahoe 26.1,Model I/O: Processing a maliciously crafted media file may lead to unexpected app termination or corrupt process memory,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43382,,,Tahoe 26.1,macOS Tahoe 26.1,AppleMobileFileIntegrity: An app may be able to access sensitive user data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43381,,,Tahoe 26.1,macOS Tahoe 26.1,CoreServicesUIAgent: A malicious app may be able to delete protected user data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43380,,,Tahoe 26.1,macOS Tahoe 26.1,sips: Parsing a file may lead to an unexpected app termination,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43379,,,Tahoe 26.1,macOS Tahoe 26.1,AppleMobileFileIntegrity: An app may be able to access protected user data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43378,,,Tahoe 26.1,macOS Tahoe 26.1,AppleMobileFileIntegrity: An app may be able to access sensitive user data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43377,,,Tahoe 26.1,macOS Tahoe 26.1,Model I/O: An app may be able to cause a denial-of-service,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43373,,,Tahoe 26.1,macOS Tahoe 26.1,Wi-Fi: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43364,,,Tahoe 26.1,macOS Tahoe 26.1,NetFSFramework: An app may be able to break out of its sandbox,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43351,,,Tahoe 26.1,macOS Tahoe 26.1,StorageKit: An app may be able to access protected user data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43348,,,Tahoe 26.1,macOS Tahoe 26.1,Finder: An app may bypass Gatekeeper checks,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43339,,,Tahoe 26.1,macOS Tahoe 26.1,Sandbox: A malicious app may be able to access sensitive user data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43336,,,Tahoe 26.1,macOS Tahoe 26.1,SoftwareUpdate: An app with root privileges may be able to access private information,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43335,,,Tahoe 26.1,macOS Tahoe 26.1,Security: An app may be able to access user-sensitive data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43334,,,Tahoe 26.1,macOS Tahoe 26.1,sudo: An app may be able to access user-sensitive data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-43322,,,Tahoe 26.1,macOS Tahoe 26.1,Admin Framework: An app may be able to access user-sensitive data,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-32462,,,Tahoe 26.1,macOS Tahoe 26.1,"sudo: In certain configurations, an attacker with host-limited sudo access may be able to elevate privileges",https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-30465,,,Tahoe 26.1,macOS Tahoe 26.1,Shortcuts: A shortcut may be able to access files that are normally inaccessible to the Shortcuts app,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2024-49761,,,Tahoe 26.1,macOS Tahoe 26.1,Ruby: Multiple issues in ruby,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2024-43398,,,Tahoe 26.1,macOS Tahoe 26.1,Ruby: Multiple issues in ruby,https://support.apple.com/en-us/125634
+2025-11-03,macOS,Apple,CVE-2025-6442,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,Ruby: Multiple issues in ruby,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43520,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,Kernel: A malicious application may be able to cause unexpected system termination or write kernel memory,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43510,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,Kernel: A malicious application may cause unexpected changes in memory shared between processes,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43499,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,Shortcuts: An app may be able to access sensitive user data,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43498,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,FileProvider: An app may be able to access sensitive user data,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43496,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,Mail: Remote content may be loaded even when the 'Load Remote Images' setting is turned off,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43494,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,Mail: An attacker may be able to cause a persistent denial-of-service,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43481,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,Disk Images: An app may be able to break out of its sandbox,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43479,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,CoreServices: An app may be able to access sensitive user data,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43478,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,ASP TCP: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43477,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,Siri: An app may be able to access sensitive user data,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43476,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,SharedFileList: An app may be able to break out of its sandbox,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43474,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,GPU Drivers: An app may be able to cause unexpected system termination or read kernel memory,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43472,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,bash: An app may be able to gain root privileges,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43469,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,AppleMobileFileIntegrity: An app may be able to access sensitive user data,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43468,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,AppleMobileFileIntegrity: An app may be able to access sensitive user data,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43448,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,CloudKit: An app may be able to break out of its sandbox,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43446,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,Assets: An app may be able to modify protected parts of the file system,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43445,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,CoreText: Processing a maliciously crafted media file may lead to unexpected app termination or corrupt process memory,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43423,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,Audio: An attacker with physical access to an unlocked device paired with a Mac may be able to view sensitive user information in system logging,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43420,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,Dock: An app may be able to access sensitive user data,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43414,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,Shortcuts: A shortcut may be able to access files that are normally inaccessible to the Shortcuts app,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43413,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,libxpc: A sandboxed app may be able to observe system-wide network connections,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43412,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,TCC: An app may be able to break out of its sandbox,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43411,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,PackageKit: An app may be able to access user-sensitive data,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43410,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,Notes: An attacker with physical access may be able to view deleted notes,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43409,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,Spotlight: An app may be able to access sensitive user data,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43408,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,Share Sheet: An attacker with physical access may be able to access contacts from the lock screen,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43407,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,Assets: An app may be able to break out of its sandbox,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43405,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,Photos: An app may be able to access user-sensitive data,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43401,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,CoreAnimation: A remote attacker may be able to cause a denial-of-service,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43399,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,Siri: An app may be able to access protected user data,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43398,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,Kernel: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43397,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,SoftwareUpdate: An app may be able to cause a denial-of-service,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43396,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,Installer: A sandboxed app may be able to access sensitive user data,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43395,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,configd: An app may be able to access protected user data,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43394,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,bootp: An app may be able to access protected user data,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43391,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,Photos: An app may be able to access sensitive user data,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43390,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,AppleMobileFileIntegrity: An app may be able to access user-sensitive data,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43389,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,Notes: An app may be able to access sensitive user data,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43387,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,DiskArbitration: A malicious app may be able to gain root privileges,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43385,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,Model I/O: Processing a maliciously crafted media file may lead to unexpected app termination or corrupt process memory,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43384,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,Model I/O: Processing a maliciously crafted media file may lead to unexpected app termination or corrupt process memory,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43383,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,Model I/O: Processing a maliciously crafted media file may lead to unexpected app termination or corrupt process memory,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43382,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,CoreServices: An app may be able to access sensitive user data,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43380,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,sips: Parsing a file may lead to an unexpected app termination,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43379,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,AppleMobileFileIntegrity: An app may be able to access protected user data,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43378,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,AppleMobileFileIntegrity: An app may be able to access sensitive user data,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43377,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,Model I/O: An app may be able to cause a denial-of-service,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43373,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,Wi-Fi: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43361,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,Audio: A malicious app may be able to read kernel memory,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43348,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,Finder: An app may bypass Gatekeeper checks,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43337,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,AppleMobileFileIntegrity: An app may be able to access sensitive user data,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43336,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,SoftwareUpdate: An app with root privileges may be able to access private information,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43335,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,Security: An app may be able to access user-sensitive data,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43334,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,sudo: An app may be able to access user-sensitive data,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43322,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,Admin Framework: An app may be able to access user-sensitive data,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-43292,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,CoreMedia: An app may be able to access sensitive user data,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-30465,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,Shortcuts: A shortcut may be able to access files that are normally inaccessible to the Shortcuts app,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2024-49761,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,Ruby: Multiple issues in ruby,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2024-43398,,,Sequoia 15.7.2,macOS Sequoia 15.7.2,Ruby: Multiple issues in ruby,https://support.apple.com/en-us/125635
+2025-11-03,macOS,Apple,CVE-2025-6965,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,SQLite: Processing a file may lead to memory corruption,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-6442,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,Ruby: Multiple issues in ruby,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43520,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,Kernel: A malicious application may be able to cause unexpected system termination or write kernel memory,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43510,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,Kernel: A malicious application may cause unexpected changes in memory shared between processes,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43499,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,Shortcuts: An app may be able to access sensitive user data,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43498,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,FileProvider: An app may be able to access sensitive user data,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43494,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,Mail: An attacker may be able to cause a persistent denial-of-service,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43479,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,CoreServices: An app may be able to access sensitive user data,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43478,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,ASP TCP: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43477,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,Siri: An app may be able to access sensitive user data,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43476,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,SharedFileList: An app may be able to break out of its sandbox,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43474,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,GPU Drivers: An app may be able to cause unexpected system termination or read kernel memory,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43472,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,bash: An app may be able to gain root privileges,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43469,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,AppleMobileFileIntegrity: An app may be able to access sensitive user data,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43468,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,AppleMobileFileIntegrity: An app may be able to access sensitive user data,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43448,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,CloudKit: An app may be able to break out of its sandbox,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43446,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,Assets: An app may be able to modify protected parts of the file system,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43445,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,CoreText: Processing a maliciously crafted media file may lead to unexpected app termination or corrupt process memory,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43420,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,Dock: An app may be able to access sensitive user data,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43414,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,Shortcuts: A shortcut may be able to access files that are normally inaccessible to the Shortcuts app,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43413,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,libxpc: A sandboxed app may be able to observe system-wide network connections,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43412,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,TCC: An app may be able to break out of its sandbox,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43411,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,PackageKit: An app may be able to access user-sensitive data,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43410,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,Notes: An attacker with physical access may be able to view deleted notes,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43408,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,Share Sheet: An attacker with physical access may be able to access contacts from the lock screen,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43407,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,Assets: An app may be able to break out of its sandbox,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43405,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,Photos: An app may be able to access user-sensitive data,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43401,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,CoreAnimation: A remote attacker may be able to cause a denial-of-service,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43398,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,Kernel: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43397,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,SoftwareUpdate: An app may be able to cause a denial-of-service,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43396,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,Installer: A sandboxed app may be able to access sensitive user data,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43395,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,configd: An app may be able to access protected user data,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43394,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,bootp: An app may be able to access protected user data,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43391,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,Photos: An app may be able to access sensitive user data,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43389,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,Notes: An app may be able to access sensitive user data,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43382,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,CoreServices: An app may be able to access sensitive user data,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43380,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,sips: Parsing a file may lead to an unexpected app termination,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43379,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,AppleMobileFileIntegrity: An app may be able to access protected user data,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43373,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,Wi-Fi: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43372,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,ImageIO: Processing a maliciously crafted media file may lead to unexpected app termination or corrupt process memory,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43361,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,Audio: A malicious app may be able to read kernel memory,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43348,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,Finder: An app may bypass Gatekeeper checks,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43338,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,ImageIO: Processing a maliciously crafted media file may lead to unexpected app termination or corrupt process memory,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43336,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,SoftwareUpdate: An app with root privileges may be able to access private information,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43335,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,Security: An app may be able to access user-sensitive data,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43334,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,sudo: An app may be able to access user-sensitive data,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-43322,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,Admin Framework: An app may be able to access user-sensitive data,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-31199,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,Spotlight: An app may be able to access sensitive user data,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2025-30465,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,Shortcuts: A shortcut may be able to access files that are normally inaccessible to the Shortcuts app,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2024-49761,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,Ruby: Multiple issues in ruby,https://support.apple.com/en-us/125636
+2025-11-03,macOS,Apple,CVE-2024-43398,,,Sonoma 14.8.2,macOS Sonoma 14.8.2,Ruby: Multiple issues in ruby,https://support.apple.com/en-us/125636
+2025-11-03,Xcode,Apple,CVE-2025-43505,,,26.1,Xcode 26.1,GNU: Processing a maliciously crafted file may lead to heap corruption,https://support.apple.com/en-us/125641
+2025-11-03,Xcode,Apple,CVE-2025-43504,,,26.1,Xcode 26.1,lldb: A user in a privileged network position may be able to cause a denial-of-service,https://support.apple.com/en-us/125641
+2025-11-03,Safari,Apple,CVE-2025-43503,,,26.1,Safari 26.1,Safari: Visiting a malicious website may lead to user interface spoofing,https://support.apple.com/en-us/125640
+2025-11-03,Safari,Apple,CVE-2025-43502,,,26.1,Safari 26.1,Safari: An app may be able to bypass certain Privacy preferences,https://support.apple.com/en-us/125640
+2025-11-03,Safari,Apple,CVE-2025-43493,,,26.1,Safari 26.1,Safari: Visiting a malicious website may lead to address bar spoofing,https://support.apple.com/en-us/125640
+2025-11-03,Safari,Apple,CVE-2025-43480,,,26.1,Safari 26.1,WebKit: A malicious website may exfiltrate data cross-origin,https://support.apple.com/en-us/125640
+2025-11-03,Safari,Apple,CVE-2025-43458,,,26.1,Safari 26.1,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/125640
+2025-11-03,Safari,Apple,CVE-2025-43457,,,26.1,Safari 26.1,WebKit: Processing maliciously crafted web content may lead to an unexpected Safari crash,https://support.apple.com/en-us/125640
+2025-11-03,Safari,Apple,CVE-2025-43443,,,26.1,Safari 26.1,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/125640
+2025-11-03,Safari,Apple,CVE-2025-43441,,,26.1,Safari 26.1,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/125640
+2025-11-03,Safari,Apple,CVE-2025-43440,,,26.1,Safari 26.1,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/125640
+2025-11-03,Safari,Apple,CVE-2025-43438,,,26.1,Safari 26.1,WebKit: Processing maliciously crafted web content may lead to an unexpected Safari crash,https://support.apple.com/en-us/125640
+2025-11-03,Safari,Apple,CVE-2025-43435,,,26.1,Safari 26.1,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/125640
+2025-11-03,Safari,Apple,CVE-2025-43434,,,26.1,Safari 26.1,WebKit: Processing maliciously crafted web content may lead to an unexpected Safari crash,https://support.apple.com/en-us/125640
+2025-11-03,Safari,Apple,CVE-2025-43433,,,26.1,Safari 26.1,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/125640
+2025-11-03,Safari,Apple,CVE-2025-43432,,,26.1,Safari 26.1,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/125640
+2025-11-03,Safari,Apple,CVE-2025-43431,,,26.1,Safari 26.1,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/125640
+2025-11-03,Safari,Apple,CVE-2025-43430,,,26.1,Safari 26.1,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/125640
+2025-11-03,Safari,Apple,CVE-2025-43429,,,26.1,Safari 26.1,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/125640
+2025-11-03,Safari,Apple,CVE-2025-43427,,,26.1,Safari 26.1,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/125640
+2025-11-03,Safari,Apple,CVE-2025-43425,,,26.1,Safari 26.1,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/125640
+2025-11-03,Safari,Apple,CVE-2025-43421,,,26.1,Safari 26.1,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/125640
+2025-11-03,Safari,Apple,CVE-2025-43392,,,26.1,Safari 26.1,WebKit Canvas: A website may exfiltrate image data cross-origin,https://support.apple.com/en-us/125640

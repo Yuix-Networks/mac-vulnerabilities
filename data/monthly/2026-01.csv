@@ -1,0 +1,81 @@
+date,product,vendor,id,severity,exploited,fixed_in,advisory,title,url
+2026-01-27,Thunderbird,Mozilla,CVE-2026-0818,medium,,147.0.1,MFSA 2026-07,CSS-based exfiltration of the content from partially encrypted emails when allowing remote content,https://www.mozilla.org/en-US/security/advisories/mfsa2026-07/
+2026-01-27,Thunderbird,Mozilla,CVE-2026-0818,medium,,140.7.1,MFSA 2026-08,CSS-based exfiltration of the content from partially encrypted emails when allowing remote content,https://www.mozilla.org/en-US/security/advisories/mfsa2026-08/
+2026-01-27,Google Chrome,Google,CVE-2026-1504,high,,144.0.7559.109,Chrome 144.0.7559.109,Inappropriate implementation in Background Fetch API,https://chromereleases.googleblog.com/2026/01/stable-channel-update-for-desktop_27.html
+2026-01-27,Firefox,Mozilla,CVE-2026-24869,high,,147.0.2,MFSA 2026-06,Use-after-free in the Layout: Scrolling and Overflow component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-06/
+2026-01-27,Firefox,Mozilla,CVE-2026-24868,medium,,147.0.2,MFSA 2026-06,Mitigation bypass in the Privacy: Anti-Tracking component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-06/
+2026-01-20,Google Chrome,Google,CVE-2026-1220,high,,144.0.7559.96,Chrome 144.0.7559.96,Race in V8,https://chromereleases.googleblog.com/2026/01/stable-channel-update-for-desktop_20.html
+2026-01-13,Thunderbird,Mozilla,CVE-2026-0892,medium,,147,MFSA 2026-04,Memory safety bugs fixed in Firefox 147 and Thunderbird 147,https://www.mozilla.org/en-US/security/advisories/mfsa2026-04/
+2026-01-13,Thunderbird,Mozilla,CVE-2026-0891,high,,147,MFSA 2026-04,"Memory safety bugs fixed in Firefox ESR 140.7, Thunderbird ESR 140.7, Firefox 147 and Thunderbird 147",https://www.mozilla.org/en-US/security/advisories/mfsa2026-04/
+2026-01-13,Thunderbird,Mozilla,CVE-2026-0890,low,,147,MFSA 2026-04,Spoofing issue in the DOM: Copy & Paste and Drag & Drop component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-04/
+2026-01-13,Thunderbird,Mozilla,CVE-2026-0889,low,,147,MFSA 2026-04,Denial-of-service in the DOM: Service Workers component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-04/
+2026-01-13,Thunderbird,Mozilla,CVE-2026-0888,low,,147,MFSA 2026-04,Information disclosure in the XML component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-04/
+2026-01-13,Thunderbird,Mozilla,CVE-2026-0887,medium,,147,MFSA 2026-04,"Clickjacking issue, information disclosure in the PDF Viewer component",https://www.mozilla.org/en-US/security/advisories/mfsa2026-04/
+2026-01-13,Thunderbird,Mozilla,CVE-2026-0886,medium,,147,MFSA 2026-04,Incorrect boundary conditions in the Graphics component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-04/
+2026-01-13,Thunderbird,Mozilla,CVE-2026-0885,medium,,147,MFSA 2026-04,Use-after-free in the JavaScript: GC component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-04/
+2026-01-13,Thunderbird,Mozilla,CVE-2026-0884,medium,,147,MFSA 2026-04,Use-after-free in the JavaScript Engine component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-04/
+2026-01-13,Thunderbird,Mozilla,CVE-2026-0883,medium,,147,MFSA 2026-04,Information disclosure in the Networking component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-04/
+2026-01-13,Thunderbird,Mozilla,CVE-2026-0882,high,,147,MFSA 2026-04,Use-after-free in the IPC component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-04/
+2026-01-13,Thunderbird,Mozilla,CVE-2026-0881,high,,147,MFSA 2026-04,Sandbox escape in the Messaging System component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-04/
+2026-01-13,Thunderbird,Mozilla,CVE-2026-0880,high,,147,MFSA 2026-04,Sandbox escape due to integer overflow in the Graphics component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-04/
+2026-01-13,Thunderbird,Mozilla,CVE-2026-0879,high,,147,MFSA 2026-04,Sandbox escape due to incorrect boundary conditions in the Graphics component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-04/
+2026-01-13,Thunderbird,Mozilla,CVE-2026-0878,high,,147,MFSA 2026-04,Sandbox escape due to incorrect boundary conditions in the Graphics: CanvasWebGL component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-04/
+2026-01-13,Thunderbird,Mozilla,CVE-2026-0877,high,,147,MFSA 2026-04,Mitigation bypass in the DOM: Security component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-04/
+2026-01-13,Thunderbird,Mozilla,CVE-2026-0891,high,,140.7,MFSA 2026-05,"Memory safety bugs fixed in Firefox ESR 140.7, Thunderbird ESR 140.7, Firefox 147 and Thunderbird 147",https://www.mozilla.org/en-US/security/advisories/mfsa2026-05/
+2026-01-13,Thunderbird,Mozilla,CVE-2026-0890,low,,140.7,MFSA 2026-05,Spoofing issue in the DOM: Copy & Paste and Drag & Drop component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-05/
+2026-01-13,Thunderbird,Mozilla,CVE-2026-0887,medium,,140.7,MFSA 2026-05,"Clickjacking issue, information disclosure in the PDF Viewer component",https://www.mozilla.org/en-US/security/advisories/mfsa2026-05/
+2026-01-13,Thunderbird,Mozilla,CVE-2026-0886,medium,,140.7,MFSA 2026-05,Incorrect boundary conditions in the Graphics component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-05/
+2026-01-13,Thunderbird,Mozilla,CVE-2026-0885,medium,,140.7,MFSA 2026-05,Use-after-free in the JavaScript: GC component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-05/
+2026-01-13,Thunderbird,Mozilla,CVE-2026-0884,medium,,140.7,MFSA 2026-05,Use-after-free in the JavaScript Engine component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-05/
+2026-01-13,Thunderbird,Mozilla,CVE-2026-0883,medium,,140.7,MFSA 2026-05,Information disclosure in the Networking component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-05/
+2026-01-13,Thunderbird,Mozilla,CVE-2026-0882,high,,140.7,MFSA 2026-05,Use-after-free in the IPC component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-05/
+2026-01-13,Thunderbird,Mozilla,CVE-2026-0880,high,,140.7,MFSA 2026-05,Sandbox escape due to integer overflow in the Graphics component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-05/
+2026-01-13,Thunderbird,Mozilla,CVE-2026-0879,high,,140.7,MFSA 2026-05,Sandbox escape due to incorrect boundary conditions in the Graphics component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-05/
+2026-01-13,Thunderbird,Mozilla,CVE-2026-0878,high,,140.7,MFSA 2026-05,Sandbox escape due to incorrect boundary conditions in the Graphics: CanvasWebGL component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-05/
+2026-01-13,Thunderbird,Mozilla,CVE-2026-0877,high,,140.7,MFSA 2026-05,Mitigation bypass in the DOM: Security component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-05/
+2026-01-13,Thunderbird,Mozilla,CVE-2025-14327,medium,,140.7,MFSA 2026-05,Spoofing issue in the Downloads Panel component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-05/
+2026-01-13,Google Chrome,Google,CVE-2026-0908,low,,144.0.7559.59,Chrome 144.0.7559.59,Use after free in ANGLE,https://chromereleases.googleblog.com/2026/01/stable-channel-update-for-desktop_13.html
+2026-01-13,Google Chrome,Google,CVE-2026-0907,low,,144.0.7559.59,Chrome 144.0.7559.59,Incorrect security UI in Split View,https://chromereleases.googleblog.com/2026/01/stable-channel-update-for-desktop_13.html
+2026-01-13,Google Chrome,Google,CVE-2026-0906,low,,144.0.7559.59,Chrome 144.0.7559.59,Incorrect security UI,https://chromereleases.googleblog.com/2026/01/stable-channel-update-for-desktop_13.html
+2026-01-13,Google Chrome,Google,CVE-2026-0905,medium,,144.0.7559.59,Chrome 144.0.7559.59,Insufficient policy enforcement in Network,https://chromereleases.googleblog.com/2026/01/stable-channel-update-for-desktop_13.html
+2026-01-13,Google Chrome,Google,CVE-2026-0904,medium,,144.0.7559.59,Chrome 144.0.7559.59,Incorrect security UI in Digital Credentials,https://chromereleases.googleblog.com/2026/01/stable-channel-update-for-desktop_13.html
+2026-01-13,Google Chrome,Google,CVE-2026-0903,medium,,144.0.7559.59,Chrome 144.0.7559.59,Insufficient validation of untrusted input in Downloads,https://chromereleases.googleblog.com/2026/01/stable-channel-update-for-desktop_13.html
+2026-01-13,Google Chrome,Google,CVE-2026-0902,medium,,144.0.7559.59,Chrome 144.0.7559.59,Inappropriate implementation in V8,https://chromereleases.googleblog.com/2026/01/stable-channel-update-for-desktop_13.html
+2026-01-13,Google Chrome,Google,CVE-2026-0901,high,,144.0.7559.59,Chrome 144.0.7559.59,Inappropriate implementation in Blink,https://chromereleases.googleblog.com/2026/01/stable-channel-update-for-desktop_13.html
+2026-01-13,Google Chrome,Google,CVE-2026-0900,high,,144.0.7559.59,Chrome 144.0.7559.59,Inappropriate implementation in V8,https://chromereleases.googleblog.com/2026/01/stable-channel-update-for-desktop_13.html
+2026-01-13,Google Chrome,Google,CVE-2026-0899,high,,144.0.7559.59,Chrome 144.0.7559.59,Out of bounds memory access in V8,https://chromereleases.googleblog.com/2026/01/stable-channel-update-for-desktop_13.html
+2026-01-13,Firefox ESR,Mozilla,CVE-2026-0891,high,,140.7,MFSA 2026-03,"Memory safety bugs fixed in Firefox ESR 140.7, Thunderbird ESR 140.7, Firefox 147 and Thunderbird 147",https://www.mozilla.org/en-US/security/advisories/mfsa2026-03/
+2026-01-13,Firefox ESR,Mozilla,CVE-2026-0890,low,,140.7,MFSA 2026-03,Spoofing issue in the DOM: Copy & Paste and Drag & Drop component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-03/
+2026-01-13,Firefox ESR,Mozilla,CVE-2026-0887,medium,,140.7,MFSA 2026-03,"Clickjacking issue, information disclosure in the PDF Viewer component",https://www.mozilla.org/en-US/security/advisories/mfsa2026-03/
+2026-01-13,Firefox ESR,Mozilla,CVE-2026-0886,medium,,140.7,MFSA 2026-03,Incorrect boundary conditions in the Graphics component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-03/
+2026-01-13,Firefox ESR,Mozilla,CVE-2026-0885,medium,,140.7,MFSA 2026-03,Use-after-free in the JavaScript: GC component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-03/
+2026-01-13,Firefox ESR,Mozilla,CVE-2026-0884,medium,,140.7,MFSA 2026-03,Use-after-free in the JavaScript Engine component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-03/
+2026-01-13,Firefox ESR,Mozilla,CVE-2026-0883,medium,,140.7,MFSA 2026-03,Information disclosure in the Networking component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-03/
+2026-01-13,Firefox ESR,Mozilla,CVE-2026-0882,high,,140.7,MFSA 2026-03,Use-after-free in the IPC component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-03/
+2026-01-13,Firefox ESR,Mozilla,CVE-2026-0880,high,,140.7,MFSA 2026-03,Sandbox escape due to integer overflow in the Graphics component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-03/
+2026-01-13,Firefox ESR,Mozilla,CVE-2026-0879,high,,140.7,MFSA 2026-03,Sandbox escape due to incorrect boundary conditions in the Graphics component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-03/
+2026-01-13,Firefox ESR,Mozilla,CVE-2026-0878,high,,140.7,MFSA 2026-03,Sandbox escape due to incorrect boundary conditions in the Graphics: CanvasWebGL component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-03/
+2026-01-13,Firefox ESR,Mozilla,CVE-2026-0877,high,,140.7,MFSA 2026-03,Mitigation bypass in the DOM: Security component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-03/
+2026-01-13,Firefox ESR,Mozilla,CVE-2025-14327,medium,,140.7,MFSA 2026-03,Spoofing issue in the Downloads Panel component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-03/
+2026-01-13,Firefox ESR,Mozilla,CVE-2026-0886,medium,,115.32,MFSA 2026-02,Incorrect boundary conditions in the Graphics component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-02/
+2026-01-13,Firefox ESR,Mozilla,CVE-2026-0882,high,,115.32,MFSA 2026-02,Use-after-free in the IPC component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-02/
+2026-01-13,Firefox ESR,Mozilla,CVE-2026-0880,high,,115.32,MFSA 2026-02,Sandbox escape due to integer overflow in the Graphics component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-02/
+2026-01-13,Firefox ESR,Mozilla,CVE-2026-0879,high,,115.32,MFSA 2026-02,Sandbox escape due to incorrect boundary conditions in the Graphics component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-02/
+2026-01-13,Firefox ESR,Mozilla,CVE-2026-0877,high,,115.32,MFSA 2026-02,Mitigation bypass in the DOM: Security component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-02/
+2026-01-13,Firefox,Mozilla,CVE-2026-0892,medium,,147,MFSA 2026-01,Memory safety bugs fixed in Firefox 147 and Thunderbird 147,https://www.mozilla.org/en-US/security/advisories/mfsa2026-01/
+2026-01-13,Firefox,Mozilla,CVE-2026-0891,high,,147,MFSA 2026-01,"Memory safety bugs fixed in Firefox ESR 140.7, Thunderbird ESR 140.7, Firefox 147 and Thunderbird 147",https://www.mozilla.org/en-US/security/advisories/mfsa2026-01/
+2026-01-13,Firefox,Mozilla,CVE-2026-0890,low,,147,MFSA 2026-01,Spoofing issue in the DOM: Copy & Paste and Drag & Drop component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-01/
+2026-01-13,Firefox,Mozilla,CVE-2026-0889,low,,147,MFSA 2026-01,Denial-of-service in the DOM: Service Workers component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-01/
+2026-01-13,Firefox,Mozilla,CVE-2026-0888,low,,147,MFSA 2026-01,Information disclosure in the XML component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-01/
+2026-01-13,Firefox,Mozilla,CVE-2026-0887,medium,,147,MFSA 2026-01,"Clickjacking issue, information disclosure in the PDF Viewer component",https://www.mozilla.org/en-US/security/advisories/mfsa2026-01/
+2026-01-13,Firefox,Mozilla,CVE-2026-0886,medium,,147,MFSA 2026-01,Incorrect boundary conditions in the Graphics component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-01/
+2026-01-13,Firefox,Mozilla,CVE-2026-0885,medium,,147,MFSA 2026-01,Use-after-free in the JavaScript: GC component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-01/
+2026-01-13,Firefox,Mozilla,CVE-2026-0884,medium,,147,MFSA 2026-01,Use-after-free in the JavaScript Engine component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-01/
+2026-01-13,Firefox,Mozilla,CVE-2026-0883,medium,,147,MFSA 2026-01,Information disclosure in the Networking component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-01/
+2026-01-13,Firefox,Mozilla,CVE-2026-0882,high,,147,MFSA 2026-01,Use-after-free in the IPC component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-01/
+2026-01-13,Firefox,Mozilla,CVE-2026-0881,high,,147,MFSA 2026-01,Sandbox escape in the Messaging System component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-01/
+2026-01-13,Firefox,Mozilla,CVE-2026-0880,high,,147,MFSA 2026-01,Sandbox escape due to integer overflow in the Graphics component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-01/
+2026-01-13,Firefox,Mozilla,CVE-2026-0879,high,,147,MFSA 2026-01,Sandbox escape due to incorrect boundary conditions in the Graphics component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-01/
+2026-01-13,Firefox,Mozilla,CVE-2026-0878,high,,147,MFSA 2026-01,Sandbox escape due to incorrect boundary conditions in the Graphics: CanvasWebGL component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-01/
+2026-01-13,Firefox,Mozilla,CVE-2026-0877,high,,147,MFSA 2026-01,Mitigation bypass in the DOM: Security component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-01/
+2026-01-06,Google Chrome,Google,CVE-2026-0628,high,,143.0.7499.192,Chrome 143.0.7499.192,Insufficient policy enforcement in WebView tag,https://chromereleases.googleblog.com/2026/01/stable-channel-update-for-desktop.html

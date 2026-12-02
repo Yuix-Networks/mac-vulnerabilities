@@ -1,0 +1,90 @@
+date,product,vendor,id,severity,exploited,fixed_in,advisory,title,url
+2025-04-29,Thunderbird,Mozilla,CVE-2025-4092,high,,138,MFSA 2025-31,Memory safety bugs fixed in Firefox 138 and Thunderbird 138,https://www.mozilla.org/en-US/security/advisories/mfsa2025-31/
+2025-04-29,Thunderbird,Mozilla,CVE-2025-4091,medium,,138,MFSA 2025-31,"Memory safety bugs fixed in Firefox 138, Thunderbird 138, Firefox ESR 128.10, and Thunderbird 128.10",https://www.mozilla.org/en-US/security/advisories/mfsa2025-31/
+2025-04-29,Thunderbird,Mozilla,CVE-2025-4090,low,,138,MFSA 2025-31,Leaked library paths in Thunderbird for Android,https://www.mozilla.org/en-US/security/advisories/mfsa2025-31/
+2025-04-29,Thunderbird,Mozilla,CVE-2025-4089,medium,,138,MFSA 2025-31,"Potential local code execution in ""copy as cURL"" command",https://www.mozilla.org/en-US/security/advisories/mfsa2025-31/
+2025-04-29,Thunderbird,Mozilla,CVE-2025-4088,medium,,138,MFSA 2025-31,Cross-site request forgery via storage access API redirects,https://www.mozilla.org/en-US/security/advisories/mfsa2025-31/
+2025-04-29,Thunderbird,Mozilla,CVE-2025-4087,medium,,138,MFSA 2025-31,Unsafe attribute access during XPath parsing,https://www.mozilla.org/en-US/security/advisories/mfsa2025-31/
+2025-04-29,Thunderbird,Mozilla,CVE-2025-4086,medium,,138,MFSA 2025-31,Specially crafted filename could be used to obscure download type,https://www.mozilla.org/en-US/security/advisories/mfsa2025-31/
+2025-04-29,Thunderbird,Mozilla,CVE-2025-4085,medium,,138,MFSA 2025-31,Potential information leakage and privilege escalation in UITour actor,https://www.mozilla.org/en-US/security/advisories/mfsa2025-31/
+2025-04-29,Thunderbird,Mozilla,CVE-2025-4083,high,,138,MFSA 2025-31,|,https://www.mozilla.org/en-US/security/advisories/mfsa2025-31/
+2025-04-29,Thunderbird,Mozilla,CVE-2025-4082,high,,138,MFSA 2025-31,WebGL shader attribute memory corruption in Thunderbird for macOS,https://www.mozilla.org/en-US/security/advisories/mfsa2025-31/
+2025-04-29,Thunderbird,Mozilla,CVE-2025-2817,high,,138,MFSA 2025-31,Privilege escalation in Thunderbird Updater,https://www.mozilla.org/en-US/security/advisories/mfsa2025-31/
+2025-04-29,Thunderbird,Mozilla,CVE-2025-4093,high,,128.10,MFSA 2025-32,Memory safety bug fixed in Firefox ESR 128.10 and Thunderbird 128.10,https://www.mozilla.org/en-US/security/advisories/mfsa2025-32/
+2025-04-29,Thunderbird,Mozilla,CVE-2025-4091,medium,,128.10,MFSA 2025-32,"Memory safety bugs fixed in Firefox 138, Thunderbird 138, Firefox ESR 128.10, and Thunderbird 128.10",https://www.mozilla.org/en-US/security/advisories/mfsa2025-32/
+2025-04-29,Thunderbird,Mozilla,CVE-2025-4087,medium,,128.10,MFSA 2025-32,Unsafe attribute access during XPath parsing,https://www.mozilla.org/en-US/security/advisories/mfsa2025-32/
+2025-04-29,Thunderbird,Mozilla,CVE-2025-4084,medium,,128.10,MFSA 2025-32,"Potential local code execution in ""copy as cURL"" command",https://www.mozilla.org/en-US/security/advisories/mfsa2025-32/
+2025-04-29,Thunderbird,Mozilla,CVE-2025-4083,high,,128.10,MFSA 2025-32,|,https://www.mozilla.org/en-US/security/advisories/mfsa2025-32/
+2025-04-29,Thunderbird,Mozilla,CVE-2025-4082,high,,128.10,MFSA 2025-32,WebGL shader attribute memory corruption in Thunderbird for macOS,https://www.mozilla.org/en-US/security/advisories/mfsa2025-32/
+2025-04-29,Thunderbird,Mozilla,CVE-2025-2817,high,,128.10,MFSA 2025-32,Privilege escalation in Thunderbird Updater,https://www.mozilla.org/en-US/security/advisories/mfsa2025-32/
+2025-04-29,Google Chrome,Google,CVE-2025-4096,high,,136.0.7103.59,Chrome 136.0.7103.59,Heap buffer overflow in HTML,https://chromereleases.googleblog.com/2025/04/stable-channel-update-for-desktop_29.html
+2025-04-29,Google Chrome,Google,CVE-2025-4052,low,,136.0.7103.59,Chrome 136.0.7103.59,Inappropriate implementation in DevTools,https://chromereleases.googleblog.com/2025/04/stable-channel-update-for-desktop_29.html
+2025-04-29,Google Chrome,Google,CVE-2025-4051,medium,,136.0.7103.59,Chrome 136.0.7103.59,Insufficient data validation in DevTools,https://chromereleases.googleblog.com/2025/04/stable-channel-update-for-desktop_29.html
+2025-04-29,Google Chrome,Google,CVE-2025-4050,medium,,136.0.7103.59,Chrome 136.0.7103.59,Out of bounds memory access in DevTools,https://chromereleases.googleblog.com/2025/04/stable-channel-update-for-desktop_29.html
+2025-04-29,Google Chrome,Google,CVE-2025-13097,medium,,136.0.7103.59,Chrome 136.0.7103.59,Inappropriate implementation in DevTools,https://chromereleases.googleblog.com/2025/04/stable-channel-update-for-desktop_29.html
+2025-04-29,Google Chrome,Google,CVE-2024-13983,low,,136.0.7103.59,Chrome 136.0.7103.59,Inappropriate implementation in Lens,https://chromereleases.googleblog.com/2025/04/stable-channel-update-for-desktop_29.html
+2025-04-29,Firefox ESR,Mozilla,CVE-2025-4093,high,,128.10,MFSA 2025-29,Memory safety bug fixed in Firefox ESR 128.10 and Thunderbird 128.10,https://www.mozilla.org/en-US/security/advisories/mfsa2025-29/
+2025-04-29,Firefox ESR,Mozilla,CVE-2025-4091,medium,,128.10,MFSA 2025-29,"Memory safety bugs fixed in Firefox 138, Thunderbird 138, Firefox ESR 128.10, and Thunderbird 128.10",https://www.mozilla.org/en-US/security/advisories/mfsa2025-29/
+2025-04-29,Firefox ESR,Mozilla,CVE-2025-4087,medium,,128.10,MFSA 2025-29,Unsafe attribute access during XPath parsing,https://www.mozilla.org/en-US/security/advisories/mfsa2025-29/
+2025-04-29,Firefox ESR,Mozilla,CVE-2025-4084,medium,,128.10,MFSA 2025-29,"Potential local code execution in ""copy as cURL"" command",https://www.mozilla.org/en-US/security/advisories/mfsa2025-29/
+2025-04-29,Firefox ESR,Mozilla,CVE-2025-4083,high,,128.10,MFSA 2025-29,|,https://www.mozilla.org/en-US/security/advisories/mfsa2025-29/
+2025-04-29,Firefox ESR,Mozilla,CVE-2025-4082,high,,128.10,MFSA 2025-29,WebGL shader attribute memory corruption in Firefox for macOS,https://www.mozilla.org/en-US/security/advisories/mfsa2025-29/
+2025-04-29,Firefox ESR,Mozilla,CVE-2025-2817,high,,128.10,MFSA 2025-29,Privilege escalation in Firefox Updater,https://www.mozilla.org/en-US/security/advisories/mfsa2025-29/
+2025-04-29,Firefox ESR,Mozilla,CVE-2025-4084,medium,,115.23,MFSA 2025-30,"Potential local code execution in ""copy as cURL"" command",https://www.mozilla.org/en-US/security/advisories/mfsa2025-30/
+2025-04-29,Firefox ESR,Mozilla,CVE-2025-4083,high,,115.23,MFSA 2025-30,|,https://www.mozilla.org/en-US/security/advisories/mfsa2025-30/
+2025-04-29,Firefox ESR,Mozilla,CVE-2025-4082,high,,115.23,MFSA 2025-30,WebGL shader attribute memory corruption in Firefox for macOS,https://www.mozilla.org/en-US/security/advisories/mfsa2025-30/
+2025-04-29,Firefox ESR,Mozilla,CVE-2025-2817,high,,115.23,MFSA 2025-30,Privilege escalation in Firefox Updater,https://www.mozilla.org/en-US/security/advisories/mfsa2025-30/
+2025-04-29,Firefox,Mozilla,CVE-2025-4092,high,,138,MFSA 2025-28,Memory safety bugs fixed in Firefox 138 and Thunderbird 138,https://www.mozilla.org/en-US/security/advisories/mfsa2025-28/
+2025-04-29,Firefox,Mozilla,CVE-2025-4091,medium,,138,MFSA 2025-28,"Memory safety bugs fixed in Firefox 138, Thunderbird 138, Firefox ESR 128.10, and Thunderbird 128.10",https://www.mozilla.org/en-US/security/advisories/mfsa2025-28/
+2025-04-29,Firefox,Mozilla,CVE-2025-4090,low,,138,MFSA 2025-28,Leaked library paths in Firefox for Android,https://www.mozilla.org/en-US/security/advisories/mfsa2025-28/
+2025-04-29,Firefox,Mozilla,CVE-2025-4089,medium,,138,MFSA 2025-28,"Potential local code execution in ""copy as cURL"" command",https://www.mozilla.org/en-US/security/advisories/mfsa2025-28/
+2025-04-29,Firefox,Mozilla,CVE-2025-4088,medium,,138,MFSA 2025-28,Cross-site request forgery via storage access API redirects,https://www.mozilla.org/en-US/security/advisories/mfsa2025-28/
+2025-04-29,Firefox,Mozilla,CVE-2025-4087,medium,,138,MFSA 2025-28,Unsafe attribute access during XPath parsing,https://www.mozilla.org/en-US/security/advisories/mfsa2025-28/
+2025-04-29,Firefox,Mozilla,CVE-2025-4086,medium,,138,MFSA 2025-28,Specially crafted filename could be used to obscure download type,https://www.mozilla.org/en-US/security/advisories/mfsa2025-28/
+2025-04-29,Firefox,Mozilla,CVE-2025-4085,medium,,138,MFSA 2025-28,Potential information leakage and privilege escalation in UITour actor,https://www.mozilla.org/en-US/security/advisories/mfsa2025-28/
+2025-04-29,Firefox,Mozilla,CVE-2025-4083,high,,138,MFSA 2025-28,|,https://www.mozilla.org/en-US/security/advisories/mfsa2025-28/
+2025-04-29,Firefox,Mozilla,CVE-2025-4082,high,,138,MFSA 2025-28,WebGL shader attribute memory corruption in Firefox for macOS,https://www.mozilla.org/en-US/security/advisories/mfsa2025-28/
+2025-04-29,Firefox,Mozilla,CVE-2025-2817,high,,138,MFSA 2025-28,Privilege escalation in Firefox Updater,https://www.mozilla.org/en-US/security/advisories/mfsa2025-28/
+2025-04-16,macOS,Apple,CVE-2025-31201,,yes,Sequoia 15.4.1,macOS Sequoia 15.4.1,RPAC: An attacker with arbitrary read and write capability may be able to bypass Pointer Authentication. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on iOS.,https://support.apple.com/en-us/122400
+2025-04-16,macOS,Apple,CVE-2025-31200,,yes,Sequoia 15.4.1,macOS Sequoia 15.4.1,CoreAudio: Processing an audio stream in a maliciously crafted media file may result in code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on iOS.,https://support.apple.com/en-us/122400
+2025-04-15,Thunderbird,Mozilla,CVE-2025-3523,low,,137.0.2,MFSA 2025-26,User Interface (UI) Misrepresentation of attachment URL,https://www.mozilla.org/en-US/security/advisories/mfsa2025-26/
+2025-04-15,Thunderbird,Mozilla,CVE-2025-3522,high,,137.0.2,MFSA 2025-26,Leak of hashed Window credentials via crafted attachment URL,https://www.mozilla.org/en-US/security/advisories/mfsa2025-26/
+2025-04-15,Thunderbird,Mozilla,CVE-2025-2830,high,,137.0.2,MFSA 2025-26,Information Disclosure of /tmp directory listing,https://www.mozilla.org/en-US/security/advisories/mfsa2025-26/
+2025-04-15,Thunderbird,Mozilla,CVE-2025-3523,low,,128.9.2,MFSA 2025-27,User Interface (UI) Misrepresentation of attachment URL,https://www.mozilla.org/en-US/security/advisories/mfsa2025-27/
+2025-04-15,Thunderbird,Mozilla,CVE-2025-3522,high,,128.9.2,MFSA 2025-27,Leak of hashed Window credentials via crafted attachment URL,https://www.mozilla.org/en-US/security/advisories/mfsa2025-27/
+2025-04-15,Thunderbird,Mozilla,CVE-2025-2830,high,,128.9.2,MFSA 2025-27,Information Disclosure of /tmp directory listing,https://www.mozilla.org/en-US/security/advisories/mfsa2025-27/
+2025-04-15,Google Chrome,Google,CVE-2025-3620,high,,135.0.7049.95,Chrome 135.0.7049.95,Use after free in USB,https://chromereleases.googleblog.com/2025/04/stable-channel-update-for-desktop_15.html
+2025-04-15,Google Chrome,Google,CVE-2025-3619,critical,,135.0.7049.95,Chrome 135.0.7049.95,Heap buffer overflow in Codecs,https://chromereleases.googleblog.com/2025/04/stable-channel-update-for-desktop_15.html
+2025-04-15,Firefox,Mozilla,CVE-2025-3608,high,,137.0.2,MFSA 2025-25,Race condition in nsHttpTransaction could lead to memory corruption,https://www.mozilla.org/en-US/security/advisories/mfsa2025-25/
+2025-04-08,Visual Studio Code,Microsoft,CVE-2025-20570,high,,1.99.1,GHSA-hwrx-jgf2-74hw,Remote Code Execution Vulnerability,https://github.com/microsoft/vscode/security/advisories/GHSA-hwrx-jgf2-74hw
+2025-04-08,Google Chrome,Google,CVE-2025-3066,high,,135.0.7049.84,Chrome 135.0.7049.84,Use after free in Site Isolation,https://chromereleases.googleblog.com/2025/04/stable-channel-update-for-desktop_8.html
+2025-04-01,Thunderbird,Mozilla,CVE-2025-3034,high,,137,MFSA 2025-23,Memory safety bugs fixed in Firefox 137 and Thunderbird 137,https://www.mozilla.org/en-US/security/advisories/mfsa2025-23/
+2025-04-01,Thunderbird,Mozilla,CVE-2025-3033,low,,137,MFSA 2025-23,Opening local .url files could lead to another file being opened,https://www.mozilla.org/en-US/security/advisories/mfsa2025-23/
+2025-04-01,Thunderbird,Mozilla,CVE-2025-3032,medium,,137,MFSA 2025-23,Leaking file descriptors from the fork server,https://www.mozilla.org/en-US/security/advisories/mfsa2025-23/
+2025-04-01,Thunderbird,Mozilla,CVE-2025-3031,medium,,137,MFSA 2025-23,JIT optimization bug with different stack slot sizes,https://www.mozilla.org/en-US/security/advisories/mfsa2025-23/
+2025-04-01,Thunderbird,Mozilla,CVE-2025-3030,high,,137,MFSA 2025-23,"Memory safety bugs fixed in Firefox 137, Thunderbird 137, Firefox ESR 128.9, and Thunderbird 128.9",https://www.mozilla.org/en-US/security/advisories/mfsa2025-23/
+2025-04-01,Thunderbird,Mozilla,CVE-2025-3029,medium,,137,MFSA 2025-23,URL bar spoofing via non-BMP Unicode characters,https://www.mozilla.org/en-US/security/advisories/mfsa2025-23/
+2025-04-01,Thunderbird,Mozilla,CVE-2025-3028,high,,137,MFSA 2025-23,Use-after-free triggered by XSLTProcessor,https://www.mozilla.org/en-US/security/advisories/mfsa2025-23/
+2025-04-01,Thunderbird,Mozilla,CVE-2025-3030,high,,128.9,MFSA 2025-24,"Memory safety bugs fixed in Firefox 137, Thunderbird 137, Firefox ESR 128.9, and Thunderbird 128.9",https://www.mozilla.org/en-US/security/advisories/mfsa2025-24/
+2025-04-01,Thunderbird,Mozilla,CVE-2025-3029,medium,,128.9,MFSA 2025-24,URL Bar Spoofing via non-BMP Unicode characters,https://www.mozilla.org/en-US/security/advisories/mfsa2025-24/
+2025-04-01,Thunderbird,Mozilla,CVE-2025-3028,high,,128.9,MFSA 2025-24,Use-after-free triggered by XSLTProcessor,https://www.mozilla.org/en-US/security/advisories/mfsa2025-24/
+2025-04-01,Google Chrome,Google,CVE-2025-3074,low,,135.0.7049.52,Chrome 135.0.7049.52,Inappropriate implementation in Downloads,https://chromereleases.googleblog.com/2025/04/stable-channel-update-for-desktop.html
+2025-04-01,Google Chrome,Google,CVE-2025-3073,low,,135.0.7049.52,Chrome 135.0.7049.52,Inappropriate implementation in Autofill,https://chromereleases.googleblog.com/2025/04/stable-channel-update-for-desktop.html
+2025-04-01,Google Chrome,Google,CVE-2025-3072,low,,135.0.7049.52,Chrome 135.0.7049.52,Inappropriate implementation in Custom Tabs,https://chromereleases.googleblog.com/2025/04/stable-channel-update-for-desktop.html
+2025-04-01,Google Chrome,Google,CVE-2025-3071,low,,135.0.7049.52,Chrome 135.0.7049.52,Inappropriate implementation in Navigations,https://chromereleases.googleblog.com/2025/04/stable-channel-update-for-desktop.html
+2025-04-01,Google Chrome,Google,CVE-2025-3070,medium,,135.0.7049.52,Chrome 135.0.7049.52,Insufficient validation of untrusted input in Extensions,https://chromereleases.googleblog.com/2025/04/stable-channel-update-for-desktop.html
+2025-04-01,Google Chrome,Google,CVE-2025-3069,medium,,135.0.7049.52,Chrome 135.0.7049.52,Inappropriate implementation in Extensions,https://chromereleases.googleblog.com/2025/04/stable-channel-update-for-desktop.html
+2025-04-01,Google Chrome,Google,CVE-2025-3068,medium,,135.0.7049.52,Chrome 135.0.7049.52,Inappropriate implementation in Intents,https://chromereleases.googleblog.com/2025/04/stable-channel-update-for-desktop.html
+2025-04-01,Google Chrome,Google,CVE-2025-3067,medium,,135.0.7049.52,Chrome 135.0.7049.52,Inappropriate implementation in Custom Tabs,https://chromereleases.googleblog.com/2025/04/stable-channel-update-for-desktop.html
+2025-04-01,Firefox ESR,Mozilla,CVE-2025-3030,high,,128.9,MFSA 2025-22,"Memory safety bugs fixed in Firefox 137, Thunderbird 137, Firefox ESR 128.9, and Thunderbird 128.9",https://www.mozilla.org/en-US/security/advisories/mfsa2025-22/
+2025-04-01,Firefox ESR,Mozilla,CVE-2025-3029,medium,,128.9,MFSA 2025-22,URL Bar Spoofing via non-BMP Unicode characters,https://www.mozilla.org/en-US/security/advisories/mfsa2025-22/
+2025-04-01,Firefox ESR,Mozilla,CVE-2025-3028,high,,128.9,MFSA 2025-22,Use-after-free triggered by XSLTProcessor,https://www.mozilla.org/en-US/security/advisories/mfsa2025-22/
+2025-04-01,Firefox ESR,Mozilla,CVE-2025-3028,high,,115.22,MFSA 2025-21,Use-after-free triggered by XSLTProcessor,https://www.mozilla.org/en-US/security/advisories/mfsa2025-21/
+2025-04-01,Firefox,Mozilla,CVE-2025-3035,medium,,137,MFSA 2025-20,Tab title disclosure across pages when using AI chatbot,https://www.mozilla.org/en-US/security/advisories/mfsa2025-20/
+2025-04-01,Firefox,Mozilla,CVE-2025-3034,high,,137,MFSA 2025-20,Memory safety bugs fixed in Firefox 137 and Thunderbird 137,https://www.mozilla.org/en-US/security/advisories/mfsa2025-20/
+2025-04-01,Firefox,Mozilla,CVE-2025-3033,low,,137,MFSA 2025-20,Opening local .url files could lead to another file being opened,https://www.mozilla.org/en-US/security/advisories/mfsa2025-20/
+2025-04-01,Firefox,Mozilla,CVE-2025-3032,medium,,137,MFSA 2025-20,Leaking file descriptors from the fork server,https://www.mozilla.org/en-US/security/advisories/mfsa2025-20/
+2025-04-01,Firefox,Mozilla,CVE-2025-3031,medium,,137,MFSA 2025-20,JIT optimization bug with different stack slot sizes,https://www.mozilla.org/en-US/security/advisories/mfsa2025-20/
+2025-04-01,Firefox,Mozilla,CVE-2025-3030,high,,137,MFSA 2025-20,"Memory safety bugs fixed in Firefox 137, Thunderbird 137, Firefox ESR 128.9, and Thunderbird 128.9",https://www.mozilla.org/en-US/security/advisories/mfsa2025-20/
+2025-04-01,Firefox,Mozilla,CVE-2025-3029,medium,,137,MFSA 2025-20,URL bar spoofing via non-BMP Unicode characters,https://www.mozilla.org/en-US/security/advisories/mfsa2025-20/
+2025-04-01,Firefox,Mozilla,CVE-2025-3028,high,,137,MFSA 2025-20,Use-after-free triggered by XSLTProcessor,https://www.mozilla.org/en-US/security/advisories/mfsa2025-20/

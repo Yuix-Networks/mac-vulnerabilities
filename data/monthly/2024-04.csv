@@ -1,0 +1,62 @@
+date,product,vendor,id,severity,exploited,fixed_in,advisory,title,url
+2024-04-30,Google Chrome,Google,CVE-2024-4368,high,,124.0.6367.118,Chrome 124.0.6367.118,Use after free in Dawn,https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_30.html
+2024-04-30,Google Chrome,Google,CVE-2024-4331,high,,124.0.6367.118,Chrome 124.0.6367.118,Use after free in Picture In Picture,https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_30.html
+2024-04-24,Google Chrome,Google,CVE-2024-4060,high,,124.0.6367.78,Chrome 124.0.6367.78,Use after free in Dawn,https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_24.html
+2024-04-24,Google Chrome,Google,CVE-2024-4059,high,,124.0.6367.78,Chrome 124.0.6367.78,Out of bounds read in V8 API,https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_24.html
+2024-04-24,Google Chrome,Google,CVE-2024-4058,critical,,124.0.6367.78,Chrome 124.0.6367.78,Type Confusion in ANGLE,https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_24.html
+2024-04-16,Thunderbird,Mozilla,CVE-2024-3864,high,,115.10,MFSA 2024-20,"Memory safety bug fixed in Firefox 125, Firefox ESR 115.10, and Thunderbird 115.10",https://www.mozilla.org/en-US/security/advisories/mfsa2024-20/
+2024-04-16,Thunderbird,Mozilla,CVE-2024-3863,medium,,115.10,MFSA 2024-20,Download Protections were bypassed by .xrm-ms files on Windows,https://www.mozilla.org/en-US/security/advisories/mfsa2024-20/
+2024-04-16,Thunderbird,Mozilla,CVE-2024-3861,medium,,115.10,MFSA 2024-20,Potential use-after-free due to AlignedBuffer self-move,https://www.mozilla.org/en-US/security/advisories/mfsa2024-20/
+2024-04-16,Thunderbird,Mozilla,CVE-2024-3859,medium,,115.10,MFSA 2024-20,Integer-overflow led to out-of-bounds-read in the OpenType sanitizer,https://www.mozilla.org/en-US/security/advisories/mfsa2024-20/
+2024-04-16,Thunderbird,Mozilla,CVE-2024-3857,high,,115.10,MFSA 2024-20,Incorrect JITting of arguments led to use-after-free during garbage collection,https://www.mozilla.org/en-US/security/advisories/mfsa2024-20/
+2024-04-16,Thunderbird,Mozilla,CVE-2024-3854,high,,115.10,MFSA 2024-20,Out-of-bounds-read after mis-optimized switch statement,https://www.mozilla.org/en-US/security/advisories/mfsa2024-20/
+2024-04-16,Thunderbird,Mozilla,CVE-2024-3852,high,,115.10,MFSA 2024-20,GetBoundName in the JIT returned the wrong object,https://www.mozilla.org/en-US/security/advisories/mfsa2024-20/
+2024-04-16,Thunderbird,Mozilla,CVE-2024-3302,low,,115.10,MFSA 2024-20,Denial of Service using HTTP/2 CONTINUATION frames,https://www.mozilla.org/en-US/security/advisories/mfsa2024-20/
+2024-04-16,Thunderbird,Mozilla,CVE-2024-2609,medium,,115.10,MFSA 2024-20,Permission prompt input delay could expire when not in focus,https://www.mozilla.org/en-US/security/advisories/mfsa2024-20/
+2024-04-16,Google Chrome,Google,CVE-2024-7021,medium,,124.0.6367.60,Chrome 124.0.6367.60,Inappropriate implementation in Autofill,https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_16.html
+2024-04-16,Google Chrome,Google,CVE-2024-3914,high,,124.0.6367.60,Chrome 124.0.6367.60,Use after free in V8,https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_16.html
+2024-04-16,Google Chrome,Google,CVE-2024-3847,low,,124.0.6367.60,Chrome 124.0.6367.60,Insufficient policy enforcement in WebUI,https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_16.html
+2024-04-16,Google Chrome,Google,CVE-2024-3846,low,,124.0.6367.60,Chrome 124.0.6367.60,Inappropriate implementation in Prompts,https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_16.html
+2024-04-16,Google Chrome,Google,CVE-2024-3845,low,,124.0.6367.60,Chrome 124.0.6367.60,Inappropriate implementation in Network,https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_16.html
+2024-04-16,Google Chrome,Google,CVE-2024-3844,low,,124.0.6367.60,Chrome 124.0.6367.60,Inappropriate implementation in Extensions,https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_16.html
+2024-04-16,Google Chrome,Google,CVE-2024-3843,medium,,124.0.6367.60,Chrome 124.0.6367.60,Insufficient data validation in Downloads,https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_16.html
+2024-04-16,Google Chrome,Google,CVE-2024-3841,medium,,124.0.6367.60,Chrome 124.0.6367.60,Insufficient data validation in Browser Switcher,https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_16.html
+2024-04-16,Google Chrome,Google,CVE-2024-3840,medium,,124.0.6367.60,Chrome 124.0.6367.60,Insufficient policy enforcement in Site Isolation,https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_16.html
+2024-04-16,Google Chrome,Google,CVE-2024-3839,medium,,124.0.6367.60,Chrome 124.0.6367.60,Out of bounds read in Fonts,https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_16.html
+2024-04-16,Google Chrome,Google,CVE-2024-3838,medium,,124.0.6367.60,Chrome 124.0.6367.60,Inappropriate implementation in Autofill,https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_16.html
+2024-04-16,Google Chrome,Google,CVE-2024-3837,medium,,124.0.6367.60,Chrome 124.0.6367.60,Use after free in QUIC,https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_16.html
+2024-04-16,Google Chrome,Google,CVE-2024-3834,high,,124.0.6367.60,Chrome 124.0.6367.60,Use after free in Downloads,https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_16.html
+2024-04-16,Google Chrome,Google,CVE-2024-3833,high,,124.0.6367.60,Chrome 124.0.6367.60,Object corruption in WebAssembly,https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_16.html
+2024-04-16,Google Chrome,Google,CVE-2024-3832,high,,124.0.6367.60,Chrome 124.0.6367.60,Object corruption in V8,https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_16.html
+2024-04-16,Google Chrome,Google,CVE-2024-2625,high,,124.0.6367.60,Chrome 124.0.6367.60,Object lifecycle issue in V8,https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_16.html
+2024-04-16,Firefox ESR,Mozilla,CVE-2024-3864,high,,115.10,MFSA 2024-19,"Memory safety bug fixed in Firefox 125, Firefox ESR 115.10, and Thunderbird 115.10",https://www.mozilla.org/en-US/security/advisories/mfsa2024-19/
+2024-04-16,Firefox ESR,Mozilla,CVE-2024-3863,medium,,115.10,MFSA 2024-19,Download Protections were bypassed by .xrm-ms files on Windows,https://www.mozilla.org/en-US/security/advisories/mfsa2024-19/
+2024-04-16,Firefox ESR,Mozilla,CVE-2024-3861,medium,,115.10,MFSA 2024-19,Potential use-after-free due to AlignedBuffer self-move,https://www.mozilla.org/en-US/security/advisories/mfsa2024-19/
+2024-04-16,Firefox ESR,Mozilla,CVE-2024-3859,medium,,115.10,MFSA 2024-19,Integer-overflow led to out-of-bounds-read in the OpenType sanitizer,https://www.mozilla.org/en-US/security/advisories/mfsa2024-19/
+2024-04-16,Firefox ESR,Mozilla,CVE-2024-3857,high,,115.10,MFSA 2024-19,Incorrect JITting of arguments led to use-after-free during garbage collection,https://www.mozilla.org/en-US/security/advisories/mfsa2024-19/
+2024-04-16,Firefox ESR,Mozilla,CVE-2024-3854,high,,115.10,MFSA 2024-19,Out-of-bounds-read after mis-optimized switch statement,https://www.mozilla.org/en-US/security/advisories/mfsa2024-19/
+2024-04-16,Firefox ESR,Mozilla,CVE-2024-3852,high,,115.10,MFSA 2024-19,GetBoundName in the JIT returned the wrong object,https://www.mozilla.org/en-US/security/advisories/mfsa2024-19/
+2024-04-16,Firefox ESR,Mozilla,CVE-2024-3302,low,,115.10,MFSA 2024-19,Denial of Service using HTTP/2 CONTINUATION frames,https://www.mozilla.org/en-US/security/advisories/mfsa2024-19/
+2024-04-16,Firefox ESR,Mozilla,CVE-2024-2609,medium,,115.10,MFSA 2024-19,Permission prompt input delay could expire when not in focus,https://www.mozilla.org/en-US/security/advisories/mfsa2024-19/
+2024-04-16,Firefox,Mozilla,CVE-2024-5702,high,,125,MFSA 2024-18,Use-after-free in networking,https://www.mozilla.org/en-US/security/advisories/mfsa2024-18/
+2024-04-16,Firefox,Mozilla,CVE-2024-3865,high,,125,MFSA 2024-18,Memory safety bugs fixed in Firefox 125,https://www.mozilla.org/en-US/security/advisories/mfsa2024-18/
+2024-04-16,Firefox,Mozilla,CVE-2024-3864,high,,125,MFSA 2024-18,"Memory safety bug fixed in Firefox 125, Firefox ESR 115.10, and Thunderbird 115.10",https://www.mozilla.org/en-US/security/advisories/mfsa2024-18/
+2024-04-16,Firefox,Mozilla,CVE-2024-3863,medium,,125,MFSA 2024-18,Download Protections were bypassed by .xrm-ms files on Windows,https://www.mozilla.org/en-US/security/advisories/mfsa2024-18/
+2024-04-16,Firefox,Mozilla,CVE-2024-3862,medium,,125,MFSA 2024-18,Potential use of uninitialized memory in MarkStack assignment operator on self-assignment,https://www.mozilla.org/en-US/security/advisories/mfsa2024-18/
+2024-04-16,Firefox,Mozilla,CVE-2024-3861,medium,,125,MFSA 2024-18,Potential use-after-free due to AlignedBuffer self-move,https://www.mozilla.org/en-US/security/advisories/mfsa2024-18/
+2024-04-16,Firefox,Mozilla,CVE-2024-3860,medium,,125,MFSA 2024-18,Crash when tracing empty shape lists,https://www.mozilla.org/en-US/security/advisories/mfsa2024-18/
+2024-04-16,Firefox,Mozilla,CVE-2024-3859,medium,,125,MFSA 2024-18,Integer-overflow led to out-of-bounds-read in the OpenType sanitizer,https://www.mozilla.org/en-US/security/advisories/mfsa2024-18/
+2024-04-16,Firefox,Mozilla,CVE-2024-3858,high,,125,MFSA 2024-18,Corrupt pointer dereference in js::CheckTracedThing<js::Shape>,https://www.mozilla.org/en-US/security/advisories/mfsa2024-18/
+2024-04-16,Firefox,Mozilla,CVE-2024-3857,high,,125,MFSA 2024-18,Incorrect JITting of arguments led to use-after-free during garbage collection,https://www.mozilla.org/en-US/security/advisories/mfsa2024-18/
+2024-04-16,Firefox,Mozilla,CVE-2024-3856,high,,125,MFSA 2024-18,Use-after-free in WASM garbage collection,https://www.mozilla.org/en-US/security/advisories/mfsa2024-18/
+2024-04-16,Firefox,Mozilla,CVE-2024-3855,high,,125,MFSA 2024-18,Incorrect JIT optimization of MSubstr leads to out-of-bounds reads,https://www.mozilla.org/en-US/security/advisories/mfsa2024-18/
+2024-04-16,Firefox,Mozilla,CVE-2024-3854,high,,125,MFSA 2024-18,Out-of-bounds-read after mis-optimized switch statement,https://www.mozilla.org/en-US/security/advisories/mfsa2024-18/
+2024-04-16,Firefox,Mozilla,CVE-2024-3853,high,,125,MFSA 2024-18,Use-after-free if garbage collection runs during realm initialization,https://www.mozilla.org/en-US/security/advisories/mfsa2024-18/
+2024-04-16,Firefox,Mozilla,CVE-2024-3852,high,,125,MFSA 2024-18,GetBoundName in the JIT returned the wrong object,https://www.mozilla.org/en-US/security/advisories/mfsa2024-18/
+2024-04-16,Firefox,Mozilla,CVE-2024-3302,low,,125,MFSA 2024-18,Denial of Service using HTTP/2 CONTINUATION frames,https://www.mozilla.org/en-US/security/advisories/mfsa2024-18/
+2024-04-10,Google Chrome,Google,CVE-2024-3516,high,,123.0.6312.122,Chrome 123.0.6312.122,Heap buffer overflow in ANGLE,https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_10.html
+2024-04-10,Google Chrome,Google,CVE-2024-3515,high,,123.0.6312.122,Chrome 123.0.6312.122,Use after free in Dawn,https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_10.html
+2024-04-10,Google Chrome,Google,CVE-2024-3157,high,,123.0.6312.122,Chrome 123.0.6312.122,Out of bounds write in Compositing,https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_10.html
+2024-04-02,Google Chrome,Google,CVE-2024-3159,high,,123.0.6312.105,Chrome 123.0.6312.105,Out of bounds memory access in V8,https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop.html
+2024-04-02,Google Chrome,Google,CVE-2024-3158,high,,123.0.6312.105,Chrome 123.0.6312.105,Use after free in Bookmarks,https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop.html
+2024-04-02,Google Chrome,Google,CVE-2024-3156,high,,123.0.6312.105,Chrome 123.0.6312.105,Inappropriate implementation in V8,https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop.html

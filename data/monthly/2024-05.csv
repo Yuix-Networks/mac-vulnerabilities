@@ -1,0 +1,152 @@
+date,product,vendor,id,severity,exploited,fixed_in,advisory,title,url
+2024-05-30,Google Chrome,Google,CVE-2024-5499,high,,125.0.6422.141,Chrome 125.0.6422.141,Out of bounds write in Streams API,https://chromereleases.googleblog.com/2024/05/stable-channel-update-for-desktop_30.html
+2024-05-30,Google Chrome,Google,CVE-2024-5498,high,,125.0.6422.141,Chrome 125.0.6422.141,Use after free in Presentation API,https://chromereleases.googleblog.com/2024/05/stable-channel-update-for-desktop_30.html
+2024-05-30,Google Chrome,Google,CVE-2024-5497,high,,125.0.6422.141,Chrome 125.0.6422.141,Out of bounds memory access in Browser UI,https://chromereleases.googleblog.com/2024/05/stable-channel-update-for-desktop_30.html
+2024-05-30,Google Chrome,Google,CVE-2024-5496,high,,125.0.6422.141,Chrome 125.0.6422.141,Use after free in Media Session,https://chromereleases.googleblog.com/2024/05/stable-channel-update-for-desktop_30.html
+2024-05-30,Google Chrome,Google,CVE-2024-5495,high,,125.0.6422.141,Chrome 125.0.6422.141,Use after free in Dawn,https://chromereleases.googleblog.com/2024/05/stable-channel-update-for-desktop_30.html
+2024-05-30,Google Chrome,Google,CVE-2024-5494,high,,125.0.6422.141,Chrome 125.0.6422.141,Use after free in Dawn,https://chromereleases.googleblog.com/2024/05/stable-channel-update-for-desktop_30.html
+2024-05-30,Google Chrome,Google,CVE-2024-5493,high,,125.0.6422.141,Chrome 125.0.6422.141,Heap buffer overflow in WebRTC,https://chromereleases.googleblog.com/2024/05/stable-channel-update-for-desktop_30.html
+2024-05-23,Google Chrome,Google,CVE-2024-5274,high,yes,125.0.6422.112,Chrome 125.0.6422.112,Type Confusion in V8,https://chromereleases.googleblog.com/2024/05/stable-channel-update-for-desktop_23.html
+2024-05-21,Google Chrome,Google,CVE-2024-5160,high,,125.0.6422.76,Chrome 125.0.6422.76,Heap buffer overflow in Dawn,https://chromereleases.googleblog.com/2024/05/stable-channel-update-for-desktop_21.html
+2024-05-21,Google Chrome,Google,CVE-2024-5159,high,,125.0.6422.76,Chrome 125.0.6422.76,Heap buffer overflow in ANGLE,https://chromereleases.googleblog.com/2024/05/stable-channel-update-for-desktop_21.html
+2024-05-21,Google Chrome,Google,CVE-2024-5158,high,,125.0.6422.76,Chrome 125.0.6422.76,Type Confusion in V8,https://chromereleases.googleblog.com/2024/05/stable-channel-update-for-desktop_21.html
+2024-05-21,Google Chrome,Google,CVE-2024-5157,high,,125.0.6422.76,Chrome 125.0.6422.76,Use after free in Scheduling,https://chromereleases.googleblog.com/2024/05/stable-channel-update-for-desktop_21.html
+2024-05-15,Thunderbird,Mozilla,CVE-2024-4777,medium,,115.11,MFSA 2024-23,"Memory safety bugs fixed in Firefox 126, Firefox ESR 115.11, and Thunderbird 115.11",https://www.mozilla.org/en-US/security/advisories/mfsa2024-23/
+2024-05-15,Thunderbird,Mozilla,CVE-2024-4770,medium,,115.11,MFSA 2024-23,Use-after-free could occur when printing to PDF,https://www.mozilla.org/en-US/security/advisories/mfsa2024-23/
+2024-05-15,Thunderbird,Mozilla,CVE-2024-4769,medium,,115.11,MFSA 2024-23,Cross-origin responses could be distinguished between script and non-script content-types,https://www.mozilla.org/en-US/security/advisories/mfsa2024-23/
+2024-05-15,Thunderbird,Mozilla,CVE-2024-4768,medium,,115.11,MFSA 2024-23,Potential permissions request bypass via clickjacking,https://www.mozilla.org/en-US/security/advisories/mfsa2024-23/
+2024-05-15,Thunderbird,Mozilla,CVE-2024-4767,medium,,115.11,MFSA 2024-23,IndexedDB files retained in private browsing mode,https://www.mozilla.org/en-US/security/advisories/mfsa2024-23/
+2024-05-15,Thunderbird,Mozilla,CVE-2024-4367,high,,115.11,MFSA 2024-23,Arbitrary JavaScript execution in PDF.js,https://www.mozilla.org/en-US/security/advisories/mfsa2024-23/
+2024-05-15,Google Chrome,Google,CVE-2024-4950,low,,125.0.6422.60,Chrome 125.0.6422.60,Inappropriate implementation in Downloads,https://chromereleases.googleblog.com/2024/05/stable-channel-update-for-desktop_15.html
+2024-05-15,Google Chrome,Google,CVE-2024-4949,medium,,125.0.6422.60,Chrome 125.0.6422.60,Use after free in V8,https://chromereleases.googleblog.com/2024/05/stable-channel-update-for-desktop_15.html
+2024-05-15,Google Chrome,Google,CVE-2024-4948,high,,125.0.6422.60,Chrome 125.0.6422.60,Use after free in Dawn,https://chromereleases.googleblog.com/2024/05/stable-channel-update-for-desktop_15.html
+2024-05-15,Google Chrome,Google,CVE-2024-4947,high,yes,125.0.6422.60,Chrome 125.0.6422.60,Type Confusion in V8,https://chromereleases.googleblog.com/2024/05/stable-channel-update-for-desktop_15.html
+2024-05-14,Firefox ESR,Mozilla,CVE-2024-4777,medium,,115.11,MFSA 2024-22,"Memory safety bugs fixed in Firefox 126, Firefox ESR 115.11, and Thunderbird 115.11",https://www.mozilla.org/en-US/security/advisories/mfsa2024-22/
+2024-05-14,Firefox ESR,Mozilla,CVE-2024-4770,medium,,115.11,MFSA 2024-22,Use-after-free could occur when printing to PDF,https://www.mozilla.org/en-US/security/advisories/mfsa2024-22/
+2024-05-14,Firefox ESR,Mozilla,CVE-2024-4769,medium,,115.11,MFSA 2024-22,Cross-origin responses could be distinguished between script and non-script content-types,https://www.mozilla.org/en-US/security/advisories/mfsa2024-22/
+2024-05-14,Firefox ESR,Mozilla,CVE-2024-4768,medium,,115.11,MFSA 2024-22,Potential permissions request bypass via clickjacking,https://www.mozilla.org/en-US/security/advisories/mfsa2024-22/
+2024-05-14,Firefox ESR,Mozilla,CVE-2024-4767,medium,,115.11,MFSA 2024-22,IndexedDB files retained in private browsing mode,https://www.mozilla.org/en-US/security/advisories/mfsa2024-22/
+2024-05-14,Firefox ESR,Mozilla,CVE-2024-4367,high,,115.11,MFSA 2024-22,Arbitrary JavaScript execution in PDF.js,https://www.mozilla.org/en-US/security/advisories/mfsa2024-22/
+2024-05-14,Firefox,Mozilla,CVE-2024-4778,medium,,126,MFSA 2024-21,Memory safety bugs fixed in Firefox 126,https://www.mozilla.org/en-US/security/advisories/mfsa2024-21/
+2024-05-14,Firefox,Mozilla,CVE-2024-4777,medium,,126,MFSA 2024-21,"Memory safety bugs fixed in Firefox 126, Firefox ESR 115.11, and Thunderbird 115.11",https://www.mozilla.org/en-US/security/advisories/mfsa2024-21/
+2024-05-14,Firefox,Mozilla,CVE-2024-4776,low,,126,MFSA 2024-21,Window may remain disabled after file dialog is shown in full-screen,https://www.mozilla.org/en-US/security/advisories/mfsa2024-21/
+2024-05-14,Firefox,Mozilla,CVE-2024-4775,low,,126,MFSA 2024-21,Invalid memory access in the built-in profiler,https://www.mozilla.org/en-US/security/advisories/mfsa2024-21/
+2024-05-14,Firefox,Mozilla,CVE-2024-4774,low,,126,MFSA 2024-21,Undefined behavior in ShmemCharMapHashEntry(),https://www.mozilla.org/en-US/security/advisories/mfsa2024-21/
+2024-05-14,Firefox,Mozilla,CVE-2024-4773,low,,126,MFSA 2024-21,URL bar could be cleared after network error,https://www.mozilla.org/en-US/security/advisories/mfsa2024-21/
+2024-05-14,Firefox,Mozilla,CVE-2024-4772,low,,126,MFSA 2024-21,Use of insecure rand() function to generate nonce,https://www.mozilla.org/en-US/security/advisories/mfsa2024-21/
+2024-05-14,Firefox,Mozilla,CVE-2024-4771,medium,,126,MFSA 2024-21,Failed allocation could lead to use-after-free,https://www.mozilla.org/en-US/security/advisories/mfsa2024-21/
+2024-05-14,Firefox,Mozilla,CVE-2024-4770,medium,,126,MFSA 2024-21,Use-after-free could occur when printing to PDF,https://www.mozilla.org/en-US/security/advisories/mfsa2024-21/
+2024-05-14,Firefox,Mozilla,CVE-2024-4769,medium,,126,MFSA 2024-21,Cross-origin responses could be distinguished between script and non-script content-types,https://www.mozilla.org/en-US/security/advisories/mfsa2024-21/
+2024-05-14,Firefox,Mozilla,CVE-2024-4768,medium,,126,MFSA 2024-21,Potential permissions request bypass via clickjacking,https://www.mozilla.org/en-US/security/advisories/mfsa2024-21/
+2024-05-14,Firefox,Mozilla,CVE-2024-4767,medium,,126,MFSA 2024-21,IndexedDB files retained in private browsing mode,https://www.mozilla.org/en-US/security/advisories/mfsa2024-21/
+2024-05-14,Firefox,Mozilla,CVE-2024-4766,medium,,126,MFSA 2024-21,Fullscreen notification could have been obscured on Firefox for Android,https://www.mozilla.org/en-US/security/advisories/mfsa2024-21/
+2024-05-14,Firefox,Mozilla,CVE-2024-4765,medium,,126,MFSA 2024-21,Web application manifests could have been overwritten via hash collision,https://www.mozilla.org/en-US/security/advisories/mfsa2024-21/
+2024-05-14,Firefox,Mozilla,CVE-2024-4764,high,,126,MFSA 2024-21,Use-after-free when audio input connected with multiple consumers,https://www.mozilla.org/en-US/security/advisories/mfsa2024-21/
+2024-05-14,Firefox,Mozilla,CVE-2024-4367,high,,126,MFSA 2024-21,Arbitrary JavaScript execution in PDF.js,https://www.mozilla.org/en-US/security/advisories/mfsa2024-21/
+2024-05-14,Firefox,Mozilla,CVE-2024-10941,low,,126,MFSA 2024-21,Browser crash from invalid URI,https://www.mozilla.org/en-US/security/advisories/mfsa2024-21/
+2024-05-13,macOS,Apple,CVE-2024-40771,,,Sonoma 14.5,macOS Sonoma 14.5,AVEVideoEncoder: An app may be able to execute arbitrary code with kernel privileges,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27885,,,Sonoma 14.5,macOS Sonoma 14.5,PackageKit: An app may be able to modify protected parts of the file system,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27884,,,Sonoma 14.5,macOS Sonoma 14.5,Transparency: An app may be able to access user-sensitive data,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27857,,,Sonoma 14.5,macOS Sonoma 14.5,Metal: A remote attacker may be able to cause unexpected app termination or arbitrary code execution,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27856,,,Sonoma 14.5,macOS Sonoma 14.5,WebKit: Processing a file may lead to unexpected app termination or arbitrary code execution,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27855,,,Sonoma 14.5,macOS Sonoma 14.5,Shortcuts: A shortcut may be able to use sensitive data with certain actions without prompting the user,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27851,,,Sonoma 14.5,macOS Sonoma 14.5,WebKit: Processing maliciously crafted web content may lead to arbitrary code execution,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27850,,,Sonoma 14.5,macOS Sonoma 14.5,WebKit: A maliciously crafted webpage may be able to fingerprint the user,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27848,,,Sonoma 14.5,macOS Sonoma 14.5,StorageKit: A malicious app may be able to gain root privileges,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27847,,,Sonoma 14.5,macOS Sonoma 14.5,Sync Services: An app may be able to bypass Privacy preferences,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27844,,,Sonoma 14.5,macOS Sonoma 14.5,Safari: A website's permission dialog may persist after navigation away from the site,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27843,,,Sonoma 14.5,macOS Sonoma 14.5,SharedFileList: An app may be able to elevate privileges,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27842,,,Sonoma 14.5,macOS Sonoma 14.5,udf: An app may be able to execute arbitrary code with kernel privileges,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27841,,,Sonoma 14.5,macOS Sonoma 14.5,AVEVideoEncoder: An app may be able to disclose kernel memory,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27838,,,Sonoma 14.5,macOS Sonoma 14.5,WebKit: A maliciously crafted webpage may be able to fingerprint the user,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27837,,,Sonoma 14.5,macOS Sonoma 14.5,AppleMobileFileIntegrity: A local attacker may gain access to Keychain items,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27836,,,Sonoma 14.5,macOS Sonoma 14.5,ImageIO: Processing a maliciously crafted image may lead to arbitrary code execution,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27834,,,Sonoma 14.5,macOS Sonoma 14.5,WebKit: An attacker with arbitrary read and write capability may be able to bypass Pointer Authentication,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27832,,,Sonoma 14.5,macOS Sonoma 14.5,Disk Images: An app may be able to elevate privileges,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27831,,,Sonoma 14.5,macOS Sonoma 14.5,CoreMedia: Processing a file may lead to unexpected app termination or arbitrary code execution,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27830,,,Sonoma 14.5,macOS Sonoma 14.5,WebKit Canvas: A maliciously crafted webpage may be able to fingerprint the user,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27829,,,Sonoma 14.5,macOS Sonoma 14.5,AppleVA: Processing a file may lead to unexpected app termination or arbitrary code execution,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27827,,,Sonoma 14.5,macOS Sonoma 14.5,Finder: An app may be able to read arbitrary files,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27826,,,Sonoma 14.5,macOS Sonoma 14.5,Apple Neural Engine: A local attacker may be able to cause unexpected system shutdown,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27825,,,Sonoma 14.5,macOS Sonoma 14.5,AppleMobileFileIntegrity: An app may be able to bypass certain Privacy preferences,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27824,,,Sonoma 14.5,macOS Sonoma 14.5,PackageKit: An app may be able to elevate privileges,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27823,,,Sonoma 14.5,macOS Sonoma 14.5,Kernel: An attacker in a privileged network position may be able to spoof network packets,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27822,,,Sonoma 14.5,macOS Sonoma 14.5,PackageKit: An app may be able to gain root privileges,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27821,,,Sonoma 14.5,macOS Sonoma 14.5,Shortcuts: A shortcut may output sensitive user data without consent,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27820,,,Sonoma 14.5,macOS Sonoma 14.5,WebKit Web Inspector: Processing web content may lead to arbitrary code execution,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27818,,,Sonoma 14.5,macOS Sonoma 14.5,Kernel: An attacker may be able to cause unexpected app termination or arbitrary code execution,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27817,,,Sonoma 14.5,macOS Sonoma 14.5,CoreMedia: An app may be able to execute arbitrary code with kernel privileges,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27816,,,Sonoma 14.5,macOS Sonoma 14.5,AppleMobileFileIntegrity: An attacker may be able to access user data,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27815,,,Sonoma 14.5,macOS Sonoma 14.5,Kernel: An app may be able to execute arbitrary code with kernel privileges,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27813,,,Sonoma 14.5,macOS Sonoma 14.5,PrintCenter: An app may be able to execute arbitrary code out of its sandbox or with certain elevated privileges,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27811,,,Sonoma 14.5,macOS Sonoma 14.5,libiconv: An app may be able to elevate privileges,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27810,,,Sonoma 14.5,macOS Sonoma 14.5,Maps: An app may be able to read sensitive location information,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27808,,,Sonoma 14.5,macOS Sonoma 14.5,WebKit: Processing web content may lead to arbitrary code execution,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27806,,,Sonoma 14.5,macOS Sonoma 14.5,Spotlight: An app may be able to access sensitive user data,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27805,,,Sonoma 14.5,macOS Sonoma 14.5,Core Data: An app may be able to access sensitive user data,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27804,,,Sonoma 14.5,macOS Sonoma 14.5,AppleAVD: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27802,,,Sonoma 14.5,macOS Sonoma 14.5,Metal: Processing a maliciously crafted file may lead to unexpected app termination or arbitrary code execution,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27801,,,Sonoma 14.5,macOS Sonoma 14.5,Foundation: An app may be able to elevate privileges,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27800,,,Sonoma 14.5,macOS Sonoma 14.5,Messages: Processing a maliciously crafted message may lead to a denial-of-service,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27799,,,Sonoma 14.5,macOS Sonoma 14.5,IOHIDFamily: An unprivileged app may be able to log keystrokes in other apps including those using secure input mode,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27798,,,Sonoma 14.5,macOS Sonoma 14.5,StorageKit: An attacker may be able to elevate privileges,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-27796,,,Sonoma 14.5,macOS Sonoma 14.5,Voice Control: An attacker may be able to elevate privileges,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-23282,,,Sonoma 14.5,macOS Sonoma 14.5,Mail: A maliciously crafted email may be able to initiate FaceTime calls without user authorization,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-23251,,,Sonoma 14.5,macOS Sonoma 14.5,Mail: An attacker with physical access may be able to leak Mail account credentials,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-23236,,,Sonoma 14.5,macOS Sonoma 14.5,CFNetwork: An app may be able to read arbitrary files,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2023-42893,,,Sonoma 14.5,macOS Sonoma 14.5,Libsystem: An app may be able to access protected user data,https://support.apple.com/en-us/120903
+2024-05-13,macOS,Apple,CVE-2024-40771,,,Ventura 13.6.7,macOS Ventura 13.6.7,AVEVideoEncoder: An app may be able to execute arbitrary code with kernel privileges,https://support.apple.com/en-us/120900
+2024-05-13,macOS,Apple,CVE-2024-27885,,,Ventura 13.6.7,macOS Ventura 13.6.7,PackageKit: An app may be able to modify protected parts of the file system,https://support.apple.com/en-us/120900
+2024-05-13,macOS,Apple,CVE-2024-27855,,,Ventura 13.6.7,macOS Ventura 13.6.7,Shortcuts: A shortcut may be able to use sensitive data with certain actions without prompting the user,https://support.apple.com/en-us/120900
+2024-05-13,macOS,Apple,CVE-2024-27847,,,Ventura 13.6.7,macOS Ventura 13.6.7,Sync Services: An app may be able to bypass Privacy preferences,https://support.apple.com/en-us/120900
+2024-05-13,macOS,Apple,CVE-2024-27843,,,Ventura 13.6.7,macOS Ventura 13.6.7,SharedFileList: An app may be able to elevate privileges,https://support.apple.com/en-us/120900
+2024-05-13,macOS,Apple,CVE-2024-27840,,,Ventura 13.6.7,macOS Ventura 13.6.7,Kernel: An attacker that has already achieved kernel code execution may be able to bypass kernel memory protections,https://support.apple.com/en-us/120900
+2024-05-13,macOS,Apple,CVE-2024-27831,,,Ventura 13.6.7,macOS Ventura 13.6.7,CoreMedia: Processing a file may lead to unexpected app termination or arbitrary code execution,https://support.apple.com/en-us/120900
+2024-05-13,macOS,Apple,CVE-2024-27827,,,Ventura 13.6.7,macOS Ventura 13.6.7,Finder: An app may be able to read arbitrary files,https://support.apple.com/en-us/120900
+2024-05-13,macOS,Apple,CVE-2024-27824,,,Ventura 13.6.7,macOS Ventura 13.6.7,PackageKit: An app may be able to elevate privileges,https://support.apple.com/en-us/120900
+2024-05-13,macOS,Apple,CVE-2024-27823,,,Ventura 13.6.7,macOS Ventura 13.6.7,Kernel: An attacker in a privileged network position may be able to spoof network packets,https://support.apple.com/en-us/120900
+2024-05-13,macOS,Apple,CVE-2024-27817,,,Ventura 13.6.7,macOS Ventura 13.6.7,CoreMedia: An app may be able to execute arbitrary code with kernel privileges,https://support.apple.com/en-us/120900
+2024-05-13,macOS,Apple,CVE-2024-27810,,,Ventura 13.6.7,macOS Ventura 13.6.7,Maps: An app may be able to read sensitive location information,https://support.apple.com/en-us/120900
+2024-05-13,macOS,Apple,CVE-2024-27806,,,Ventura 13.6.7,macOS Ventura 13.6.7,Spotlight: An app may be able to access sensitive user data,https://support.apple.com/en-us/120900
+2024-05-13,macOS,Apple,CVE-2024-27805,,,Ventura 13.6.7,macOS Ventura 13.6.7,Core Data: An app may be able to access sensitive user data,https://support.apple.com/en-us/120900
+2024-05-13,macOS,Apple,CVE-2024-27802,,,Ventura 13.6.7,macOS Ventura 13.6.7,Metal: Processing a maliciously crafted file may lead to unexpected app termination or arbitrary code execution,https://support.apple.com/en-us/120900
+2024-05-13,macOS,Apple,CVE-2024-27800,,,Ventura 13.6.7,macOS Ventura 13.6.7,Messages: Processing a maliciously crafted message may lead to a denial-of-service,https://support.apple.com/en-us/120900
+2024-05-13,macOS,Apple,CVE-2024-27799,,,Ventura 13.6.7,macOS Ventura 13.6.7,IOHIDFamily: An unprivileged app may be able to log keystrokes in other apps including those using secure input mode,https://support.apple.com/en-us/120900
+2024-05-13,macOS,Apple,CVE-2024-27798,,,Ventura 13.6.7,macOS Ventura 13.6.7,StorageKit: A user may be able to elevate privileges,https://support.apple.com/en-us/120900
+2024-05-13,macOS,Apple,CVE-2024-27796,,,Ventura 13.6.7,macOS Ventura 13.6.7,Voice Control: A user may be able to elevate privileges,https://support.apple.com/en-us/120900
+2024-05-13,macOS,Apple,CVE-2024-27789,,,Ventura 13.6.7,macOS Ventura 13.6.7,Foundation: An app may be able to access user-sensitive data,https://support.apple.com/en-us/120900
+2024-05-13,macOS,Apple,CVE-2024-23296,,yes,Ventura 13.6.7,macOS Ventura 13.6.7,RTKit: An attacker with arbitrary kernel read and write capability may be able to bypass kernel memory protections. Apple is aware of a report that this issue may have been exploited.,https://support.apple.com/en-us/120900
+2024-05-13,macOS,Apple,CVE-2023-42861,,,Ventura 13.6.7,macOS Ventura 13.6.7,Login Window: An attacker with knowledge of a standard user's credentials can unlock another standard user's locked screen on the same Mac,https://support.apple.com/en-us/120900
+2024-05-13,macOS,Apple,CVE-2024-40771,,,Monterey 12.7.5,macOS Monterey 12.7.5,AVEVideoEncoder: An app may be able to execute arbitrary code with kernel privileges,https://support.apple.com/en-us/120899
+2024-05-13,macOS,Apple,CVE-2024-27885,,,Monterey 12.7.5,macOS Monterey 12.7.5,PackageKit: An app may be able to modify protected parts of the file system,https://support.apple.com/en-us/120899
+2024-05-13,macOS,Apple,CVE-2024-27847,,,Monterey 12.7.5,macOS Monterey 12.7.5,Sync Services: An app may be able to bypass Privacy preferences,https://support.apple.com/en-us/120899
+2024-05-13,macOS,Apple,CVE-2024-27843,,,Monterey 12.7.5,macOS Monterey 12.7.5,SharedFileList: An app may be able to elevate privileges,https://support.apple.com/en-us/120899
+2024-05-13,macOS,Apple,CVE-2024-27840,,,Monterey 12.7.5,macOS Monterey 12.7.5,Kernel: An attacker that has already achieved kernel code execution may be able to bypass kernel memory protections,https://support.apple.com/en-us/120899
+2024-05-13,macOS,Apple,CVE-2024-27831,,,Monterey 12.7.5,macOS Monterey 12.7.5,CoreMedia: Processing a file may lead to unexpected app termination or arbitrary code execution,https://support.apple.com/en-us/120899
+2024-05-13,macOS,Apple,CVE-2024-27824,,,Monterey 12.7.5,macOS Monterey 12.7.5,PackageKit: An app may be able to elevate privileges,https://support.apple.com/en-us/120899
+2024-05-13,macOS,Apple,CVE-2024-27823,,,Monterey 12.7.5,macOS Monterey 12.7.5,Kernel: An attacker in a privileged network position may be able to spoof network packets,https://support.apple.com/en-us/120899
+2024-05-13,macOS,Apple,CVE-2024-27817,,,Monterey 12.7.5,macOS Monterey 12.7.5,CoreMedia: An app may be able to execute arbitrary code with kernel privileges,https://support.apple.com/en-us/120899
+2024-05-13,macOS,Apple,CVE-2024-27810,,,Monterey 12.7.5,macOS Monterey 12.7.5,Maps: An app may be able to read sensitive location information,https://support.apple.com/en-us/120899
+2024-05-13,macOS,Apple,CVE-2024-27806,,,Monterey 12.7.5,macOS Monterey 12.7.5,Spotlight: An app may be able to access sensitive user data,https://support.apple.com/en-us/120899
+2024-05-13,macOS,Apple,CVE-2024-27805,,,Monterey 12.7.5,macOS Monterey 12.7.5,Core Data: An app may be able to access sensitive user data,https://support.apple.com/en-us/120899
+2024-05-13,macOS,Apple,CVE-2024-27802,,,Monterey 12.7.5,macOS Monterey 12.7.5,Metal: Processing a maliciously crafted file may lead to unexpected app termination or arbitrary code execution,https://support.apple.com/en-us/120899
+2024-05-13,macOS,Apple,CVE-2024-27800,,,Monterey 12.7.5,macOS Monterey 12.7.5,Messages: Processing a maliciously crafted message may lead to a denial-of-service,https://support.apple.com/en-us/120899
+2024-05-13,macOS,Apple,CVE-2024-27799,,,Monterey 12.7.5,macOS Monterey 12.7.5,IOHIDFamily: An unprivileged app may be able to log keystrokes in other apps including those using secure input mode,https://support.apple.com/en-us/120899
+2024-05-13,macOS,Apple,CVE-2024-27798,,,Monterey 12.7.5,macOS Monterey 12.7.5,Disk Management: A user may be able to elevate privileges,https://support.apple.com/en-us/120899
+2024-05-13,macOS,Apple,CVE-2024-27796,,,Monterey 12.7.5,macOS Monterey 12.7.5,Voice Control: A user may be able to elevate privileges,https://support.apple.com/en-us/120899
+2024-05-13,macOS,Apple,CVE-2024-27789,,,Monterey 12.7.5,macOS Monterey 12.7.5,Foundation: An app may be able to access user-sensitive data,https://support.apple.com/en-us/120899
+2024-05-13,macOS,Apple,CVE-2024-23229,,,Monterey 12.7.5,macOS Monterey 12.7.5,Find My: A malicious application may be able to access Find My data,https://support.apple.com/en-us/120899
+2024-05-13,Safari,Apple,CVE-2024-27856,,,17.5,Safari 17.5,WebKit: Processing a file may lead to unexpected app termination or arbitrary code execution,https://support.apple.com/en-us/120896
+2024-05-13,Safari,Apple,CVE-2024-27851,,,17.5,Safari 17.5,WebKit: Processing maliciously crafted web content may lead to arbitrary code execution,https://support.apple.com/en-us/120896
+2024-05-13,Safari,Apple,CVE-2024-27850,,,17.5,Safari 17.5,WebKit: A maliciously crafted webpage may be able to fingerprint the user,https://support.apple.com/en-us/120896
+2024-05-13,Safari,Apple,CVE-2024-27844,,,17.5,Safari 17.5,Safari: A website's permission dialog may persist after navigation away from the site,https://support.apple.com/en-us/120896
+2024-05-13,Safari,Apple,CVE-2024-27838,,,17.5,Safari 17.5,WebKit: A maliciously crafted webpage may be able to fingerprint the user,https://support.apple.com/en-us/120896
+2024-05-13,Safari,Apple,CVE-2024-27834,,,17.5,Safari 17.5,WebKit: An attacker with arbitrary read and write capability may be able to bypass Pointer Authentication,https://support.apple.com/en-us/120896
+2024-05-13,Safari,Apple,CVE-2024-27833,,,17.5,Safari 17.5,WebKit: Processing maliciously crafted web content may lead to arbitrary code execution,https://support.apple.com/en-us/120896
+2024-05-13,Safari,Apple,CVE-2024-27830,,,17.5,Safari 17.5,WebKit Canvas: A maliciously crafted webpage may be able to fingerprint the user,https://support.apple.com/en-us/120896
+2024-05-13,Safari,Apple,CVE-2024-27820,,,17.5,Safari 17.5,WebKit Web Inspector: Processing web content may lead to arbitrary code execution,https://support.apple.com/en-us/120896
+2024-05-13,Safari,Apple,CVE-2024-27808,,,17.5,Safari 17.5,WebKit: Processing web content may lead to arbitrary code execution,https://support.apple.com/en-us/120896
+2024-05-13,Google Chrome,Google,CVE-2024-4761,high,yes,124.0.6367.207,Chrome 124.0.6367.207,Out of bounds write in V8,https://chromereleases.googleblog.com/2024/05/stable-channel-update-for-desktop_13.html
+2024-05-09,Google Chrome,Google,CVE-2024-4671,high,yes,124.0.6367.201,Chrome 124.0.6367.201,Use after free in Visuals,https://chromereleases.googleblog.com/2024/05/stable-channel-update-for-desktop_9.html
+2024-05-07,Google Chrome,Google,CVE-2024-4559,high,,124.0.6367.155,Chrome 124.0.6367.155,Heap buffer overflow in WebAudio,https://chromereleases.googleblog.com/2024/05/stable-channel-update-for-desktop_7.html
+2024-05-07,Google Chrome,Google,CVE-2024-4558,high,,124.0.6367.155,Chrome 124.0.6367.155,Use after free in ANGLE,https://chromereleases.googleblog.com/2024/05/stable-channel-update-for-desktop_7.html

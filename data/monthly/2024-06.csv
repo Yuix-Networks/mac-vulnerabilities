@@ -1,0 +1,63 @@
+date,product,vendor,id,severity,exploited,fixed_in,advisory,title,url
+2024-06-24,Google Chrome,Google,CVE-2024-6293,high,,126.0.6478.126,Chrome 126.0.6478.126,Use after free in Dawn,https://chromereleases.googleblog.com/2024/06/stable-channel-update-for-desktop_24.html
+2024-06-24,Google Chrome,Google,CVE-2024-6292,high,,126.0.6478.126,Chrome 126.0.6478.126,Use after free in Dawn,https://chromereleases.googleblog.com/2024/06/stable-channel-update-for-desktop_24.html
+2024-06-24,Google Chrome,Google,CVE-2024-6291,high,,126.0.6478.126,Chrome 126.0.6478.126,Use after free in Swiftshader,https://chromereleases.googleblog.com/2024/06/stable-channel-update-for-desktop_24.html
+2024-06-24,Google Chrome,Google,CVE-2024-6290,high,,126.0.6478.126,Chrome 126.0.6478.126,Use after free in Dawn,https://chromereleases.googleblog.com/2024/06/stable-channel-update-for-desktop_24.html
+2024-06-21,Joplin,Joplin,CVE-2023-45673,high,,2.13.3,GHSA-g8qx-5vcm-3x59,Arbitrary code execution on click of PDF links,https://github.com/laurent22/joplin/security/advisories/GHSA-g8qx-5vcm-3x59
+2024-06-21,Joplin,Joplin,CVE-2023-38506,high,,2.12.10,GHSA-m59c-9rrj-c399,XSS when pasting HTML into the rich text editor,https://github.com/laurent22/joplin/security/advisories/GHSA-m59c-9rrj-c399
+2024-06-21,Joplin,Joplin,CVE-2023-37898,high,,2.12.9,GHSA-hjmq-3qh4-g2r8,Safe mode XSS vulnerability,https://github.com/laurent22/joplin/security/advisories/GHSA-hjmq-3qh4-g2r8
+2024-06-21,Joplin,Joplin,CVE-2023-39517,high,,2.12.8,GHSA-2h88-m32f-qh5m,XSS when clicking on an untrusted `<map>` link,https://github.com/laurent22/joplin/security/advisories/GHSA-2h88-m32f-qh5m
+2024-06-18,Google Chrome,Google,CVE-2024-6103,high,,126.0.6478.114,Chrome 126.0.6478.114,Use after free in Dawn,https://chromereleases.googleblog.com/2024/06/stable-channel-update-for-desktop_18.html
+2024-06-18,Google Chrome,Google,CVE-2024-6102,high,,126.0.6478.114,Chrome 126.0.6478.114,Out of bounds memory access in Dawn,https://chromereleases.googleblog.com/2024/06/stable-channel-update-for-desktop_18.html
+2024-06-18,Google Chrome,Google,CVE-2024-6101,high,,126.0.6478.114,Chrome 126.0.6478.114,Inappropriate implementation in WebAssembly,https://chromereleases.googleblog.com/2024/06/stable-channel-update-for-desktop_18.html
+2024-06-18,Google Chrome,Google,CVE-2024-6100,high,,126.0.6478.114,Chrome 126.0.6478.114,Type Confusion in V8,https://chromereleases.googleblog.com/2024/06/stable-channel-update-for-desktop_18.html
+2024-06-13,Thunderbird,Mozilla,CVE-2024-5702,high,,115.12,MFSA 2024-28,Use-after-free in networking,https://www.mozilla.org/en-US/security/advisories/mfsa2024-28/
+2024-06-13,Thunderbird,Mozilla,CVE-2024-5700,high,,115.12,MFSA 2024-28,"Memory safety bugs fixed in Firefox 127, Firefox ESR 115.12, and Thunderbird 115.12",https://www.mozilla.org/en-US/security/advisories/mfsa2024-28/
+2024-06-13,Thunderbird,Mozilla,CVE-2024-5696,medium,,115.12,MFSA 2024-28,Memory Corruption in Text Fragments,https://www.mozilla.org/en-US/security/advisories/mfsa2024-28/
+2024-06-13,Thunderbird,Mozilla,CVE-2024-5693,medium,,115.12,MFSA 2024-28,Cross-Origin Image leak via Offscreen Canvas,https://www.mozilla.org/en-US/security/advisories/mfsa2024-28/
+2024-06-13,Thunderbird,Mozilla,CVE-2024-5692,medium,,115.12,MFSA 2024-28,Bypass of file name restrictions during saving,https://www.mozilla.org/en-US/security/advisories/mfsa2024-28/
+2024-06-13,Thunderbird,Mozilla,CVE-2024-5691,medium,,115.12,MFSA 2024-28,Sandboxed iframes were able to bypass sandbox restrictions to open a new window,https://www.mozilla.org/en-US/security/advisories/mfsa2024-28/
+2024-06-13,Thunderbird,Mozilla,CVE-2024-5690,medium,,115.12,MFSA 2024-28,External protocol handlers leaked by timing attack,https://www.mozilla.org/en-US/security/advisories/mfsa2024-28/
+2024-06-13,Thunderbird,Mozilla,CVE-2024-5688,high,,115.12,MFSA 2024-28,Use-after-free in JavaScript object transplant,https://www.mozilla.org/en-US/security/advisories/mfsa2024-28/
+2024-06-11,Google Chrome,Google,CVE-2024-5847,medium,,126.0.6478.54,Chrome 126.0.6478.54,Use after free in PDFium,https://chromereleases.googleblog.com/2024/06/stable-channel-update-for-desktop.html
+2024-06-11,Google Chrome,Google,CVE-2024-5846,medium,,126.0.6478.54,Chrome 126.0.6478.54,Use after free in PDFium,https://chromereleases.googleblog.com/2024/06/stable-channel-update-for-desktop.html
+2024-06-11,Google Chrome,Google,CVE-2024-5845,medium,,126.0.6478.54,Chrome 126.0.6478.54,Use after free in Audio,https://chromereleases.googleblog.com/2024/06/stable-channel-update-for-desktop.html
+2024-06-11,Google Chrome,Google,CVE-2024-5844,medium,,126.0.6478.54,Chrome 126.0.6478.54,Heap buffer overflow in Tab Strip,https://chromereleases.googleblog.com/2024/06/stable-channel-update-for-desktop.html
+2024-06-11,Google Chrome,Google,CVE-2024-5843,medium,,126.0.6478.54,Chrome 126.0.6478.54,Inappropriate implementation in Downloads,https://chromereleases.googleblog.com/2024/06/stable-channel-update-for-desktop.html
+2024-06-11,Google Chrome,Google,CVE-2024-5842,medium,,126.0.6478.54,Chrome 126.0.6478.54,Use after free in Browser UI,https://chromereleases.googleblog.com/2024/06/stable-channel-update-for-desktop.html
+2024-06-11,Google Chrome,Google,CVE-2024-5841,medium,,126.0.6478.54,Chrome 126.0.6478.54,Use after free in V8,https://chromereleases.googleblog.com/2024/06/stable-channel-update-for-desktop.html
+2024-06-11,Google Chrome,Google,CVE-2024-5840,medium,,126.0.6478.54,Chrome 126.0.6478.54,Policy Bypass in CORS,https://chromereleases.googleblog.com/2024/06/stable-channel-update-for-desktop.html
+2024-06-11,Google Chrome,Google,CVE-2024-5839,medium,,126.0.6478.54,Chrome 126.0.6478.54,Inappropriate Implementation in Memory Allocator,https://chromereleases.googleblog.com/2024/06/stable-channel-update-for-desktop.html
+2024-06-11,Google Chrome,Google,CVE-2024-5838,high,,126.0.6478.54,Chrome 126.0.6478.54,Type Confusion in V8,https://chromereleases.googleblog.com/2024/06/stable-channel-update-for-desktop.html
+2024-06-11,Google Chrome,Google,CVE-2024-5837,high,,126.0.6478.54,Chrome 126.0.6478.54,Type Confusion in V8,https://chromereleases.googleblog.com/2024/06/stable-channel-update-for-desktop.html
+2024-06-11,Google Chrome,Google,CVE-2024-5836,high,,126.0.6478.54,Chrome 126.0.6478.54,Inappropriate Implementation in DevTools,https://chromereleases.googleblog.com/2024/06/stable-channel-update-for-desktop.html
+2024-06-11,Google Chrome,Google,CVE-2024-5835,high,,126.0.6478.54,Chrome 126.0.6478.54,Heap buffer overflow in Tab Groups,https://chromereleases.googleblog.com/2024/06/stable-channel-update-for-desktop.html
+2024-06-11,Google Chrome,Google,CVE-2024-5834,high,,126.0.6478.54,Chrome 126.0.6478.54,Inappropriate implementation in Dawn,https://chromereleases.googleblog.com/2024/06/stable-channel-update-for-desktop.html
+2024-06-11,Google Chrome,Google,CVE-2024-5833,high,,126.0.6478.54,Chrome 126.0.6478.54,Type Confusion in V8,https://chromereleases.googleblog.com/2024/06/stable-channel-update-for-desktop.html
+2024-06-11,Google Chrome,Google,CVE-2024-5832,high,,126.0.6478.54,Chrome 126.0.6478.54,Use after free in Dawn,https://chromereleases.googleblog.com/2024/06/stable-channel-update-for-desktop.html
+2024-06-11,Google Chrome,Google,CVE-2024-5831,high,,126.0.6478.54,Chrome 126.0.6478.54,Use after free in Dawn,https://chromereleases.googleblog.com/2024/06/stable-channel-update-for-desktop.html
+2024-06-11,Google Chrome,Google,CVE-2024-5830,high,,126.0.6478.54,Chrome 126.0.6478.54,Type Confusion in V8,https://chromereleases.googleblog.com/2024/06/stable-channel-update-for-desktop.html
+2024-06-11,Firefox ESR,Mozilla,CVE-2024-5702,high,,115.12,MFSA 2024-26,Use-after-free in networking,https://www.mozilla.org/en-US/security/advisories/mfsa2024-26/
+2024-06-11,Firefox ESR,Mozilla,CVE-2024-5700,high,,115.12,MFSA 2024-26,"Memory safety bugs fixed in Firefox 127, Firefox ESR 115.12, and Thunderbird 115.12",https://www.mozilla.org/en-US/security/advisories/mfsa2024-26/
+2024-06-11,Firefox ESR,Mozilla,CVE-2024-5696,medium,,115.12,MFSA 2024-26,Memory Corruption in Text Fragments,https://www.mozilla.org/en-US/security/advisories/mfsa2024-26/
+2024-06-11,Firefox ESR,Mozilla,CVE-2024-5693,medium,,115.12,MFSA 2024-26,Cross-Origin Image leak via Offscreen Canvas,https://www.mozilla.org/en-US/security/advisories/mfsa2024-26/
+2024-06-11,Firefox ESR,Mozilla,CVE-2024-5692,medium,,115.12,MFSA 2024-26,Bypass of file name restrictions during saving,https://www.mozilla.org/en-US/security/advisories/mfsa2024-26/
+2024-06-11,Firefox ESR,Mozilla,CVE-2024-5691,medium,,115.12,MFSA 2024-26,Sandboxed iframes were able to bypass sandbox restrictions to open a new window,https://www.mozilla.org/en-US/security/advisories/mfsa2024-26/
+2024-06-11,Firefox ESR,Mozilla,CVE-2024-5690,medium,,115.12,MFSA 2024-26,External protocol handlers leaked by timing attack,https://www.mozilla.org/en-US/security/advisories/mfsa2024-26/
+2024-06-11,Firefox ESR,Mozilla,CVE-2024-5688,high,,115.12,MFSA 2024-26,Use-after-free in JavaScript object transplant,https://www.mozilla.org/en-US/security/advisories/mfsa2024-26/
+2024-06-11,Firefox,Mozilla,CVE-2024-5701,high,,127,MFSA 2024-25,Memory safety bugs fixed in Firefox 127,https://www.mozilla.org/en-US/security/advisories/mfsa2024-25/
+2024-06-11,Firefox,Mozilla,CVE-2024-5700,high,,127,MFSA 2024-25,"Memory safety bugs fixed in Firefox 127, Firefox ESR 115.12, and Thunderbird 115.12",https://www.mozilla.org/en-US/security/advisories/mfsa2024-25/
+2024-06-11,Firefox,Mozilla,CVE-2024-5699,low,,127,MFSA 2024-25,Cookie prefixes not treated as case-sensitive,https://www.mozilla.org/en-US/security/advisories/mfsa2024-25/
+2024-06-11,Firefox,Mozilla,CVE-2024-5698,low,,127,MFSA 2024-25,Data-list could have overlaid address bar,https://www.mozilla.org/en-US/security/advisories/mfsa2024-25/
+2024-06-11,Firefox,Mozilla,CVE-2024-5697,low,,127,MFSA 2024-25,Website was able to detect when Firefox was taking a screenshot of them,https://www.mozilla.org/en-US/security/advisories/mfsa2024-25/
+2024-06-11,Firefox,Mozilla,CVE-2024-5696,medium,,127,MFSA 2024-25,Memory Corruption in Text Fragments,https://www.mozilla.org/en-US/security/advisories/mfsa2024-25/
+2024-06-11,Firefox,Mozilla,CVE-2024-5695,medium,,127,MFSA 2024-25,Memory Corruption using allocation using out-of-memory conditions,https://www.mozilla.org/en-US/security/advisories/mfsa2024-25/
+2024-06-11,Firefox,Mozilla,CVE-2024-5694,medium,,127,MFSA 2024-25,Use-after-free in JavaScript Strings,https://www.mozilla.org/en-US/security/advisories/mfsa2024-25/
+2024-06-11,Firefox,Mozilla,CVE-2024-5693,medium,,127,MFSA 2024-25,Cross-Origin Image leak via Offscreen Canvas,https://www.mozilla.org/en-US/security/advisories/mfsa2024-25/
+2024-06-11,Firefox,Mozilla,CVE-2024-5692,medium,,127,MFSA 2024-25,Bypass of file name restrictions during saving,https://www.mozilla.org/en-US/security/advisories/mfsa2024-25/
+2024-06-11,Firefox,Mozilla,CVE-2024-5691,medium,,127,MFSA 2024-25,Sandboxed iframes were able to bypass sandbox restrictions to open a new window,https://www.mozilla.org/en-US/security/advisories/mfsa2024-25/
+2024-06-11,Firefox,Mozilla,CVE-2024-5690,medium,,127,MFSA 2024-25,External protocol handlers leaked by timing attack,https://www.mozilla.org/en-US/security/advisories/mfsa2024-25/
+2024-06-11,Firefox,Mozilla,CVE-2024-5689,medium,,127,MFSA 2024-25,User confusion and possible phishing vector via Firefox Screenshots,https://www.mozilla.org/en-US/security/advisories/mfsa2024-25/
+2024-06-11,Firefox,Mozilla,CVE-2024-5688,high,,127,MFSA 2024-25,Use-after-free in JavaScript object transplant,https://www.mozilla.org/en-US/security/advisories/mfsa2024-25/
+2024-06-11,Firefox,Mozilla,CVE-2024-5687,high,,127,MFSA 2024-25,An incorrect principal could have been used when opening new tabs,https://www.mozilla.org/en-US/security/advisories/mfsa2024-25/
+2024-06,VLC media player,VideoLAN,VideoLAN-SB-VLC-3021,high,,,VideoLAN-SB-VLC-3021,Vulnerability fixed in VLC media player,https://www.videolan.org/security/sb-vlc3021.html

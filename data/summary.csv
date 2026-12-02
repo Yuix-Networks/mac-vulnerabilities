@@ -1,0 +1,226 @@
+month,product,vendor,fixes,critical,high,exploited,releases
+2026-12,Google Chrome,Google,229,21,182,0,1
+2026-11,Google Chrome,Google,507,19,223,1,5
+2026-11,Thunderbird,Mozilla,226,1,122,0,4
+2026-11,Firefox,Mozilla,212,0,118,0,4
+2026-11,Firefox ESR,Mozilla,169,0,107,0,4
+2026-11,Visual Studio Code,Microsoft,16,0,14,0,1
+2026-11,macOS,Apple,8,,,0,3
+2026-11,Zed,Zed Industries,1,0,1,0,1
+2026-10,Google Chrome,Google,731,25,222,0,7
+2026-10,macOS,Apple,311,,,0,3
+2026-10,Thunderbird,Mozilla,263,0,148,0,6
+2026-10,Firefox,Mozilla,249,0,140,0,5
+2026-10,Firefox ESR,Mozilla,208,0,125,0,6
+2026-10,Safari,Apple,33,,,0,1
+2026-10,Visual Studio Code,Microsoft,11,1,8,0,2
+2026-10,Xcode,Apple,3,,,0,1
+2026-09,Google Chrome,Google,466,24,145,2,7
+2026-09,macOS,Apple,295,,,1,5
+2026-09,Thunderbird,Mozilla,189,0,84,0,9
+2026-09,Firefox,Mozilla,178,0,78,0,3
+2026-09,Firefox ESR,Mozilla,153,0,73,0,9
+2026-09,Visual Studio Code,Microsoft,11,1,7,0,1
+2026-09,Joplin,Joplin,10,0,6,0,3
+2026-09,Safari,Apple,8,,,0,1
+2026-09,KeePassXC,KeePassXC,5,0,0,0,1
+2026-09,Xcode,Apple,5,,,0,1
+2026-09,VLC media player,VideoLAN,2,0,2,0,1
+2026-08,Google Chrome,Google,395,19,120,0,5
+2026-08,Firefox,Mozilla,59,0,17,0,2
+2026-08,Thunderbird,Mozilla,56,0,20,0,3
+2026-08,Firefox ESR,Mozilla,52,0,15,0,3
+2026-08,macOS,Apple,35,,,0,4
+2026-08,Safari,Apple,23,,,0,1
+2026-08,Visual Studio Code,Microsoft,9,0,8,0,1
+2026-07,Google Chrome,Google,436,14,126,0,6
+2026-07,macOS,Apple,199,,,0,3
+2026-07,Firefox,Mozilla,65,2,20,0,2
+2026-07,Thunderbird,Mozilla,64,2,21,0,2
+2026-07,Firefox ESR,Mozilla,32,2,16,0,2
+2026-07,Safari,Apple,10,,,0,1
+2026-07,Visual Studio Code,Microsoft,3,0,3,0,1
+2026-06,Google Chrome,Google,1017,75,295,1,7
+2026-06,Thunderbird,Mozilla,44,0,15,0,4
+2026-06,Firefox,Mozilla,43,0,16,0,3
+2026-06,macOS,Apple,38,,,0,1
+2026-06,Safari,Apple,31,,,0,1
+2026-06,Firefox ESR,Mozilla,29,0,12,0,2
+2026-06,Visual Studio Code,Microsoft,4,0,2,0,1
+2026-05,Google Chrome,Google,370,41,199,0,4
+2026-05,macOS,Apple,93,,,0,3
+2026-05,Firefox,Mozilla,39,0,14,0,3
+2026-05,Thunderbird,Mozilla,36,0,12,0,4
+2026-05,Firefox ESR,Mozilla,24,0,10,0,4
+2026-05,Safari,Apple,23,,,0,1
+2026-05,Zed,Zed Industries,5,0,4,0,2
+2026-05,Joplin,Joplin,2,0,1,0,2
+2026-05,Visual Studio Code,Microsoft,2,0,0,0,1
+2026-04,Google Chrome,Google,124,11,61,0,4
+2026-04,Firefox,Mozilla,52,1,21,0,3
+2026-04,Thunderbird,Mozilla,51,1,21,0,6
+2026-04,Firefox ESR,Mozilla,34,1,17,0,6
+2026-03,Google Chrome,Google,95,7,68,3,7
+2026-03,macOS,Apple,91,,,0,3
+2026-03,Firefox,Mozilla,49,0,23,0,2
+2026-03,Thunderbird,Mozilla,48,0,21,0,2
+2026-03,Firefox ESR,Mozilla,38,0,19,0,2
+2026-03,Safari,Apple,8,,,0,1
+2026-03,Xcode,Apple,2,,,0,1
+2026-03,KeePassXC,KeePassXC,1,0,0,0,1
+2026-02,macOS,Apple,84,,,1,3
+2026-02,Firefox,Mozilla,52,0,32,0,2
+2026-02,Thunderbird,Mozilla,51,0,31,0,4
+2026-02,Firefox ESR,Mozilla,38,0,25,0,4
+2026-02,Google Chrome,Google,20,0,11,1,5
+2026-02,Safari,Apple,8,,,0,1
+2026-02,Zed,Zed Industries,4,0,3,0,3
+2026-02,Visual Studio Code,Microsoft,2,0,1,0,1
+2026-01,Firefox,Mozilla,18,0,8,0,2
+2026-01,Thunderbird,Mozilla,18,0,7,0,4
+2026-01,Firefox ESR,Mozilla,13,0,6,0,2
+2026-01,Google Chrome,Google,13,0,6,0,4
+2025-12,macOS,Apple,61,,,2,3
+2025-12,Google Chrome,Google,18,0,7,1,3
+2025-12,Firefox,Mozilla,15,0,7,0,2
+2025-12,Safari,Apple,13,,,2,1
+2025-12,Thunderbird,Mozilla,13,0,5,0,2
+2025-12,Firefox ESR,Mozilla,10,0,5,0,2
+2025-12,VLC media player,VideoLAN,1,0,1,0,1
+2025-11,macOS,Apple,122,,,0,3
+2025-11,Safari,Apple,21,,,0,1
+2025-11,Firefox,Mozilla,16,0,9,0,1
+2025-11,Thunderbird,Mozilla,15,0,9,0,2
+2025-11,Firefox ESR,Mozilla,9,0,2,0,2
+2025-11,Google Chrome,Google,8,0,6,1,3
+2025-11,Xcode,Apple,2,,,0,1
+2025-10,Google Chrome,Google,29,0,15,0,4
+2025-10,Firefox,Mozilla,15,0,8,0,2
+2025-10,Thunderbird,Mozilla,11,0,7,0,2
+2025-10,Firefox ESR,Mozilla,8,0,6,0,2
+2025-09,macOS,Apple,103,,,0,6
+2025-09,Google Chrome,Google,33,1,10,1,5
+2025-09,Firefox,Mozilla,13,0,5,0,2
+2025-09,Thunderbird,Mozilla,10,0,3,0,2
+2025-09,Safari,Apple,9,,,0,1
+2025-09,Firefox ESR,Mozilla,7,0,3,0,2
+2025-09,Xcode,Apple,5,,,0,1
+2025-08,Google Chrome,Google,16,1,4,0,4
+2025-08,Firefox,Mozilla,9,0,5,0,1
+2025-08,Firefox ESR,Mozilla,7,0,4,0,3
+2025-08,Thunderbird,Mozilla,7,0,5,0,3
+2025-08,Zed,Zed Industries,1,1,0,0,1
+2025-08,macOS,Apple,1,,,1,3
+2025-07,macOS,Apple,95,,,0,3
+2025-07,Thunderbird,Mozilla,26,0,8,0,4
+2025-07,Firefox,Mozilla,19,0,6,0,1
+2025-07,Safari,Apple,17,,,0,1
+2025-07,Firefox ESR,Mozilla,14,0,5,0,3
+2025-07,Google Chrome,Google,6,0,6,1,3
+2025-06,Firefox,Mozilla,15,0,4,0,2
+2025-06,Google Chrome,Google,10,0,6,2,5
+2025-06,Thunderbird,Mozilla,6,0,2,0,3
+2025-06,Firefox ESR,Mozilla,5,0,1,0,2
+2025-05,macOS,Apple,61,,,0,3
+2025-05,Thunderbird,Mozilla,16,3,2,0,6
+2025-05,Firefox,Mozilla,12,3,0,0,2
+2025-05,Google Chrome,Google,11,0,4,0,3
+2025-05,Safari,Apple,11,,,0,1
+2025-05,Firefox ESR,Mozilla,10,3,0,0,4
+2025-05,Visual Studio Code,Microsoft,1,0,1,0,1
+2025-04,Thunderbird,Mozilla,23,0,10,0,6
+2025-04,Firefox,Mozilla,20,0,8,0,3
+2025-04,Google Chrome,Google,17,1,3,0,4
+2025-04,Firefox ESR,Mozilla,10,0,6,0,4
+2025-04,macOS,Apple,2,,,2,1
+2025-04,Visual Studio Code,Microsoft,1,0,1,0,1
+2025-03,macOS,Apple,179,,,1,4
+2025-03,Google Chrome,Google,17,1,5,2,4
+2025-03,Firefox,Mozilla,16,1,8,1,2
+2025-03,Safari,Apple,15,,,1,2
+2025-03,Thunderbird,Mozilla,14,1,7,0,2
+2025-03,Firefox ESR,Mozilla,11,2,6,1,4
+2025-03,Xcode,Apple,3,,,0,1
+2025-02,Thunderbird,Mozilla,14,0,5,0,2
+2025-02,Firefox,Mozilla,12,0,5,0,2
+2025-02,Google Chrome,Google,11,0,8,0,4
+2025-02,Firefox ESR,Mozilla,9,0,3,0,2
+2025-02,Visual Studio Code,Microsoft,2,0,1,0,1
+2025-02,Joplin,Joplin,1,0,1,0,1
+2025-02,macOS,Apple,1,,,1,3
+2025-01,macOS,Apple,80,,,0,3
+2025-01,Google Chrome,Google,17,0,8,0,4
+2025-01,Firefox,Mozilla,12,1,3,0,1
+2025-01,Thunderbird,Mozilla,9,0,2,0,2
+2025-01,Safari,Apple,8,,,0,1
+2025-01,Firefox ESR,Mozilla,7,0,1,0,2
+2024-12,macOS,Apple,85,,,0,3
+2024-12,Safari,Apple,8,,,0,1
+2024-12,Google Chrome,Google,7,0,7,0,3
+2024-12,Thunderbird,Mozilla,3,0,1,0,2
+2024-11,Firefox,Mozilla,17,0,2,0,1
+2024-11,Thunderbird,Mozilla,17,0,3,0,4
+2024-11,Google Chrome,Google,11,0,4,0,3
+2024-11,Firefox ESR,Mozilla,9,0,2,0,2
+2024-11,Joplin,Joplin,2,0,2,0,2
+2024-11,Safari,Apple,2,,,0,1
+2024-11,macOS,Apple,2,,,0,1
+2024-10,macOS,Apple,88,,,0,3
+2024-10,Firefox,Mozilla,26,1,10,1,4
+2024-10,Google Chrome,Google,24,1,11,0,5
+2024-10,Thunderbird,Mozilla,24,1,8,1,7
+2024-10,Firefox ESR,Mozilla,22,1,7,1,6
+2024-10,Safari,Apple,5,,,0,1
+2024-10,Visual Studio Code,Microsoft,1,0,1,0,1
+2024-09,macOS,Apple,105,,,0,3
+2024-09,Google Chrome,Google,15,0,9,0,3
+2024-09,Firefox,Mozilla,9,0,4,0,1
+2024-09,Firefox ESR,Mozilla,7,0,3,0,2
+2024-09,Safari,Apple,7,,,0,1
+2024-09,Thunderbird,Mozilla,7,0,4,0,2
+2024-09,Xcode,Apple,5,,,0,1
+2024-09,Joplin,Joplin,1,0,1,0,1
+2024-08,Google Chrome,Google,30,1,15,0,3
+2024-08,Firefox,Mozilla,15,0,11,0,1
+2024-08,Firefox ESR,Mozilla,12,0,10,0,2
+2024-08,Thunderbird,Mozilla,10,0,9,0,2
+2024-07,macOS,Apple,85,,,1,3
+2024-07,Google Chrome,Google,27,1,14,0,3
+2024-07,Firefox,Mozilla,17,0,5,0,1
+2024-07,Thunderbird,Mozilla,16,0,4,0,2
+2024-07,Safari,Apple,12,,,0,1
+2024-07,Firefox ESR,Mozilla,6,0,2,0,1
+2024-06,Google Chrome,Google,26,0,17,0,3
+2024-06,Firefox,Mozilla,15,0,4,0,1
+2024-06,Firefox ESR,Mozilla,8,0,3,0,1
+2024-06,Thunderbird,Mozilla,8,0,3,0,1
+2024-06,Joplin,Joplin,4,0,4,0,4
+2024-06,VLC media player,VideoLAN,1,0,1,0,1
+2024-05,macOS,Apple,56,,,1,3
+2024-05,Google Chrome,Google,20,0,18,4,7
+2024-05,Firefox,Mozilla,17,0,2,0,1
+2024-05,Safari,Apple,10,,,0,1
+2024-05,Firefox ESR,Mozilla,6,0,1,0,1
+2024-05,Thunderbird,Mozilla,6,0,1,0,1
+2024-04,Google Chrome,Google,27,1,15,0,5
+2024-04,Firefox,Mozilla,16,0,10,0,1
+2024-04,Firefox ESR,Mozilla,9,0,4,0,1
+2024-04,Thunderbird,Mozilla,9,0,4,0,1
+2024-03,macOS,Apple,87,,,2,5
+2024-03,Firefox,Mozilla,14,3,5,0,2
+2024-03,Google Chrome,Google,14,1,7,0,4
+2024-03,Firefox ESR,Mozilla,11,1,6,0,2
+2024-03,Thunderbird,Mozilla,11,0,7,0,2
+2024-03,Safari,Apple,7,,,0,2
+2024-03,Visual Studio Code,Microsoft,1,0,1,0,1
+2024-03,Xcode,Apple,1,,,0,1
+2024-02,Google Chrome,Google,15,0,6,0,3
+2024-02,Firefox,Mozilla,12,0,4,0,1
+2024-02,Firefox ESR,Mozilla,8,0,3,0,1
+2024-02,Thunderbird,Mozilla,8,0,3,0,1
+2024-01,macOS,Apple,28,,,1,3
+2024-01,Google Chrome,Google,25,0,16,1,4
+2024-01,Firefox,Mozilla,15,0,5,0,1
+2024-01,Thunderbird,Mozilla,9,0,2,0,1
+2024-01,Firefox ESR,Mozilla,8,0,2,0,1
+2024-01,Safari,Apple,5,,,1,1

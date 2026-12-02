@@ -1,0 +1,105 @@
+date,product,vendor,id,severity,exploited,fixed_in,advisory,title,url
+2024-01-30,Google Chrome,Google,CVE-2024-3169,high,,121.0.6167.139,Chrome 121.0.6167.139,Use after free in V8,https://chromereleases.googleblog.com/2024/01/stable-channel-update-for-desktop_30.html
+2024-01-30,Google Chrome,Google,CVE-2024-2884,medium,,121.0.6167.139,Chrome 121.0.6167.139,Out of bounds read in V8,https://chromereleases.googleblog.com/2024/01/stable-channel-update-for-desktop_30.html
+2024-01-30,Google Chrome,Google,CVE-2024-1077,high,,121.0.6167.139,Chrome 121.0.6167.139,Use after free in Network,https://chromereleases.googleblog.com/2024/01/stable-channel-update-for-desktop_30.html
+2024-01-30,Google Chrome,Google,CVE-2024-1060,high,,121.0.6167.139,Chrome 121.0.6167.139,Use after free in Canvas,https://chromereleases.googleblog.com/2024/01/stable-channel-update-for-desktop_30.html
+2024-01-30,Google Chrome,Google,CVE-2024-1059,high,,121.0.6167.139,Chrome 121.0.6167.139,Use after free in WebRTC,https://chromereleases.googleblog.com/2024/01/stable-channel-update-for-desktop_30.html
+2024-01-23,Thunderbird,Mozilla,CVE-2024-0755,medium,,115.7,MFSA 2024-04,"Memory safety bugs fixed in Firefox 122, Firefox ESR 115.7, and Thunderbird 115.7",https://www.mozilla.org/en-US/security/advisories/mfsa2024-04/
+2024-01-23,Thunderbird,Mozilla,CVE-2024-0753,medium,,115.7,MFSA 2024-04,HSTS policy on subdomain could bypass policy of upper domain,https://www.mozilla.org/en-US/security/advisories/mfsa2024-04/
+2024-01-23,Thunderbird,Mozilla,CVE-2024-0751,medium,,115.7,MFSA 2024-04,Privilege escalation through devtools,https://www.mozilla.org/en-US/security/advisories/mfsa2024-04/
+2024-01-23,Thunderbird,Mozilla,CVE-2024-0750,medium,,115.7,MFSA 2024-04,Potential permissions request bypass via clickjacking,https://www.mozilla.org/en-US/security/advisories/mfsa2024-04/
+2024-01-23,Thunderbird,Mozilla,CVE-2024-0749,medium,,115.7,MFSA 2024-04,Phishing site popup could show local origin in address bar,https://www.mozilla.org/en-US/security/advisories/mfsa2024-04/
+2024-01-23,Thunderbird,Mozilla,CVE-2024-0747,medium,,115.7,MFSA 2024-04,Bypass of Content Security Policy when directive unsafe-inline was set,https://www.mozilla.org/en-US/security/advisories/mfsa2024-04/
+2024-01-23,Thunderbird,Mozilla,CVE-2024-0746,medium,,115.7,MFSA 2024-04,Crash when listing printers on Linux,https://www.mozilla.org/en-US/security/advisories/mfsa2024-04/
+2024-01-23,Thunderbird,Mozilla,CVE-2024-0742,high,,115.7,MFSA 2024-04,Failure to update user input timestamp,https://www.mozilla.org/en-US/security/advisories/mfsa2024-04/
+2024-01-23,Thunderbird,Mozilla,CVE-2024-0741,high,,115.7,MFSA 2024-04,Out of bounds write in ANGLE,https://www.mozilla.org/en-US/security/advisories/mfsa2024-04/
+2024-01-23,Google Chrome,Google,CVE-2024-3172,high,,121.0.6167.85,Chrome 121.0.6167.85,Insufficient data validation in DevTools,https://chromereleases.googleblog.com/2024/01/stable-channel-update-for-desktop_23.html
+2024-01-23,Google Chrome,Google,CVE-2024-3170,high,,121.0.6167.85,Chrome 121.0.6167.85,Use after free in WebRTC,https://chromereleases.googleblog.com/2024/01/stable-channel-update-for-desktop_23.html
+2024-01-23,Google Chrome,Google,CVE-2024-0814,medium,,121.0.6167.85,Chrome 121.0.6167.85,Incorrect security UI in Payments,https://chromereleases.googleblog.com/2024/01/stable-channel-update-for-desktop_23.html
+2024-01-23,Google Chrome,Google,CVE-2024-0813,medium,,121.0.6167.85,Chrome 121.0.6167.85,Use after free in Reading Mode,https://chromereleases.googleblog.com/2024/01/stable-channel-update-for-desktop_23.html
+2024-01-23,Google Chrome,Google,CVE-2024-0812,high,,121.0.6167.85,Chrome 121.0.6167.85,Inappropriate implementation in Accessibility,https://chromereleases.googleblog.com/2024/01/stable-channel-update-for-desktop_23.html
+2024-01-23,Google Chrome,Google,CVE-2024-0811,low,,121.0.6167.85,Chrome 121.0.6167.85,Inappropriate implementation in Extensions API,https://chromereleases.googleblog.com/2024/01/stable-channel-update-for-desktop_23.html
+2024-01-23,Google Chrome,Google,CVE-2024-0810,medium,,121.0.6167.85,Chrome 121.0.6167.85,Insufficient policy enforcement in DevTools,https://chromereleases.googleblog.com/2024/01/stable-channel-update-for-desktop_23.html
+2024-01-23,Google Chrome,Google,CVE-2024-0809,low,,121.0.6167.85,Chrome 121.0.6167.85,Inappropriate implementation in Autofill,https://chromereleases.googleblog.com/2024/01/stable-channel-update-for-desktop_23.html
+2024-01-23,Google Chrome,Google,CVE-2024-0808,high,,121.0.6167.85,Chrome 121.0.6167.85,Integer underflow in WebUI,https://chromereleases.googleblog.com/2024/01/stable-channel-update-for-desktop_23.html
+2024-01-23,Google Chrome,Google,CVE-2024-0807,high,,121.0.6167.85,Chrome 121.0.6167.85,Use after free in WebAudio,https://chromereleases.googleblog.com/2024/01/stable-channel-update-for-desktop_23.html
+2024-01-23,Google Chrome,Google,CVE-2024-0806,medium,,121.0.6167.85,Chrome 121.0.6167.85,Use after free in Passwords,https://chromereleases.googleblog.com/2024/01/stable-channel-update-for-desktop_23.html
+2024-01-23,Google Chrome,Google,CVE-2024-0805,medium,,121.0.6167.85,Chrome 121.0.6167.85,Inappropriate implementation in Downloads,https://chromereleases.googleblog.com/2024/01/stable-channel-update-for-desktop_23.html
+2024-01-23,Google Chrome,Google,CVE-2024-0804,medium,,121.0.6167.85,Chrome 121.0.6167.85,Insufficient policy enforcement in iOS Security UI,https://chromereleases.googleblog.com/2024/01/stable-channel-update-for-desktop_23.html
+2024-01-23,Firefox ESR,Mozilla,CVE-2024-0755,medium,,115.7,MFSA 2024-02,"Memory safety bugs fixed in Firefox 122, Firefox ESR 115.7, and Thunderbird 115.7",https://www.mozilla.org/en-US/security/advisories/mfsa2024-02/
+2024-01-23,Firefox ESR,Mozilla,CVE-2024-0753,medium,,115.7,MFSA 2024-02,HSTS policy on subdomain could bypass policy of upper domain,https://www.mozilla.org/en-US/security/advisories/mfsa2024-02/
+2024-01-23,Firefox ESR,Mozilla,CVE-2024-0751,medium,,115.7,MFSA 2024-02,Privilege escalation through devtools,https://www.mozilla.org/en-US/security/advisories/mfsa2024-02/
+2024-01-23,Firefox ESR,Mozilla,CVE-2024-0750,medium,,115.7,MFSA 2024-02,Potential permissions request bypass via clickjacking,https://www.mozilla.org/en-US/security/advisories/mfsa2024-02/
+2024-01-23,Firefox ESR,Mozilla,CVE-2024-0747,medium,,115.7,MFSA 2024-02,Bypass of Content Security Policy when directive unsafe-inline was set,https://www.mozilla.org/en-US/security/advisories/mfsa2024-02/
+2024-01-23,Firefox ESR,Mozilla,CVE-2024-0746,medium,,115.7,MFSA 2024-02,Crash when listing printers on Linux,https://www.mozilla.org/en-US/security/advisories/mfsa2024-02/
+2024-01-23,Firefox ESR,Mozilla,CVE-2024-0742,high,,115.7,MFSA 2024-02,Failure to update user input timestamp,https://www.mozilla.org/en-US/security/advisories/mfsa2024-02/
+2024-01-23,Firefox ESR,Mozilla,CVE-2024-0741,high,,115.7,MFSA 2024-02,Out of bounds write in ANGLE,https://www.mozilla.org/en-US/security/advisories/mfsa2024-02/
+2024-01-23,Firefox,Mozilla,CVE-2024-0755,medium,,122,MFSA 2024-01,"Memory safety bugs fixed in Firefox 122, Firefox ESR 115.7, and Thunderbird 115.7",https://www.mozilla.org/en-US/security/advisories/mfsa2024-01/
+2024-01-23,Firefox,Mozilla,CVE-2024-0754,medium,,122,MFSA 2024-01,Crash when using some WASM files in devtools,https://www.mozilla.org/en-US/security/advisories/mfsa2024-01/
+2024-01-23,Firefox,Mozilla,CVE-2024-0753,medium,,122,MFSA 2024-01,HSTS policy on subdomain could bypass policy of upper domain,https://www.mozilla.org/en-US/security/advisories/mfsa2024-01/
+2024-01-23,Firefox,Mozilla,CVE-2024-0752,medium,,122,MFSA 2024-01,Use-after-free could occur when applying update on macOS,https://www.mozilla.org/en-US/security/advisories/mfsa2024-01/
+2024-01-23,Firefox,Mozilla,CVE-2024-0751,medium,,122,MFSA 2024-01,Privilege escalation through devtools,https://www.mozilla.org/en-US/security/advisories/mfsa2024-01/
+2024-01-23,Firefox,Mozilla,CVE-2024-0750,medium,,122,MFSA 2024-01,Potential permissions request bypass via clickjacking,https://www.mozilla.org/en-US/security/advisories/mfsa2024-01/
+2024-01-23,Firefox,Mozilla,CVE-2024-0749,medium,,122,MFSA 2024-01,Phishing site popup could show local origin in address bar,https://www.mozilla.org/en-US/security/advisories/mfsa2024-01/
+2024-01-23,Firefox,Mozilla,CVE-2024-0748,medium,,122,MFSA 2024-01,Compromised content process could modify document URI,https://www.mozilla.org/en-US/security/advisories/mfsa2024-01/
+2024-01-23,Firefox,Mozilla,CVE-2024-0747,medium,,122,MFSA 2024-01,Bypass of Content Security Policy when directive unsafe-inline was set,https://www.mozilla.org/en-US/security/advisories/mfsa2024-01/
+2024-01-23,Firefox,Mozilla,CVE-2024-0746,medium,,122,MFSA 2024-01,Crash when listing printers on Linux,https://www.mozilla.org/en-US/security/advisories/mfsa2024-01/
+2024-01-23,Firefox,Mozilla,CVE-2024-0745,high,,122,MFSA 2024-01,Stack buffer overflow in WebAudio,https://www.mozilla.org/en-US/security/advisories/mfsa2024-01/
+2024-01-23,Firefox,Mozilla,CVE-2024-0744,high,,122,MFSA 2024-01,Wild pointer dereference in JavaScript,https://www.mozilla.org/en-US/security/advisories/mfsa2024-01/
+2024-01-23,Firefox,Mozilla,CVE-2024-0743,high,,122,MFSA 2024-01,Crash in NSS TLS method,https://www.mozilla.org/en-US/security/advisories/mfsa2024-01/
+2024-01-23,Firefox,Mozilla,CVE-2024-0742,high,,122,MFSA 2024-01,Failure to update user input timestamp,https://www.mozilla.org/en-US/security/advisories/mfsa2024-01/
+2024-01-23,Firefox,Mozilla,CVE-2024-0741,high,,122,MFSA 2024-01,Out of bounds write in ANGLE,https://www.mozilla.org/en-US/security/advisories/mfsa2024-01/
+2024-01-22,macOS,Apple,CVE-2024-27791,,,Sonoma 14.3,macOS Sonoma 14.3,An app may be able to corrupt coprocessor memory,https://support.apple.com/en-us/120309
+2024-01-22,macOS,Apple,CVE-2024-23271,,,Sonoma 14.3,macOS Sonoma 14.3,A malicious website may cause unexpected cross-origin behavior,https://support.apple.com/en-us/120309
+2024-01-22,macOS,Apple,CVE-2024-23224,,,Sonoma 14.3,macOS Sonoma 14.3,An app may be able to access sensitive user data,https://support.apple.com/en-us/120309
+2024-01-22,macOS,Apple,CVE-2024-23223,,,Sonoma 14.3,macOS Sonoma 14.3,An app may be able to access sensitive user data,https://support.apple.com/en-us/120309
+2024-01-22,macOS,Apple,CVE-2024-23222,,yes,Sonoma 14.3,macOS Sonoma 14.3,Processing maliciously crafted web content may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited.,https://support.apple.com/en-us/120309
+2024-01-22,macOS,Apple,CVE-2024-23218,,,Sonoma 14.3,macOS Sonoma 14.3,An attacker may be able to decrypt legacy RSA PKCS#1 v1.5 ciphertexts without having the private key,https://support.apple.com/en-us/120309
+2024-01-22,macOS,Apple,CVE-2024-23217,,,Sonoma 14.3,macOS Sonoma 14.3,An app may be able to bypass certain Privacy preferences,https://support.apple.com/en-us/120309
+2024-01-22,macOS,Apple,CVE-2024-23215,,,Sonoma 14.3,macOS Sonoma 14.3,An app may be able to access user-sensitive data,https://support.apple.com/en-us/120309
+2024-01-22,macOS,Apple,CVE-2024-23214,,,Sonoma 14.3,macOS Sonoma 14.3,Processing maliciously crafted web content may lead to arbitrary code execution,https://support.apple.com/en-us/120309
+2024-01-22,macOS,Apple,CVE-2024-23213,,,Sonoma 14.3,macOS Sonoma 14.3,Processing web content may lead to arbitrary code execution,https://support.apple.com/en-us/120309
+2024-01-22,macOS,Apple,CVE-2024-23212,,,Sonoma 14.3,macOS Sonoma 14.3,An app may be able to execute arbitrary code with kernel privileges,https://support.apple.com/en-us/120309
+2024-01-22,macOS,Apple,CVE-2024-23211,,,Sonoma 14.3,macOS Sonoma 14.3,A user's private browsing activity may be visible in Settings,https://support.apple.com/en-us/120309
+2024-01-22,macOS,Apple,CVE-2024-23210,,,Sonoma 14.3,macOS Sonoma 14.3,An app may be able to view a user's phone number in system logs,https://support.apple.com/en-us/120309
+2024-01-22,macOS,Apple,CVE-2024-23209,,,Sonoma 14.3,macOS Sonoma 14.3,Processing web content may lead to arbitrary code execution,https://support.apple.com/en-us/120309
+2024-01-22,macOS,Apple,CVE-2024-23208,,,Sonoma 14.3,macOS Sonoma 14.3,An app may be able to execute arbitrary code with kernel privileges,https://support.apple.com/en-us/120309
+2024-01-22,macOS,Apple,CVE-2024-23207,,,Sonoma 14.3,macOS Sonoma 14.3,An app may be able to access sensitive user data,https://support.apple.com/en-us/120309
+2024-01-22,macOS,Apple,CVE-2024-23206,,,Sonoma 14.3,macOS Sonoma 14.3,A maliciously crafted webpage may be able to fingerprint the user,https://support.apple.com/en-us/120309
+2024-01-22,macOS,Apple,CVE-2024-23204,,,Sonoma 14.3,macOS Sonoma 14.3,A shortcut may be able to use sensitive data with certain actions without prompting the user,https://support.apple.com/en-us/120309
+2024-01-22,macOS,Apple,CVE-2024-23203,,,Sonoma 14.3,macOS Sonoma 14.3,A shortcut may be able to use sensitive data with certain actions without prompting the user,https://support.apple.com/en-us/120309
+2024-01-22,macOS,Apple,CVE-2024-23201,,,Sonoma 14.3,macOS Sonoma 14.3,An app may be able to cause a denial-of-service,https://support.apple.com/en-us/120309
+2024-01-22,macOS,Apple,CVE-2024-27791,,,Ventura 13.6.4,macOS Ventura 13.6.4,An app may be able to corrupt coprocessor memory,https://support.apple.com/en-us/120307
+2024-01-22,macOS,Apple,CVE-2024-23224,,,Ventura 13.6.4,macOS Ventura 13.6.4,An app may be able to access sensitive user data,https://support.apple.com/en-us/120307
+2024-01-22,macOS,Apple,CVE-2024-23222,,yes,Ventura 13.6.4,macOS Ventura 13.6.4,Processing maliciously crafted web content may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited.,https://support.apple.com/en-us/120307
+2024-01-22,macOS,Apple,CVE-2024-23212,,,Ventura 13.6.4,macOS Ventura 13.6.4,An app may be able to execute arbitrary code with kernel privileges,https://support.apple.com/en-us/120307
+2024-01-22,macOS,Apple,CVE-2024-23207,,,Ventura 13.6.4,macOS Ventura 13.6.4,An app may be able to access sensitive user data,https://support.apple.com/en-us/120307
+2024-01-22,macOS,Apple,CVE-2023-42937,,,Ventura 13.6.4,macOS Ventura 13.6.4,An app may be able to access sensitive user data,https://support.apple.com/en-us/120307
+2024-01-22,macOS,Apple,CVE-2023-42935,,,Ventura 13.6.4,macOS Ventura 13.6.4,A local attacker may be able to view the previous logged in user’s desktop from the fast user switching screen,https://support.apple.com/en-us/120307
+2024-01-22,macOS,Apple,CVE-2023-42888,,,Ventura 13.6.4,macOS Ventura 13.6.4,Processing a maliciously crafted image may result in disclosure of process memory,https://support.apple.com/en-us/120307
+2024-01-22,macOS,Apple,CVE-2023-42887,,,Ventura 13.6.4,macOS Ventura 13.6.4,An app may be able to read arbitrary files,https://support.apple.com/en-us/120307
+2024-01-22,macOS,Apple,CVE-2023-40528,,,Ventura 13.6.4,macOS Ventura 13.6.4,An app may be able to bypass Privacy preferences,https://support.apple.com/en-us/120307
+2024-01-22,macOS,Apple,CVE-2023-38546,,,Ventura 13.6.4,macOS Ventura 13.6.4,Multiple issues in curl,https://support.apple.com/en-us/120307
+2024-01-22,macOS,Apple,CVE-2023-38545,,,Ventura 13.6.4,macOS Ventura 13.6.4,Multiple issues in curl,https://support.apple.com/en-us/120307
+2024-01-22,macOS,Apple,CVE-2023-38039,,,Ventura 13.6.4,macOS Ventura 13.6.4,Multiple issues in curl,https://support.apple.com/en-us/120307
+2024-01-22,macOS,Apple,CVE-2024-27791,,,Monterey 12.7.3,macOS Monterey 12.7.3,An app may be able to corrupt coprocessor memory,https://support.apple.com/en-us/120305
+2024-01-22,macOS,Apple,CVE-2024-23222,,yes,Monterey 12.7.3,macOS Monterey 12.7.3,Processing maliciously crafted web content may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited.,https://support.apple.com/en-us/120305
+2024-01-22,macOS,Apple,CVE-2024-23212,,,Monterey 12.7.3,macOS Monterey 12.7.3,An app may be able to execute arbitrary code with kernel privileges,https://support.apple.com/en-us/120305
+2024-01-22,macOS,Apple,CVE-2024-23207,,,Monterey 12.7.3,macOS Monterey 12.7.3,An app may be able to access sensitive user data,https://support.apple.com/en-us/120305
+2024-01-22,macOS,Apple,CVE-2023-42937,,,Monterey 12.7.3,macOS Monterey 12.7.3,An app may be able to access sensitive user data,https://support.apple.com/en-us/120305
+2024-01-22,macOS,Apple,CVE-2023-42888,,,Monterey 12.7.3,macOS Monterey 12.7.3,Processing a maliciously crafted image may result in disclosure of process memory,https://support.apple.com/en-us/120305
+2024-01-22,macOS,Apple,CVE-2023-38546,,,Monterey 12.7.3,macOS Monterey 12.7.3,Multiple issues in curl,https://support.apple.com/en-us/120305
+2024-01-22,macOS,Apple,CVE-2023-38545,,,Monterey 12.7.3,macOS Monterey 12.7.3,Multiple issues in curl,https://support.apple.com/en-us/120305
+2024-01-22,macOS,Apple,CVE-2023-38039,,,Monterey 12.7.3,macOS Monterey 12.7.3,Multiple issues in curl,https://support.apple.com/en-us/120305
+2024-01-22,Safari,Apple,CVE-2024-23271,,,17.3,Safari 17.3,A malicious website may cause unexpected cross-origin behavior,https://support.apple.com/en-us/120339
+2024-01-22,Safari,Apple,CVE-2024-23222,,yes,17.3,Safari 17.3,Processing maliciously crafted web content may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited.,https://support.apple.com/en-us/120339
+2024-01-22,Safari,Apple,CVE-2024-23213,,,17.3,Safari 17.3,Processing web content may lead to arbitrary code execution,https://support.apple.com/en-us/120339
+2024-01-22,Safari,Apple,CVE-2024-23211,,,17.3,Safari 17.3,A user's private browsing activity may be visible in Settings,https://support.apple.com/en-us/120339
+2024-01-22,Safari,Apple,CVE-2024-23206,,,17.3,Safari 17.3,A maliciously crafted webpage may be able to fingerprint the user,https://support.apple.com/en-us/120339
+2024-01-16,Google Chrome,Google,CVE-2024-0519,high,yes,120.0.6099.234,Chrome 120.0.6099.234,Out of bounds memory access in V8,https://chromereleases.googleblog.com/2024/01/stable-channel-update-for-desktop_16.html
+2024-01-16,Google Chrome,Google,CVE-2024-0518,high,,120.0.6099.234,Chrome 120.0.6099.234,Type Confusion in V8,https://chromereleases.googleblog.com/2024/01/stable-channel-update-for-desktop_16.html
+2024-01-16,Google Chrome,Google,CVE-2024-0517,high,,120.0.6099.234,Chrome 120.0.6099.234,Out of bounds write in V8,https://chromereleases.googleblog.com/2024/01/stable-channel-update-for-desktop_16.html
+2024-01-03,Google Chrome,Google,CVE-2024-0225,high,,120.0.6099.199,Chrome 120.0.6099.199,Use after free in WebGPU,https://chromereleases.googleblog.com/2024/01/stable-channel-update-for-desktop.html
+2024-01-03,Google Chrome,Google,CVE-2024-0224,high,,120.0.6099.199,Chrome 120.0.6099.199,Use after free in WebAudio,https://chromereleases.googleblog.com/2024/01/stable-channel-update-for-desktop.html
+2024-01-03,Google Chrome,Google,CVE-2024-0223,high,,120.0.6099.199,Chrome 120.0.6099.199,Heap buffer overflow in ANGLE,https://chromereleases.googleblog.com/2024/01/stable-channel-update-for-desktop.html
+2024-01-03,Google Chrome,Google,CVE-2024-0222,high,,120.0.6099.199,Chrome 120.0.6099.199,Use after free in ANGLE,https://chromereleases.googleblog.com/2024/01/stable-channel-update-for-desktop.html

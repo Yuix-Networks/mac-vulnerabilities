@@ -1,0 +1,175 @@
+date,product,vendor,id,severity,exploited,fixed_in,advisory,title,url
+2024-12-18,Google Chrome,Google,CVE-2024-12695,high,,131.0.6778.204,Chrome 131.0.6778.204,Out of bounds write in V8,https://chromereleases.googleblog.com/2024/12/stable-channel-update-for-desktop_18.html
+2024-12-18,Google Chrome,Google,CVE-2024-12694,high,,131.0.6778.204,Chrome 131.0.6778.204,Use after free in Compositing,https://chromereleases.googleblog.com/2024/12/stable-channel-update-for-desktop_18.html
+2024-12-18,Google Chrome,Google,CVE-2024-12693,high,,131.0.6778.204,Chrome 131.0.6778.204,Out of bounds memory access in V8,https://chromereleases.googleblog.com/2024/12/stable-channel-update-for-desktop_18.html
+2024-12-18,Google Chrome,Google,CVE-2024-12692,high,,131.0.6778.204,Chrome 131.0.6778.204,Type Confusion in V8,https://chromereleases.googleblog.com/2024/12/stable-channel-update-for-desktop_18.html
+2024-12-11,macOS,Apple,CVE-2024-54568,,,Sequoia 15.2,macOS Sequoia 15.2,ATS: Parsing a maliciously crafted file may lead to an unexpected app termination,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54565,,,Sequoia 15.2,macOS Sequoia 15.2,XProtect: An app may be able to access sensitive user data,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54559,,,Sequoia 15.2,macOS Sequoia 15.2,Sandbox: An app may be able to access sensitive user data,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54557,,,Sequoia 15.2,macOS Sequoia 15.2,SharedFileList: An attacker may gain access to protected parts of the file system,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54550,,,Sequoia 15.2,macOS Sequoia 15.2,Contacts: An app may be able to view autocompleted contact information from Messages and Mail in system logs,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54549,,,Sequoia 15.2,macOS Sequoia 15.2,Sync Services: An app may be able to access user-sensitive data,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54547,,,Sequoia 15.2,macOS Sequoia 15.2,Dock: An app may be able to access protected user data,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54543,,,Sequoia 15.2,macOS Sequoia 15.2,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54542,,,Sequoia 15.2,macOS Sequoia 15.2,Safari Private Browsing: Private Browsing tabs may be accessed without authentication,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54541,,,Sequoia 15.2,macOS Sequoia 15.2,APFS: An app may be able to access user-sensitive data,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54539,,,Sequoia 15.2,macOS Sequoia 15.2,WindowServer: An app may be able to capture keyboard events from the lock screen,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54537,,,Sequoia 15.2,macOS Sequoia 15.2,QuickTime Player: An app may be able to read and write files outside of its sandbox,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54536,,,Sequoia 15.2,macOS Sequoia 15.2,MobileAccessoryUpdater: An app may be able to edit NVRAM variables,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54534,,,Sequoia 15.2,macOS Sequoia 15.2,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54533,,,Sequoia 15.2,macOS Sequoia 15.2,Spotlight: An app may be able to access sensitive user data,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54531,,,Sequoia 15.2,macOS Sequoia 15.2,Kernel: An app may be able to bypass kASLR,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54530,,,Sequoia 15.2,macOS Sequoia 15.2,Passkeys: Password autofill may fill in passwords after failing authentication,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54529,,,Sequoia 15.2,macOS Sequoia 15.2,Audio: An app may be able to execute arbitrary code out of its sandbox or with certain elevated privileges,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54528,,,Sequoia 15.2,macOS Sequoia 15.2,SharedFileList: An app may be able to overwrite arbitrary files,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54527,,,Sequoia 15.2,macOS Sequoia 15.2,AppleMobileFileIntegrity: An app may be able to access sensitive user data,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54526,,,Sequoia 15.2,macOS Sequoia 15.2,AppleMobileFileIntegrity: A malicious app may be able to access private information,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54525,,,Sequoia 15.2,macOS Sequoia 15.2,MobileBackup: Restoring a maliciously crafted backup file may lead to modification of protected system files,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54524,,,Sequoia 15.2,macOS Sequoia 15.2,SharedFileList: A malicious app may be able to access arbitrary files,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54523,,,Sequoia 15.2,macOS Sequoia 15.2,IOMobileFrameBuffer: An app may be able to corrupt coprocessor memory,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54522,,,Sequoia 15.2,macOS Sequoia 15.2,IOMobileFrameBuffer: An app may be able to corrupt coprocessor memory,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54520,,,Sequoia 15.2,macOS Sequoia 15.2,System Settings: An app may be able to overwrite arbitrary files,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54519,,,Sequoia 15.2,macOS Sequoia 15.2,Find My: An app may be able to read sensitive location information,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54518,,,Sequoia 15.2,macOS Sequoia 15.2,IOMobileFrameBuffer: An app may be able to corrupt coprocessor memory,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54517,,,Sequoia 15.2,macOS Sequoia 15.2,IOMobileFrameBuffer: An app may be able to corrupt coprocessor memory,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54516,,,Sequoia 15.2,macOS Sequoia 15.2,SharedFileList: An app may be able to approve a launch daemon without user consent,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54515,,,Sequoia 15.2,macOS Sequoia 15.2,SharedFileList: A malicious app may be able to gain root privileges,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54514,,,Sequoia 15.2,macOS Sequoia 15.2,libxpc: An app may be able to break out of its sandbox,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54513,,,Sequoia 15.2,macOS Sequoia 15.2,Crash Reporter: An app may be able to access sensitive user data,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54510,,,Sequoia 15.2,macOS Sequoia 15.2,Kernel: An app may be able to leak sensitive kernel state,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54509,,,Sequoia 15.2,macOS Sequoia 15.2,ASP TCP: An app may be able to cause unexpected system termination or write kernel memory,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54508,,,Sequoia 15.2,macOS Sequoia 15.2,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54507,,,Sequoia 15.2,macOS Sequoia 15.2,Kernel: An attacker with user privileges may be able to read kernel memory,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54506,,,Sequoia 15.2,macOS Sequoia 15.2,IOMobileFrameBuffer: An attacker may be able to cause unexpected system termination or arbitrary code execution in DCP firmware,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54505,,,Sequoia 15.2,macOS Sequoia 15.2,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54504,,,Sequoia 15.2,macOS Sequoia 15.2,Notification Center: An app may be able to access user-sensitive data,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54502,,,Sequoia 15.2,macOS Sequoia 15.2,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54501,,,Sequoia 15.2,macOS Sequoia 15.2,SceneKit: Processing a maliciously crafted file may lead to a denial of service,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54500,,,Sequoia 15.2,macOS Sequoia 15.2,ImageIO: Processing a maliciously crafted image may result in disclosure of process memory,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54499,,,Sequoia 15.2,macOS Sequoia 15.2,ImageIO: Processing a maliciously crafted image may lead to arbitrary code execution,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54498,,,Sequoia 15.2,macOS Sequoia 15.2,SharedFileList: An app may be able to break out of its sandbox,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54497,,,Sequoia 15.2,macOS Sequoia 15.2,QuartzCore: Processing web content may lead to a denial-of-service,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54495,,,Sequoia 15.2,macOS Sequoia 15.2,Swift: An app may be able to modify protected parts of the file system,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54494,,,Sequoia 15.2,macOS Sequoia 15.2,Kernel: An attacker may be able to create a read-only memory mapping that can be written to,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54493,,,Sequoia 15.2,macOS Sequoia 15.2,Shortcuts: Privacy indicators for microphone access may be attributed incorrectly,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54492,,,Sequoia 15.2,macOS Sequoia 15.2,Passwords: An attacker in a privileged network position may be able to alter network traffic,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54491,,,Sequoia 15.2,macOS Sequoia 15.2,Logging: A malicious application may be able to determine a user's current location,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54490,,,Sequoia 15.2,macOS Sequoia 15.2,AppleMobileFileIntegrity: A local attacker may gain access to user's Keychain items,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54489,,,Sequoia 15.2,macOS Sequoia 15.2,Disk Utility: Running a mount command may unexpectedly execute arbitrary code,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54488,,,Sequoia 15.2,macOS Sequoia 15.2,Accounts: Photos in the Hidden Photos Album may be viewed without authentication,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54486,,,Sequoia 15.2,macOS Sequoia 15.2,FontParser: Processing a maliciously crafted font may result in the disclosure of process memory,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54485,,,Sequoia 15.2,macOS Sequoia 15.2,VoiceOver: An attacker with physical access to an iOS device may be able to view notification content from the lock screen,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54484,,,Sequoia 15.2,macOS Sequoia 15.2,MediaRemote: An app may be able to access user-sensitive data,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54479,,,Sequoia 15.2,macOS Sequoia 15.2,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54478,,,Sequoia 15.2,macOS Sequoia 15.2,ICU: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54477,,,Sequoia 15.2,macOS Sequoia 15.2,Apple Software Restore: An app may be able to access user-sensitive data,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54476,,,Sequoia 15.2,macOS Sequoia 15.2,PackageKit: An app may be able to access user-sensitive data,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54475,,,Sequoia 15.2,macOS Sequoia 15.2,System Settings: An app may be able to determine a user’s current location,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54474,,,Sequoia 15.2,macOS Sequoia 15.2,PackageKit: An app may be able to access user-sensitive data,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54468,,,Sequoia 15.2,macOS Sequoia 15.2,Kernel: An app may be able to break out of its sandbox,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54466,,,Sequoia 15.2,macOS Sequoia 15.2,DiskArbitration: An encrypted volume may be accessed by a different user without prompting for the password,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54465,,,Sequoia 15.2,macOS Sequoia 15.2,LaunchServices: An app may be able to elevate privileges,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-45490,,,Sequoia 15.2,macOS Sequoia 15.2,libexpat: A remote attacker may cause an unexpected app termination or arbitrary code execution,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-45306,,,Sequoia 15.2,macOS Sequoia 15.2,Vim: Processing a maliciously crafted file may lead to heap corruption,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-44300,,,Sequoia 15.2,macOS Sequoia 15.2,Crash Reporter: An app may be able to access protected user data,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-44291,,,Sequoia 15.2,macOS Sequoia 15.2,Foundation: A malicious app may be able to gain root privileges,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-44271,,,Sequoia 15.2,macOS Sequoia 15.2,Control Center: An app may be able to record the screen without an indicator,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-44246,,,Sequoia 15.2,macOS Sequoia 15.2,"Safari: On a device with Private Relay enabled, adding a website to the Safari Reading List may reveal the originating IP address to the website",https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-44245,,,Sequoia 15.2,macOS Sequoia 15.2,Kernel: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-44243,,,Sequoia 15.2,macOS Sequoia 15.2,StorageKit: An app may be able to modify protected parts of the file system,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-44225,,,Sequoia 15.2,macOS Sequoia 15.2,libxpc: An app may be able to gain elevated privileges,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-44224,,,Sequoia 15.2,macOS Sequoia 15.2,StorageKit: A malicious app may be able to gain root privileges,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-44220,,,Sequoia 15.2,macOS Sequoia 15.2,AppleGraphicsControl: Parsing a maliciously crafted video file may lead to unexpected system termination,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-40864,,,Sequoia 15.2,macOS Sequoia 15.2,Apple Account: An attacker in a privileged network position may be able to track a user's activity,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2023-47100,,,Sequoia 15.2,macOS Sequoia 15.2,Perl: Multiple issues in Perl,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2023-32395,,,Sequoia 15.2,macOS Sequoia 15.2,Perl: An app may be able to modify protected parts of the file system,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2023-31486,,,Sequoia 15.2,macOS Sequoia 15.2,Perl: Multiple issues in Perl,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2023-31484,,,Sequoia 15.2,macOS Sequoia 15.2,Perl: Multiple issues in Perl,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2016-1246,,,Sequoia 15.2,macOS Sequoia 15.2,Perl: Multiple issues in Perl,https://support.apple.com/en-us/121839
+2024-12-11,macOS,Apple,CVE-2024-54557,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,SharedFileList: An attacker may gain access to protected parts of the file system,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-54547,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,Dock: An app may be able to access protected user data,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-54541,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,APFS: An app may be able to access user-sensitive data,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-54539,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,WindowServer: An app may be able to capture keyboard events from the lock screen,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-54537,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,QuickTime Player: An app may be able to read and write files outside of its sandbox,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-54529,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,Audio: An app may be able to execute arbitrary code out of its sandbox or with certain elevated privileges,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-54528,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,SharedFileList: An app may be able to overwrite arbitrary files,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-54527,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,AppleMobileFileIntegrity: An app may be able to access sensitive user data,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-54526,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,AppleMobileFileIntegrity: A malicious app may be able to access private information,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-54520,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,System Settings: An app may be able to overwrite arbitrary files,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-54519,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,Find My: An app may be able to read sensitive location information,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-54516,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,SharedFileList: An app may be able to approve a launch daemon without user consent,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-54514,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,libxpc: An app may be able to break out of its sandbox,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-54510,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,Kernel: An app may be able to leak sensitive kernel state,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-54509,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,ASP TCP: An app may be able to cause unexpected system termination or write kernel memory,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-54501,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,SceneKit: Processing a maliciously crafted file may lead to a denial of service,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-54500,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,ImageIO: Processing a maliciously crafted image may result in disclosure of process memory,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-54498,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,SharedFileList: An app may be able to break out of its sandbox,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-54495,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,Swift: An app may be able to modify protected parts of the file system,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-54494,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,Kernel: An attacker may be able to create a read-only memory mapping that can be written to,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-54489,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,Disk Utility: Running a mount command may unexpectedly execute arbitrary code,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-54488,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,Accounts: Photos in the Hidden Photos Album may be viewed without authentication,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-54486,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,FontParser: Processing a maliciously crafted font may result in the disclosure of process memory,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-54478,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,ICU: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-54477,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,Apple Software Restore: An app may be able to access user-sensitive data,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-54476,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,PackageKit: An app may be able to access user-sensitive data,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-54475,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,System Settings: An app may be able to determine a user’s current location,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-54474,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,PackageKit: An app may be able to access user-sensitive data,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-54468,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,Kernel: An app may be able to break out of its sandbox,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-54466,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,DiskArbitration: An encrypted volume may be accessed by a different user without prompting for the password,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-45490,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,libexpat: A remote attacker may cause an unexpected app termination or arbitrary code execution,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-45306,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,Vim: Processing a maliciously crafted file may lead to heap corruption,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-44300,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,Crash Reporter: An app may be able to access protected user data,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-44291,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,Software Update: A malicious app may be able to gain root privileges,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-44248,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,Screen Sharing Server: A user with screen sharing access may be able to view another user's screen,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-44245,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,Kernel: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-44225,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,libxpc: An app may be able to gain elevated privileges,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-44224,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,StorageKit: A malicious app may be able to gain root privileges,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-44220,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,AppleGraphicsControl: Parsing a maliciously crafted video file may lead to unexpected system termination,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-44201,,,Sonoma 14.7.2,macOS Sonoma 14.7.2,libarchive: Processing a malicious crafted file may lead to a denial-of-service,https://support.apple.com/en-us/121840
+2024-12-11,macOS,Apple,CVE-2024-54557,,,Ventura 13.7.2,macOS Ventura 13.7.2,SharedFileList: An attacker may gain access to protected parts of the file system,https://support.apple.com/en-us/121842
+2024-12-11,macOS,Apple,CVE-2024-54547,,,Ventura 13.7.2,macOS Ventura 13.7.2,Dock: An app may be able to access protected user data,https://support.apple.com/en-us/121842
+2024-12-11,macOS,Apple,CVE-2024-54541,,,Ventura 13.7.2,macOS Ventura 13.7.2,APFS: An app may be able to access user-sensitive data,https://support.apple.com/en-us/121842
+2024-12-11,macOS,Apple,CVE-2024-54539,,,Ventura 13.7.2,macOS Ventura 13.7.2,WindowServer: An app may be able to capture keyboard events from the lock screen,https://support.apple.com/en-us/121842
+2024-12-11,macOS,Apple,CVE-2024-54537,,,Ventura 13.7.2,macOS Ventura 13.7.2,QuickTime Player: An app may be able to read and write files outside of its sandbox,https://support.apple.com/en-us/121842
+2024-12-11,macOS,Apple,CVE-2024-54529,,,Ventura 13.7.2,macOS Ventura 13.7.2,Audio: An app may be able to execute arbitrary code out of its sandbox or with certain elevated privileges,https://support.apple.com/en-us/121842
+2024-12-11,macOS,Apple,CVE-2024-54528,,,Ventura 13.7.2,macOS Ventura 13.7.2,SharedFileList: An app may be able to overwrite arbitrary files,https://support.apple.com/en-us/121842
+2024-12-11,macOS,Apple,CVE-2024-54527,,,Ventura 13.7.2,macOS Ventura 13.7.2,AppleMobileFileIntegrity: An app may be able to access sensitive user data,https://support.apple.com/en-us/121842
+2024-12-11,macOS,Apple,CVE-2024-54526,,,Ventura 13.7.2,macOS Ventura 13.7.2,AppleMobileFileIntegrity: A malicious app may be able to access private information,https://support.apple.com/en-us/121842
+2024-12-11,macOS,Apple,CVE-2024-54520,,,Ventura 13.7.2,macOS Ventura 13.7.2,System Settings: An app may be able to overwrite arbitrary files,https://support.apple.com/en-us/121842
+2024-12-11,macOS,Apple,CVE-2024-54514,,,Ventura 13.7.2,macOS Ventura 13.7.2,libxpc: An app may be able to break out of its sandbox,https://support.apple.com/en-us/121842
+2024-12-11,macOS,Apple,CVE-2024-54510,,,Ventura 13.7.2,macOS Ventura 13.7.2,Kernel: An app may be able to leak sensitive kernel state,https://support.apple.com/en-us/121842
+2024-12-11,macOS,Apple,CVE-2024-54501,,,Ventura 13.7.2,macOS Ventura 13.7.2,SceneKit: Processing a maliciously crafted file may lead to a denial of service,https://support.apple.com/en-us/121842
+2024-12-11,macOS,Apple,CVE-2024-54500,,,Ventura 13.7.2,macOS Ventura 13.7.2,ImageIO: Processing a maliciously crafted image may result in disclosure of process memory,https://support.apple.com/en-us/121842
+2024-12-11,macOS,Apple,CVE-2024-54498,,,Ventura 13.7.2,macOS Ventura 13.7.2,SharedFileList: An app may be able to break out of its sandbox,https://support.apple.com/en-us/121842
+2024-12-11,macOS,Apple,CVE-2024-54494,,,Ventura 13.7.2,macOS Ventura 13.7.2,Kernel: An attacker may be able to create a read-only memory mapping that can be written to,https://support.apple.com/en-us/121842
+2024-12-11,macOS,Apple,CVE-2024-54489,,,Ventura 13.7.2,macOS Ventura 13.7.2,Disk Utility: Running a mount command may unexpectedly execute arbitrary code,https://support.apple.com/en-us/121842
+2024-12-11,macOS,Apple,CVE-2024-54488,,,Ventura 13.7.2,macOS Ventura 13.7.2,Accounts: Photos in the Hidden Photos Album may be viewed without authentication,https://support.apple.com/en-us/121842
+2024-12-11,macOS,Apple,CVE-2024-54486,,,Ventura 13.7.2,macOS Ventura 13.7.2,FontParser: Processing a maliciously crafted font may result in the disclosure of process memory,https://support.apple.com/en-us/121842
+2024-12-11,macOS,Apple,CVE-2024-54477,,,Ventura 13.7.2,macOS Ventura 13.7.2,Apple Software Restore: An app may be able to access user-sensitive data,https://support.apple.com/en-us/121842
+2024-12-11,macOS,Apple,CVE-2024-54476,,,Ventura 13.7.2,macOS Ventura 13.7.2,PackageKit: An app may be able to access user-sensitive data,https://support.apple.com/en-us/121842
+2024-12-11,macOS,Apple,CVE-2024-54475,,,Ventura 13.7.2,macOS Ventura 13.7.2,System Settings: An app may be able to determine a user’s current location,https://support.apple.com/en-us/121842
+2024-12-11,macOS,Apple,CVE-2024-54474,,,Ventura 13.7.2,macOS Ventura 13.7.2,PackageKit: An app may be able to access user-sensitive data,https://support.apple.com/en-us/121842
+2024-12-11,macOS,Apple,CVE-2024-54468,,,Ventura 13.7.2,macOS Ventura 13.7.2,Kernel: An app may be able to break out of its sandbox,https://support.apple.com/en-us/121842
+2024-12-11,macOS,Apple,CVE-2024-54466,,,Ventura 13.7.2,macOS Ventura 13.7.2,DiskArbitration: An encrypted volume may be accessed by a different user without prompting for the password,https://support.apple.com/en-us/121842
+2024-12-11,macOS,Apple,CVE-2024-45490,,,Ventura 13.7.2,macOS Ventura 13.7.2,libexpat: A remote attacker may cause an unexpected app termination or arbitrary code execution,https://support.apple.com/en-us/121842
+2024-12-11,macOS,Apple,CVE-2024-45306,,,Ventura 13.7.2,macOS Ventura 13.7.2,Vim: Processing a maliciously crafted file may lead to heap corruption,https://support.apple.com/en-us/121842
+2024-12-11,macOS,Apple,CVE-2024-44300,,,Ventura 13.7.2,macOS Ventura 13.7.2,Crash Reporter: An app may be able to access protected user data,https://support.apple.com/en-us/121842
+2024-12-11,macOS,Apple,CVE-2024-44291,,,Ventura 13.7.2,macOS Ventura 13.7.2,Software Update: A malicious app may be able to gain root privileges,https://support.apple.com/en-us/121842
+2024-12-11,macOS,Apple,CVE-2024-44248,,,Ventura 13.7.2,macOS Ventura 13.7.2,Screen Sharing Server: A user with screen sharing access may be able to view another user's screen,https://support.apple.com/en-us/121842
+2024-12-11,macOS,Apple,CVE-2024-44225,,,Ventura 13.7.2,macOS Ventura 13.7.2,libxpc: An app may be able to gain elevated privileges,https://support.apple.com/en-us/121842
+2024-12-11,macOS,Apple,CVE-2024-44224,,,Ventura 13.7.2,macOS Ventura 13.7.2,StorageKit: A malicious app may be able to gain root privileges,https://support.apple.com/en-us/121842
+2024-12-11,macOS,Apple,CVE-2024-44201,,,Ventura 13.7.2,macOS Ventura 13.7.2,libarchive: Processing a malicious crafted file may lead to a denial-of-service,https://support.apple.com/en-us/121842
+2024-12-11,Thunderbird,Mozilla,CVE-2024-11694,medium,,115.18,MFSA 2024-70,CSP Bypass and XSS Exposure via Web Compatibility Shims,https://www.mozilla.org/en-US/security/advisories/mfsa2024-70/
+2024-12-11,Thunderbird,Mozilla,CVE-2024-11691,high,,115.18,MFSA 2024-70,Out-of-bounds write in Apple GPU drivers via WebGL,https://www.mozilla.org/en-US/security/advisories/mfsa2024-70/
+2024-12-11,Safari,Apple,CVE-2024-54543,,,18.2,Safari 18.2,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/121846
+2024-12-11,Safari,Apple,CVE-2024-54542,,,18.2,Safari 18.2,Safari Private Browsing: Private Browsing tabs may be accessed without authentication,https://support.apple.com/en-us/121846
+2024-12-11,Safari,Apple,CVE-2024-54534,,,18.2,Safari 18.2,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/121846
+2024-12-11,Safari,Apple,CVE-2024-54508,,,18.2,Safari 18.2,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/121846
+2024-12-11,Safari,Apple,CVE-2024-54505,,,18.2,Safari 18.2,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/121846
+2024-12-11,Safari,Apple,CVE-2024-54502,,,18.2,Safari 18.2,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/121846
+2024-12-11,Safari,Apple,CVE-2024-54479,,,18.2,Safari 18.2,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/121846
+2024-12-11,Safari,Apple,CVE-2024-44246,,,18.2,Safari 18.2,"Safari: On a device with Private Relay enabled, adding a website to the Safari Reading List may reveal the originating IP address to the website",https://support.apple.com/en-us/121846
+2024-12-10,Thunderbird,Mozilla,CVE-2024-50336,medium,,128.5.2,MFSA 2024-69,matrix-js-sdk has insufficient MXC URI validation which could allow client-side path traversal,https://www.mozilla.org/en-US/security/advisories/mfsa2024-69/
+2024-12-10,Google Chrome,Google,CVE-2024-12382,high,,131.0.6778.139,Chrome 131.0.6778.139,Use after free in Translate,https://chromereleases.googleblog.com/2024/12/stable-channel-update-for-desktop_10.html
+2024-12-10,Google Chrome,Google,CVE-2024-12381,high,,131.0.6778.139,Chrome 131.0.6778.139,Type Confusion in V8,https://chromereleases.googleblog.com/2024/12/stable-channel-update-for-desktop_10.html
+2024-12-03,Google Chrome,Google,CVE-2024-12053,high,,131.0.6778.108,Chrome 131.0.6778.108,Type Confusion in V8,https://chromereleases.googleblog.com/2024/12/stable-channel-update-for-desktop.html

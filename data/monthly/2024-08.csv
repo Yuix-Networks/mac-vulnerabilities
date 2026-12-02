@@ -1,0 +1,84 @@
+date,product,vendor,id,severity,exploited,fixed_in,advisory,title,url
+2024-08-28,Google Chrome,Google,CVE-2024-8198,high,,128.0.6613.113,Chrome 128.0.6613.113,Heap buffer overflow in Skia,https://chromereleases.googleblog.com/2024/08/stable-channel-update-for-desktop_28.html
+2024-08-28,Google Chrome,Google,CVE-2024-8194,high,,128.0.6613.113,Chrome 128.0.6613.113,Type Confusion in V8,https://chromereleases.googleblog.com/2024/08/stable-channel-update-for-desktop_28.html
+2024-08-28,Google Chrome,Google,CVE-2024-8193,high,,128.0.6613.113,Chrome 128.0.6613.113,Heap buffer overflow in Skia,https://chromereleases.googleblog.com/2024/08/stable-channel-update-for-desktop_28.html
+2024-08-28,Google Chrome,Google,CVE-2024-7969,high,,128.0.6613.113,Chrome 128.0.6613.113,Type Confusion in V8,https://chromereleases.googleblog.com/2024/08/stable-channel-update-for-desktop_28.html
+2024-08-21,Google Chrome,Google,CVE-2024-8035,low,,128.0.6613.84,Chrome 128.0.6613.84,Inappropriate implementation in Extensions,https://chromereleases.googleblog.com/2024/08/stable-channel-update-for-desktop_21.html
+2024-08-21,Google Chrome,Google,CVE-2024-8034,low,,128.0.6613.84,Chrome 128.0.6613.84,Inappropriate implementation in Custom Tabs,https://chromereleases.googleblog.com/2024/08/stable-channel-update-for-desktop_21.html
+2024-08-21,Google Chrome,Google,CVE-2024-8033,low,,128.0.6613.84,Chrome 128.0.6613.84,Inappropriate implementation in WebApp Installs,https://chromereleases.googleblog.com/2024/08/stable-channel-update-for-desktop_21.html
+2024-08-21,Google Chrome,Google,CVE-2024-7981,low,,128.0.6613.84,Chrome 128.0.6613.84,Inappropriate implementation in Views,https://chromereleases.googleblog.com/2024/08/stable-channel-update-for-desktop_21.html
+2024-08-21,Google Chrome,Google,CVE-2024-7980,medium,,128.0.6613.84,Chrome 128.0.6613.84,Insufficient data validation in Installer,https://chromereleases.googleblog.com/2024/08/stable-channel-update-for-desktop_21.html
+2024-08-21,Google Chrome,Google,CVE-2024-7979,medium,,128.0.6613.84,Chrome 128.0.6613.84,Insufficient data validation in Installer,https://chromereleases.googleblog.com/2024/08/stable-channel-update-for-desktop_21.html
+2024-08-21,Google Chrome,Google,CVE-2024-7978,medium,,128.0.6613.84,Chrome 128.0.6613.84,Insufficient policy enforcement in Data Transfer,https://chromereleases.googleblog.com/2024/08/stable-channel-update-for-desktop_21.html
+2024-08-21,Google Chrome,Google,CVE-2024-7977,medium,,128.0.6613.84,Chrome 128.0.6613.84,Insufficient data validation in Installer,https://chromereleases.googleblog.com/2024/08/stable-channel-update-for-desktop_21.html
+2024-08-21,Google Chrome,Google,CVE-2024-7976,medium,,128.0.6613.84,Chrome 128.0.6613.84,Inappropriate implementation in FedCM,https://chromereleases.googleblog.com/2024/08/stable-channel-update-for-desktop_21.html
+2024-08-21,Google Chrome,Google,CVE-2024-7975,medium,,128.0.6613.84,Chrome 128.0.6613.84,Inappropriate implementation in Permissions,https://chromereleases.googleblog.com/2024/08/stable-channel-update-for-desktop_21.html
+2024-08-21,Google Chrome,Google,CVE-2024-7974,medium,,128.0.6613.84,Chrome 128.0.6613.84,Insufficient data validation in V8 API,https://chromereleases.googleblog.com/2024/08/stable-channel-update-for-desktop_21.html
+2024-08-21,Google Chrome,Google,CVE-2024-7973,medium,,128.0.6613.84,Chrome 128.0.6613.84,Heap buffer overflow in PDFium,https://chromereleases.googleblog.com/2024/08/stable-channel-update-for-desktop_21.html
+2024-08-21,Google Chrome,Google,CVE-2024-7972,medium,,128.0.6613.84,Chrome 128.0.6613.84,Inappropriate implementation in V8,https://chromereleases.googleblog.com/2024/08/stable-channel-update-for-desktop_21.html
+2024-08-21,Google Chrome,Google,CVE-2024-7971,high,,128.0.6613.84,Chrome 128.0.6613.84,Type confusion in V8,https://chromereleases.googleblog.com/2024/08/stable-channel-update-for-desktop_21.html
+2024-08-21,Google Chrome,Google,CVE-2024-7968,high,,128.0.6613.84,Chrome 128.0.6613.84,Use after free in Autofill,https://chromereleases.googleblog.com/2024/08/stable-channel-update-for-desktop_21.html
+2024-08-21,Google Chrome,Google,CVE-2024-7967,high,,128.0.6613.84,Chrome 128.0.6613.84,Heap buffer overflow in Fonts,https://chromereleases.googleblog.com/2024/08/stable-channel-update-for-desktop_21.html
+2024-08-21,Google Chrome,Google,CVE-2024-7966,high,,128.0.6613.84,Chrome 128.0.6613.84,Out of bounds memory access in Skia,https://chromereleases.googleblog.com/2024/08/stable-channel-update-for-desktop_21.html
+2024-08-21,Google Chrome,Google,CVE-2024-7965,high,,128.0.6613.84,Chrome 128.0.6613.84,Inappropriate implementation in V8,https://chromereleases.googleblog.com/2024/08/stable-channel-update-for-desktop_21.html
+2024-08-21,Google Chrome,Google,CVE-2024-7964,high,,128.0.6613.84,Chrome 128.0.6613.84,Use after free in Passwords,https://chromereleases.googleblog.com/2024/08/stable-channel-update-for-desktop_21.html
+2024-08-21,Google Chrome,Google,CVE-2024-13178,medium,,128.0.6613.84,Chrome 128.0.6613.84,Inappropriate implementation in Fullscreen,https://chromereleases.googleblog.com/2024/08/stable-channel-update-for-desktop_21.html
+2024-08-06,Thunderbird,Mozilla,CVE-2024-7529,medium,,128.1,MFSA 2024-37,Document content could partially obscure security prompts,https://www.mozilla.org/en-US/security/advisories/mfsa2024-37/
+2024-08-06,Thunderbird,Mozilla,CVE-2024-7528,high,,128.1,MFSA 2024-37,Use-after-free in IndexedDB,https://www.mozilla.org/en-US/security/advisories/mfsa2024-37/
+2024-08-06,Thunderbird,Mozilla,CVE-2024-7527,high,,128.1,MFSA 2024-37,Use-after-free in JavaScript garbage collection,https://www.mozilla.org/en-US/security/advisories/mfsa2024-37/
+2024-08-06,Thunderbird,Mozilla,CVE-2024-7526,high,,128.1,MFSA 2024-37,Uninitialized memory used by WebGL,https://www.mozilla.org/en-US/security/advisories/mfsa2024-37/
+2024-08-06,Thunderbird,Mozilla,CVE-2024-7525,high,,128.1,MFSA 2024-37,Missing permission check when creating a StreamFilter,https://www.mozilla.org/en-US/security/advisories/mfsa2024-37/
+2024-08-06,Thunderbird,Mozilla,CVE-2024-7522,high,,128.1,MFSA 2024-37,Out of bounds read in editor component,https://www.mozilla.org/en-US/security/advisories/mfsa2024-37/
+2024-08-06,Thunderbird,Mozilla,CVE-2024-7521,high,,128.1,MFSA 2024-37,Incomplete WebAssembly exception handing,https://www.mozilla.org/en-US/security/advisories/mfsa2024-37/
+2024-08-06,Thunderbird,Mozilla,CVE-2024-7520,high,,128.1,MFSA 2024-37,Type confusion in WebAssembly,https://www.mozilla.org/en-US/security/advisories/mfsa2024-37/
+2024-08-06,Thunderbird,Mozilla,CVE-2024-7519,high,,128.1,MFSA 2024-37,Out of bounds memory access in graphics shared memory handling,https://www.mozilla.org/en-US/security/advisories/mfsa2024-37/
+2024-08-06,Thunderbird,Mozilla,CVE-2024-7518,high,,128.1,MFSA 2024-37,Fullscreen notification dialog can be obscured by document content,https://www.mozilla.org/en-US/security/advisories/mfsa2024-37/
+2024-08-06,Thunderbird,Mozilla,CVE-2024-7529,medium,,115.14,MFSA 2024-38,Document content could partially obscure security prompts,https://www.mozilla.org/en-US/security/advisories/mfsa2024-38/
+2024-08-06,Thunderbird,Mozilla,CVE-2024-7527,high,,115.14,MFSA 2024-38,Use-after-free in JavaScript garbage collection,https://www.mozilla.org/en-US/security/advisories/mfsa2024-38/
+2024-08-06,Thunderbird,Mozilla,CVE-2024-7526,high,,115.14,MFSA 2024-38,Uninitialized memory used by WebGL,https://www.mozilla.org/en-US/security/advisories/mfsa2024-38/
+2024-08-06,Thunderbird,Mozilla,CVE-2024-7525,high,,115.14,MFSA 2024-38,Missing permission check when creating a StreamFilter,https://www.mozilla.org/en-US/security/advisories/mfsa2024-38/
+2024-08-06,Thunderbird,Mozilla,CVE-2024-7522,high,,115.14,MFSA 2024-38,Out of bounds read in editor component,https://www.mozilla.org/en-US/security/advisories/mfsa2024-38/
+2024-08-06,Thunderbird,Mozilla,CVE-2024-7521,high,,115.14,MFSA 2024-38,Incomplete WebAssembly exception handing,https://www.mozilla.org/en-US/security/advisories/mfsa2024-38/
+2024-08-06,Thunderbird,Mozilla,CVE-2024-7519,high,,115.14,MFSA 2024-38,Out of bounds memory access in graphics shared memory handling,https://www.mozilla.org/en-US/security/advisories/mfsa2024-38/
+2024-08-06,Google Chrome,Google,CVE-2024-7550,high,,127.0.6533.99,Chrome 127.0.6533.99,Type Confusion in V8,https://chromereleases.googleblog.com/2024/08/stable-channel-update-for-desktop.html
+2024-08-06,Google Chrome,Google,CVE-2024-7536,high,,127.0.6533.99,Chrome 127.0.6533.99,Use after free in WebAudio,https://chromereleases.googleblog.com/2024/08/stable-channel-update-for-desktop.html
+2024-08-06,Google Chrome,Google,CVE-2024-7535,high,,127.0.6533.99,Chrome 127.0.6533.99,Inappropriate implementation in V8,https://chromereleases.googleblog.com/2024/08/stable-channel-update-for-desktop.html
+2024-08-06,Google Chrome,Google,CVE-2024-7534,high,,127.0.6533.99,Chrome 127.0.6533.99,Heap buffer overflow in Layout,https://chromereleases.googleblog.com/2024/08/stable-channel-update-for-desktop.html
+2024-08-06,Google Chrome,Google,CVE-2024-7533,high,,127.0.6533.99,Chrome 127.0.6533.99,Use after free in Sharing,https://chromereleases.googleblog.com/2024/08/stable-channel-update-for-desktop.html
+2024-08-06,Google Chrome,Google,CVE-2024-7532,critical,,127.0.6533.99,Chrome 127.0.6533.99,Out of bounds memory access in ANGLE,https://chromereleases.googleblog.com/2024/08/stable-channel-update-for-desktop.html
+2024-08-06,Firefox ESR,Mozilla,CVE-2024-7531,low,,128.1,MFSA 2024-35,PK11_Encrypt using CKM_CHACHA20 can reveal plaintext on Intel Sandy Bridge machines,https://www.mozilla.org/en-US/security/advisories/mfsa2024-35/
+2024-08-06,Firefox ESR,Mozilla,CVE-2024-7529,medium,,128.1,MFSA 2024-35,Document content could partially obscure security prompts,https://www.mozilla.org/en-US/security/advisories/mfsa2024-35/
+2024-08-06,Firefox ESR,Mozilla,CVE-2024-7528,high,,128.1,MFSA 2024-35,Use-after-free in IndexedDB,https://www.mozilla.org/en-US/security/advisories/mfsa2024-35/
+2024-08-06,Firefox ESR,Mozilla,CVE-2024-7527,high,,128.1,MFSA 2024-35,Use-after-free in JavaScript garbage collection,https://www.mozilla.org/en-US/security/advisories/mfsa2024-35/
+2024-08-06,Firefox ESR,Mozilla,CVE-2024-7526,high,,128.1,MFSA 2024-35,Uninitialized memory used by WebGL,https://www.mozilla.org/en-US/security/advisories/mfsa2024-35/
+2024-08-06,Firefox ESR,Mozilla,CVE-2024-7525,high,,128.1,MFSA 2024-35,Missing permission check when creating a StreamFilter,https://www.mozilla.org/en-US/security/advisories/mfsa2024-35/
+2024-08-06,Firefox ESR,Mozilla,CVE-2024-7524,high,,128.1,MFSA 2024-35,CSP strict-dynamic bypass using web-compatibility shims,https://www.mozilla.org/en-US/security/advisories/mfsa2024-35/
+2024-08-06,Firefox ESR,Mozilla,CVE-2024-7522,high,,128.1,MFSA 2024-35,Out of bounds read in editor component,https://www.mozilla.org/en-US/security/advisories/mfsa2024-35/
+2024-08-06,Firefox ESR,Mozilla,CVE-2024-7521,high,,128.1,MFSA 2024-35,Incomplete WebAssembly exception handing,https://www.mozilla.org/en-US/security/advisories/mfsa2024-35/
+2024-08-06,Firefox ESR,Mozilla,CVE-2024-7520,high,,128.1,MFSA 2024-35,Type confusion in WebAssembly,https://www.mozilla.org/en-US/security/advisories/mfsa2024-35/
+2024-08-06,Firefox ESR,Mozilla,CVE-2024-7519,high,,128.1,MFSA 2024-35,Out of bounds memory access in graphics shared memory handling,https://www.mozilla.org/en-US/security/advisories/mfsa2024-35/
+2024-08-06,Firefox ESR,Mozilla,CVE-2024-7518,high,,128.1,MFSA 2024-35,Fullscreen notification dialog can be obscured by document content,https://www.mozilla.org/en-US/security/advisories/mfsa2024-35/
+2024-08-06,Firefox ESR,Mozilla,CVE-2024-7531,low,,115.14,MFSA 2024-34,PK11_Encrypt using CKM_CHACHA20 can reveal plaintext on Intel Sandy Bridge machines,https://www.mozilla.org/en-US/security/advisories/mfsa2024-34/
+2024-08-06,Firefox ESR,Mozilla,CVE-2024-7529,medium,,115.14,MFSA 2024-34,Document content could partially obscure security prompts,https://www.mozilla.org/en-US/security/advisories/mfsa2024-34/
+2024-08-06,Firefox ESR,Mozilla,CVE-2024-7527,high,,115.14,MFSA 2024-34,Use-after-free in JavaScript garbage collection,https://www.mozilla.org/en-US/security/advisories/mfsa2024-34/
+2024-08-06,Firefox ESR,Mozilla,CVE-2024-7526,high,,115.14,MFSA 2024-34,Uninitialized memory used by WebGL,https://www.mozilla.org/en-US/security/advisories/mfsa2024-34/
+2024-08-06,Firefox ESR,Mozilla,CVE-2024-7525,high,,115.14,MFSA 2024-34,Missing permission check when creating a StreamFilter,https://www.mozilla.org/en-US/security/advisories/mfsa2024-34/
+2024-08-06,Firefox ESR,Mozilla,CVE-2024-7524,high,,115.14,MFSA 2024-34,CSP strict-dynamic bypass using web-compatibility shims,https://www.mozilla.org/en-US/security/advisories/mfsa2024-34/
+2024-08-06,Firefox ESR,Mozilla,CVE-2024-7522,high,,115.14,MFSA 2024-34,Out of bounds read in editor component,https://www.mozilla.org/en-US/security/advisories/mfsa2024-34/
+2024-08-06,Firefox ESR,Mozilla,CVE-2024-7521,high,,115.14,MFSA 2024-34,Incomplete WebAssembly exception handing,https://www.mozilla.org/en-US/security/advisories/mfsa2024-34/
+2024-08-06,Firefox ESR,Mozilla,CVE-2024-7519,high,,115.14,MFSA 2024-34,Out of bounds memory access in graphics shared memory handling,https://www.mozilla.org/en-US/security/advisories/mfsa2024-34/
+2024-08-06,Firefox,Mozilla,CVE-2024-8900,medium,,129,MFSA 2024-33,Clipboard write permission bypass,https://www.mozilla.org/en-US/security/advisories/mfsa2024-33/
+2024-08-06,Firefox,Mozilla,CVE-2024-7531,low,,129,MFSA 2024-33,PK11_Encrypt using CKM_CHACHA20 can reveal plaintext on Intel Sandy Bridge machines,https://www.mozilla.org/en-US/security/advisories/mfsa2024-33/
+2024-08-06,Firefox,Mozilla,CVE-2024-7530,medium,,129,MFSA 2024-33,Use-after-free in JavaScript code coverage collection,https://www.mozilla.org/en-US/security/advisories/mfsa2024-33/
+2024-08-06,Firefox,Mozilla,CVE-2024-7529,medium,,129,MFSA 2024-33,Document content could partially obscure security prompts,https://www.mozilla.org/en-US/security/advisories/mfsa2024-33/
+2024-08-06,Firefox,Mozilla,CVE-2024-7528,high,,129,MFSA 2024-33,Use-after-free in IndexedDB,https://www.mozilla.org/en-US/security/advisories/mfsa2024-33/
+2024-08-06,Firefox,Mozilla,CVE-2024-7527,high,,129,MFSA 2024-33,Use-after-free in JavaScript garbage collection,https://www.mozilla.org/en-US/security/advisories/mfsa2024-33/
+2024-08-06,Firefox,Mozilla,CVE-2024-7526,high,,129,MFSA 2024-33,Uninitialized memory used by WebGL,https://www.mozilla.org/en-US/security/advisories/mfsa2024-33/
+2024-08-06,Firefox,Mozilla,CVE-2024-7525,high,,129,MFSA 2024-33,Missing permission check when creating a StreamFilter,https://www.mozilla.org/en-US/security/advisories/mfsa2024-33/
+2024-08-06,Firefox,Mozilla,CVE-2024-7524,high,,129,MFSA 2024-33,CSP strict-dynamic bypass using web-compatibility shims,https://www.mozilla.org/en-US/security/advisories/mfsa2024-33/
+2024-08-06,Firefox,Mozilla,CVE-2024-7523,high,,129,MFSA 2024-33,Document content could partially obscure security prompts,https://www.mozilla.org/en-US/security/advisories/mfsa2024-33/
+2024-08-06,Firefox,Mozilla,CVE-2024-7522,high,,129,MFSA 2024-33,Out of bounds read in editor component,https://www.mozilla.org/en-US/security/advisories/mfsa2024-33/
+2024-08-06,Firefox,Mozilla,CVE-2024-7521,high,,129,MFSA 2024-33,Incomplete WebAssembly exception handing,https://www.mozilla.org/en-US/security/advisories/mfsa2024-33/
+2024-08-06,Firefox,Mozilla,CVE-2024-7520,high,,129,MFSA 2024-33,Type confusion in WebAssembly,https://www.mozilla.org/en-US/security/advisories/mfsa2024-33/
+2024-08-06,Firefox,Mozilla,CVE-2024-7519,high,,129,MFSA 2024-33,Out of bounds memory access in graphics shared memory handling,https://www.mozilla.org/en-US/security/advisories/mfsa2024-33/
+2024-08-06,Firefox,Mozilla,CVE-2024-7518,high,,129,MFSA 2024-33,Fullscreen notification dialog can be obscured by document content,https://www.mozilla.org/en-US/security/advisories/mfsa2024-33/

@@ -1,0 +1,197 @@
+date,product,vendor,id,severity,exploited,fixed_in,advisory,title,url
+2025-05-27,Thunderbird,Mozilla,CVE-2025-5283,critical,,139,MFSA 2025-45,Double-free in libvpx encoder,https://www.mozilla.org/en-US/security/advisories/mfsa2025-45/
+2025-05-27,Thunderbird,Mozilla,CVE-2025-5272,medium,,139,MFSA 2025-45,Memory safety bugs fixed in Firefox 139 and Thunderbird 139,https://www.mozilla.org/en-US/security/advisories/mfsa2025-45/
+2025-05-27,Thunderbird,Mozilla,CVE-2025-5271,low,,139,MFSA 2025-45,Devtools' preview ignored CSP headers,https://www.mozilla.org/en-US/security/advisories/mfsa2025-45/
+2025-05-27,Thunderbird,Mozilla,CVE-2025-5270,low,,139,MFSA 2025-45,SNI was sometimes unencrypted,https://www.mozilla.org/en-US/security/advisories/mfsa2025-45/
+2025-05-27,Thunderbird,Mozilla,CVE-2025-5268,medium,,139,MFSA 2025-45,"Memory safety bugs fixed in Firefox 139, Thunderbird 139, Firefox ESR 128.11, and Thunderbird 128.11",https://www.mozilla.org/en-US/security/advisories/mfsa2025-45/
+2025-05-27,Thunderbird,Mozilla,CVE-2025-5267,low,,139,MFSA 2025-45,Clickjacking vulnerability could have led to leaking saved payment card details,https://www.mozilla.org/en-US/security/advisories/mfsa2025-45/
+2025-05-27,Thunderbird,Mozilla,CVE-2025-5266,medium,,139,MFSA 2025-45,Script element events leaked cross-origin resource status,https://www.mozilla.org/en-US/security/advisories/mfsa2025-45/
+2025-05-27,Thunderbird,Mozilla,CVE-2025-5265,medium,,139,MFSA 2025-45,Potential local code execution in “Copy as cURL” command,https://www.mozilla.org/en-US/security/advisories/mfsa2025-45/
+2025-05-27,Thunderbird,Mozilla,CVE-2025-5264,medium,,139,MFSA 2025-45,Potential local code execution in “Copy as cURL” command,https://www.mozilla.org/en-US/security/advisories/mfsa2025-45/
+2025-05-27,Thunderbird,Mozilla,CVE-2025-5263,medium,,139,MFSA 2025-45,Error handling for script execution was incorrectly isolated from web content,https://www.mozilla.org/en-US/security/advisories/mfsa2025-45/
+2025-05-27,Thunderbird,Mozilla,CVE-2025-5283,critical,,128.11,MFSA 2025-46,Double-free in libvpx encoder,https://www.mozilla.org/en-US/security/advisories/mfsa2025-46/
+2025-05-27,Thunderbird,Mozilla,CVE-2025-5269,medium,,128.11,MFSA 2025-46,Memory safety bug fixed in Firefox ESR 128.11 and Thunderbird 128.11,https://www.mozilla.org/en-US/security/advisories/mfsa2025-46/
+2025-05-27,Thunderbird,Mozilla,CVE-2025-5268,medium,,128.11,MFSA 2025-46,"Memory safety bugs fixed in Firefox 139, Thunderbird 139, Firefox ESR 128.11, and Thunderbird 128.11",https://www.mozilla.org/en-US/security/advisories/mfsa2025-46/
+2025-05-27,Thunderbird,Mozilla,CVE-2025-5267,low,,128.11,MFSA 2025-46,Clickjacking vulnerability could have led to leaking saved payment card details,https://www.mozilla.org/en-US/security/advisories/mfsa2025-46/
+2025-05-27,Thunderbird,Mozilla,CVE-2025-5266,medium,,128.11,MFSA 2025-46,Script element events leaked cross-origin resource status,https://www.mozilla.org/en-US/security/advisories/mfsa2025-46/
+2025-05-27,Thunderbird,Mozilla,CVE-2025-5265,medium,,128.11,MFSA 2025-46,Potential local code execution in “Copy as cURL” command,https://www.mozilla.org/en-US/security/advisories/mfsa2025-46/
+2025-05-27,Thunderbird,Mozilla,CVE-2025-5264,medium,,128.11,MFSA 2025-46,Potential local code execution in “Copy as cURL” command,https://www.mozilla.org/en-US/security/advisories/mfsa2025-46/
+2025-05-27,Thunderbird,Mozilla,CVE-2025-5263,medium,,128.11,MFSA 2025-46,Error handling for script execution was incorrectly isolated from web content,https://www.mozilla.org/en-US/security/advisories/mfsa2025-46/
+2025-05-27,Google Chrome,Google,CVE-2025-5283,medium,,137.0.7151.55,Chrome 137.0.7151.55,Use after free in libvpx,https://chromereleases.googleblog.com/2025/05/stable-channel-update-for-desktop_27.html
+2025-05-27,Google Chrome,Google,CVE-2025-5281,medium,,137.0.7151.55,Chrome 137.0.7151.55,Inappropriate implementation in BFCache,https://chromereleases.googleblog.com/2025/05/stable-channel-update-for-desktop_27.html
+2025-05-27,Google Chrome,Google,CVE-2025-5280,high,,137.0.7151.55,Chrome 137.0.7151.55,Out of bounds write in V8,https://chromereleases.googleblog.com/2025/05/stable-channel-update-for-desktop_27.html
+2025-05-27,Google Chrome,Google,CVE-2025-5067,low,,137.0.7151.55,Chrome 137.0.7151.55,Inappropriate implementation in Tab Strip,https://chromereleases.googleblog.com/2025/05/stable-channel-update-for-desktop_27.html
+2025-05-27,Google Chrome,Google,CVE-2025-5066,medium,,137.0.7151.55,Chrome 137.0.7151.55,Inappropriate implementation in Messages,https://chromereleases.googleblog.com/2025/05/stable-channel-update-for-desktop_27.html
+2025-05-27,Google Chrome,Google,CVE-2025-5065,medium,,137.0.7151.55,Chrome 137.0.7151.55,Inappropriate implementation in FileSystemAccess API,https://chromereleases.googleblog.com/2025/05/stable-channel-update-for-desktop_27.html
+2025-05-27,Google Chrome,Google,CVE-2025-5064,medium,,137.0.7151.55,Chrome 137.0.7151.55,Inappropriate implementation in Background Fetch API,https://chromereleases.googleblog.com/2025/05/stable-channel-update-for-desktop_27.html
+2025-05-27,Google Chrome,Google,CVE-2025-5063,high,,137.0.7151.55,Chrome 137.0.7151.55,Use after free in Compositing,https://chromereleases.googleblog.com/2025/05/stable-channel-update-for-desktop_27.html
+2025-05-27,Firefox ESR,Mozilla,CVE-2025-5283,critical,,128.11,MFSA 2025-44,Double-free in libvpx encoder,https://www.mozilla.org/en-US/security/advisories/mfsa2025-44/
+2025-05-27,Firefox ESR,Mozilla,CVE-2025-5269,medium,,128.11,MFSA 2025-44,Memory safety bug fixed in Firefox ESR 128.11 and Thunderbird 128.11,https://www.mozilla.org/en-US/security/advisories/mfsa2025-44/
+2025-05-27,Firefox ESR,Mozilla,CVE-2025-5268,medium,,128.11,MFSA 2025-44,"Memory safety bugs fixed in Firefox 139, Thunderbird 139, Firefox ESR 128.11, and Thunderbird 128.11",https://www.mozilla.org/en-US/security/advisories/mfsa2025-44/
+2025-05-27,Firefox ESR,Mozilla,CVE-2025-5267,low,,128.11,MFSA 2025-44,Clickjacking vulnerability could have led to leaking saved payment card details,https://www.mozilla.org/en-US/security/advisories/mfsa2025-44/
+2025-05-27,Firefox ESR,Mozilla,CVE-2025-5266,medium,,128.11,MFSA 2025-44,Script element events leaked cross-origin resource status,https://www.mozilla.org/en-US/security/advisories/mfsa2025-44/
+2025-05-27,Firefox ESR,Mozilla,CVE-2025-5265,medium,,128.11,MFSA 2025-44,Potential local code execution in “Copy as cURL” command,https://www.mozilla.org/en-US/security/advisories/mfsa2025-44/
+2025-05-27,Firefox ESR,Mozilla,CVE-2025-5264,medium,,128.11,MFSA 2025-44,Potential local code execution in “Copy as cURL” command,https://www.mozilla.org/en-US/security/advisories/mfsa2025-44/
+2025-05-27,Firefox ESR,Mozilla,CVE-2025-5263,medium,,128.11,MFSA 2025-44,Error handling for script execution was incorrectly isolated from web content,https://www.mozilla.org/en-US/security/advisories/mfsa2025-44/
+2025-05-27,Firefox ESR,Mozilla,CVE-2025-5283,critical,,115.24,MFSA 2025-43,Double-free in libvpx encoder,https://www.mozilla.org/en-US/security/advisories/mfsa2025-43/
+2025-05-27,Firefox ESR,Mozilla,CVE-2025-5265,medium,,115.24,MFSA 2025-43,Potential local code execution in “Copy as cURL” command,https://www.mozilla.org/en-US/security/advisories/mfsa2025-43/
+2025-05-27,Firefox ESR,Mozilla,CVE-2025-5264,medium,,115.24,MFSA 2025-43,Potential local code execution in “Copy as cURL” command,https://www.mozilla.org/en-US/security/advisories/mfsa2025-43/
+2025-05-27,Firefox ESR,Mozilla,CVE-2025-5263,medium,,115.24,MFSA 2025-43,Error handling for script execution was incorrectly isolated from web content,https://www.mozilla.org/en-US/security/advisories/mfsa2025-43/
+2025-05-27,Firefox,Mozilla,CVE-2025-5283,critical,,139,MFSA 2025-42,Double-free in libvpx encoder,https://www.mozilla.org/en-US/security/advisories/mfsa2025-42/
+2025-05-27,Firefox,Mozilla,CVE-2025-5272,medium,,139,MFSA 2025-42,Memory safety bugs fixed in Firefox 139 and Thunderbird 139,https://www.mozilla.org/en-US/security/advisories/mfsa2025-42/
+2025-05-27,Firefox,Mozilla,CVE-2025-5271,low,,139,MFSA 2025-42,Devtools' preview ignored CSP headers,https://www.mozilla.org/en-US/security/advisories/mfsa2025-42/
+2025-05-27,Firefox,Mozilla,CVE-2025-5270,low,,139,MFSA 2025-42,SNI was sometimes unencrypted,https://www.mozilla.org/en-US/security/advisories/mfsa2025-42/
+2025-05-27,Firefox,Mozilla,CVE-2025-5268,medium,,139,MFSA 2025-42,"Memory safety bugs fixed in Firefox 139, Thunderbird 139, Firefox ESR 128.11, and Thunderbird 128.11",https://www.mozilla.org/en-US/security/advisories/mfsa2025-42/
+2025-05-27,Firefox,Mozilla,CVE-2025-5267,low,,139,MFSA 2025-42,Clickjacking vulnerability could have led to leaking saved payment card details,https://www.mozilla.org/en-US/security/advisories/mfsa2025-42/
+2025-05-27,Firefox,Mozilla,CVE-2025-5266,medium,,139,MFSA 2025-42,Script element events leaked cross-origin resource status,https://www.mozilla.org/en-US/security/advisories/mfsa2025-42/
+2025-05-27,Firefox,Mozilla,CVE-2025-5265,medium,,139,MFSA 2025-42,Potential local code execution in “Copy as cURL” command,https://www.mozilla.org/en-US/security/advisories/mfsa2025-42/
+2025-05-27,Firefox,Mozilla,CVE-2025-5264,medium,,139,MFSA 2025-42,Potential local code execution in “Copy as cURL” command,https://www.mozilla.org/en-US/security/advisories/mfsa2025-42/
+2025-05-27,Firefox,Mozilla,CVE-2025-5263,medium,,139,MFSA 2025-42,Error handling for script execution was incorrectly isolated from web content,https://www.mozilla.org/en-US/security/advisories/mfsa2025-42/
+2025-05-20,Thunderbird,Mozilla,CVE-2025-4919,critical,,138.0.2,MFSA 2025-41,Out-of-bounds access when optimizing linear sums,https://www.mozilla.org/en-US/security/advisories/mfsa2025-41/
+2025-05-20,Thunderbird,Mozilla,CVE-2025-4918,critical,,138.0.2,MFSA 2025-41,Out-of-bounds access when resolving Promise objects,https://www.mozilla.org/en-US/security/advisories/mfsa2025-41/
+2025-05-20,Thunderbird,Mozilla,CVE-2025-4919,critical,,128.10.2,MFSA 2025-40,Out-of-bounds access when optimizing linear sums,https://www.mozilla.org/en-US/security/advisories/mfsa2025-40/
+2025-05-20,Thunderbird,Mozilla,CVE-2025-4918,critical,,128.10.2,MFSA 2025-40,Out-of-bounds access when resolving Promise objects,https://www.mozilla.org/en-US/security/advisories/mfsa2025-40/
+2025-05-17,Firefox ESR,Mozilla,CVE-2025-4919,critical,,128.10.1,MFSA 2025-37,Out-of-bounds access when optimizing linear sums,https://www.mozilla.org/en-US/security/advisories/mfsa2025-37/
+2025-05-17,Firefox ESR,Mozilla,CVE-2025-4918,critical,,128.10.1,MFSA 2025-37,Out-of-bounds access when resolving Promise objects,https://www.mozilla.org/en-US/security/advisories/mfsa2025-37/
+2025-05-17,Firefox ESR,Mozilla,CVE-2025-4919,critical,,115.23.1,MFSA 2025-38,Out-of-bounds access when optimizing linear sums,https://www.mozilla.org/en-US/security/advisories/mfsa2025-38/
+2025-05-17,Firefox ESR,Mozilla,CVE-2025-4918,critical,,115.23.1,MFSA 2025-38,Out-of-bounds access when resolving Promise objects,https://www.mozilla.org/en-US/security/advisories/mfsa2025-38/
+2025-05-17,Firefox,Mozilla,CVE-2025-4919,critical,,138.0.4,MFSA 2025-36,Out-of-bounds access when optimizing linear sums,https://www.mozilla.org/en-US/security/advisories/mfsa2025-36/
+2025-05-17,Firefox,Mozilla,CVE-2025-4918,critical,,138.0.4,MFSA 2025-36,Out-of-bounds access when resolving Promise objects,https://www.mozilla.org/en-US/security/advisories/mfsa2025-36/
+2025-05-14,Google Chrome,Google,CVE-2025-4664,high,,136.0.7103.113,Chrome 136.0.7103.113,Insufficient policy enforcement in Loader,https://chromereleases.googleblog.com/2025/05/stable-channel-update-for-desktop_14.html
+2025-05-14,Google Chrome,Google,CVE-2025-4609,high,,136.0.7103.113,Chrome 136.0.7103.113,Incorrect handle provided in unspecified circumstances in Mojo,https://chromereleases.googleblog.com/2025/05/stable-channel-update-for-desktop_14.html
+2025-05-13,Visual Studio Code,Microsoft,CVE-2025-21264,high,,1.100.1,GHSA-742r-ggwg-vqxm,Security Feature Bypass Vulnerability,https://github.com/microsoft/vscode/security/advisories/GHSA-742r-ggwg-vqxm
+2025-05-13,Thunderbird,Mozilla,CVE-2025-3932,low,,138.0.1,MFSA 2025-35,Tracking Links in Attachments Bypassed Remote Content Blocking,https://www.mozilla.org/en-US/security/advisories/mfsa2025-35/
+2025-05-13,Thunderbird,Mozilla,CVE-2025-3909,high,,138.0.1,MFSA 2025-35,JavaScript Execution via Spoofed PDF Attachment and file:/// Link,https://www.mozilla.org/en-US/security/advisories/mfsa2025-35/
+2025-05-13,Thunderbird,Mozilla,CVE-2025-3875,high,,138.0.1,MFSA 2025-35,Sender Spoofing via Malformed From Header in Thunderbird,https://www.mozilla.org/en-US/security/advisories/mfsa2025-35/
+2025-05-13,Thunderbird,Mozilla,CVE-2025-3932,low,,128.10.1,MFSA 2025-34,Tracking Links in Attachments Bypassed Remote Content Blocking,https://www.mozilla.org/en-US/security/advisories/mfsa2025-34/
+2025-05-13,Thunderbird,Mozilla,CVE-2025-3909,high,,128.10.1,MFSA 2025-34,JavaScript Execution via Spoofed PDF Attachment and file:/// Link,https://www.mozilla.org/en-US/security/advisories/mfsa2025-34/
+2025-05-13,Thunderbird,Mozilla,CVE-2025-3875,high,,128.10.1,MFSA 2025-34,Sender Spoofing via Malformed From Header in Thunderbird,https://www.mozilla.org/en-US/security/advisories/mfsa2025-34/
+2025-05-12,macOS,Apple,CVE-2025-43374,,,Sequoia 15.5,macOS Sequoia 15.5,Wi-Fi: An attacker in physical proximity may be able to cause an out-of-bounds read in kernel memory,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31266,,,Sequoia 15.5,macOS Sequoia 15.5,Safari: A website may be able to spoof the domain name in the title of a pop-up window,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31260,,,Sequoia 15.5,macOS Sequoia 15.5,Apple Intelligence Reports: An app may be able to access sensitive user data,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31259,,,Sequoia 15.5,macOS Sequoia 15.5,SoftwareUpdate: An app may be able to gain elevated privileges,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31258,,,Sequoia 15.5,macOS Sequoia 15.5,RemoteViewServices: An app may be able to break out of its sandbox,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31257,,,Sequoia 15.5,macOS Sequoia 15.5,WebKit: Processing maliciously crafted web content may lead to an unexpected Safari crash,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31256,,,Sequoia 15.5,macOS Sequoia 15.5,Notes: Hot corner may unexpectedly reveal a user’s deleted notes,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31251,,,Sequoia 15.5,macOS Sequoia 15.5,AppleJPEG: Processing a maliciously crafted media file may lead to unexpected app termination or corrupt process memory,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31250,,,Sequoia 15.5,macOS Sequoia 15.5,TCC: An app may be able to access sensitive user data,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31249,,,Sequoia 15.5,macOS Sequoia 15.5,Sandbox: An app may be able to access sensitive user data,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31248,,,Sequoia 15.5,macOS Sequoia 15.5,UserAccountUpdater: An app may be able to access sensitive user data,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31247,,,Sequoia 15.5,macOS Sequoia 15.5,SharedFileList: An attacker may gain access to protected parts of the file system,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31246,,,Sequoia 15.5,macOS Sequoia 15.5,afpfs: Connecting to a malicious AFP server may corrupt kernel memory,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31245,,,Sequoia 15.5,macOS Sequoia 15.5,Pro Res: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31244,,,Sequoia 15.5,macOS Sequoia 15.5,quarantine: An app may be able to break out of its sandbox,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31242,,,Sequoia 15.5,macOS Sequoia 15.5,StoreKit: An app may be able to access sensitive user data,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31241,,,Sequoia 15.5,macOS Sequoia 15.5,Kernel: A remote attacker may cause an unexpected app termination,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31240,,,Sequoia 15.5,macOS Sequoia 15.5,afpfs: Mounting a maliciously crafted AFP network share may lead to system termination,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31239,,,Sequoia 15.5,macOS Sequoia 15.5,CoreMedia: Parsing a file may lead to an unexpected app termination,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31238,,,Sequoia 15.5,macOS Sequoia 15.5,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31237,,,Sequoia 15.5,macOS Sequoia 15.5,afpfs: Mounting a maliciously crafted AFP network share may lead to system termination,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31236,,,Sequoia 15.5,macOS Sequoia 15.5,Finder: An app may be able to access sensitive user data,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31235,,,Sequoia 15.5,macOS Sequoia 15.5,Audio: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31234,,,Sequoia 15.5,macOS Sequoia 15.5,Pro Res: An attacker may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31233,,,Sequoia 15.5,macOS Sequoia 15.5,CoreMedia: Processing a maliciously crafted video file may lead to unexpected app termination or corrupt process memory,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31232,,,Sequoia 15.5,macOS Sequoia 15.5,Installer: A sandboxed app may be able to access sensitive user data,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31226,,,Sequoia 15.5,macOS Sequoia 15.5,ImageIO: Processing a maliciously crafted image may lead to a denial-of-service,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31224,,,Sequoia 15.5,macOS Sequoia 15.5,Sandbox: An app may be able to bypass certain Privacy preferences,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31223,,,Sequoia 15.5,macOS Sequoia 15.5,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31222,,,Sequoia 15.5,macOS Sequoia 15.5,mDNSResponder: A user may be able to elevate privileges,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31221,,,Sequoia 15.5,macOS Sequoia 15.5,Security: A remote attacker may be able to leak memory,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31220,,,Sequoia 15.5,macOS Sequoia 15.5,Weather: A malicious app may be able to read sensitive location information,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31219,,,Sequoia 15.5,macOS Sequoia 15.5,Kernel: An attacker may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31218,,,Sequoia 15.5,macOS Sequoia 15.5,NetworkExtension: An app may be able to observe the hostnames of new network connections,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31217,,,Sequoia 15.5,macOS Sequoia 15.5,WebKit: Processing maliciously crafted web content may lead to an unexpected Safari crash,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31215,,,Sequoia 15.5,macOS Sequoia 15.5,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31213,,,Sequoia 15.5,macOS Sequoia 15.5,Security: An app may be able to access associated usernames and websites in a user's iCloud Keychain,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31212,,,Sequoia 15.5,macOS Sequoia 15.5,Core Bluetooth: An app may be able to access sensitive user data,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31209,,,Sequoia 15.5,macOS Sequoia 15.5,CoreGraphics: Parsing a file may lead to disclosure of user information,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31208,,,Sequoia 15.5,macOS Sequoia 15.5,CoreAudio: Parsing a file may lead to an unexpected app termination,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31206,,,Sequoia 15.5,macOS Sequoia 15.5,WebKit: Processing maliciously crafted web content may lead to an unexpected Safari crash,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31205,,,Sequoia 15.5,macOS Sequoia 15.5,WebKit: A malicious website may exfiltrate data cross-origin,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31204,,,Sequoia 15.5,macOS Sequoia 15.5,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-30443,,,Sequoia 15.5,macOS Sequoia 15.5,Found in Apps: An app may be able to access user-sensitive data,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-30440,,,Sequoia 15.5,macOS Sequoia 15.5,Libinfo: An app may be able to bypass ASLR,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-26466,,,Sequoia 15.5,macOS Sequoia 15.5,OpenSSH: Multiple issues in OpenSSH,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-26465,,,Sequoia 15.5,macOS Sequoia 15.5,OpenSSH: Multiple issues in OpenSSH,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-24274,,,Sequoia 15.5,macOS Sequoia 15.5,Mobile Device Service: A malicious app may be able to gain root privileges,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-24224,,,Sequoia 15.5,macOS Sequoia 15.5,Kernel: A remote attacker may be able to cause unexpected system termination,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-24223,,,Sequoia 15.5,macOS Sequoia 15.5,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-24222,,,Sequoia 15.5,macOS Sequoia 15.5,BOM: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-24213,,,Sequoia 15.5,macOS Sequoia 15.5,WebKit: A type confusion issue could lead to memory corruption,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-24142,,,Sequoia 15.5,macOS Sequoia 15.5,Notification Center: An app may be able to access sensitive user data,https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2024-8176,,,Sequoia 15.5,macOS Sequoia 15.5,"libexpat: Multiple issues in libexpat, including unexpected app termination or arbitrary code execution",https://support.apple.com/en-us/122716
+2025-05-12,macOS,Apple,CVE-2025-31251,,,Sonoma 14.7.6,macOS Sonoma 14.7.6,AppleJPEG: Processing a maliciously crafted media file may lead to unexpected app termination or corrupt process memory,https://support.apple.com/en-us/122717
+2025-05-12,macOS,Apple,CVE-2025-31247,,,Sonoma 14.7.6,macOS Sonoma 14.7.6,SharedFileList: An attacker may gain access to protected parts of the file system,https://support.apple.com/en-us/122717
+2025-05-12,macOS,Apple,CVE-2025-31246,,,Sonoma 14.7.6,macOS Sonoma 14.7.6,afpfs: Connecting to a malicious AFP server may corrupt kernel memory,https://support.apple.com/en-us/122717
+2025-05-12,macOS,Apple,CVE-2025-31245,,,Sonoma 14.7.6,macOS Sonoma 14.7.6,Pro Res: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/122717
+2025-05-12,macOS,Apple,CVE-2025-31242,,,Sonoma 14.7.6,macOS Sonoma 14.7.6,StoreKit: An app may be able to access sensitive user data,https://support.apple.com/en-us/122717
+2025-05-12,macOS,Apple,CVE-2025-31241,,,Sonoma 14.7.6,macOS Sonoma 14.7.6,Kernel: A remote attacker may cause an unexpected app termination,https://support.apple.com/en-us/122717
+2025-05-12,macOS,Apple,CVE-2025-31240,,,Sonoma 14.7.6,macOS Sonoma 14.7.6,afpfs: Mounting a maliciously crafted AFP network share may lead to system termination,https://support.apple.com/en-us/122717
+2025-05-12,macOS,Apple,CVE-2025-31239,,,Sonoma 14.7.6,macOS Sonoma 14.7.6,CoreMedia: Parsing a file may lead to an unexpected app termination,https://support.apple.com/en-us/122717
+2025-05-12,macOS,Apple,CVE-2025-31237,,,Sonoma 14.7.6,macOS Sonoma 14.7.6,afpfs: Mounting a maliciously crafted AFP network share may lead to system termination,https://support.apple.com/en-us/122717
+2025-05-12,macOS,Apple,CVE-2025-31235,,,Sonoma 14.7.6,macOS Sonoma 14.7.6,Audio: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/122717
+2025-05-12,macOS,Apple,CVE-2025-31233,,,Sonoma 14.7.6,macOS Sonoma 14.7.6,CoreMedia: Processing a maliciously crafted video file may lead to unexpected app termination or corrupt process memory,https://support.apple.com/en-us/122717
+2025-05-12,macOS,Apple,CVE-2025-31232,,,Sonoma 14.7.6,macOS Sonoma 14.7.6,Installer: A sandboxed app may be able to access sensitive user data,https://support.apple.com/en-us/122717
+2025-05-12,macOS,Apple,CVE-2025-31224,,,Sonoma 14.7.6,macOS Sonoma 14.7.6,Sandbox: An app may be able to bypass certain Privacy preferences,https://support.apple.com/en-us/122717
+2025-05-12,macOS,Apple,CVE-2025-31222,,,Sonoma 14.7.6,macOS Sonoma 14.7.6,mDNSResponder: A user may be able to elevate privileges,https://support.apple.com/en-us/122717
+2025-05-12,macOS,Apple,CVE-2025-31221,,,Sonoma 14.7.6,macOS Sonoma 14.7.6,Security: A remote attacker may be able to leak memory,https://support.apple.com/en-us/122717
+2025-05-12,macOS,Apple,CVE-2025-31220,,,Sonoma 14.7.6,macOS Sonoma 14.7.6,Weather: A malicious app may be able to read sensitive location information,https://support.apple.com/en-us/122717
+2025-05-12,macOS,Apple,CVE-2025-31219,,,Sonoma 14.7.6,macOS Sonoma 14.7.6,Kernel: An attacker may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/122717
+2025-05-12,macOS,Apple,CVE-2025-31213,,,Sonoma 14.7.6,macOS Sonoma 14.7.6,Security: An app may be able to access associated usernames and websites in a user's iCloud Keychain,https://support.apple.com/en-us/122717
+2025-05-12,macOS,Apple,CVE-2025-31209,,,Sonoma 14.7.6,macOS Sonoma 14.7.6,CoreGraphics: Parsing a file may lead to disclosure of user information,https://support.apple.com/en-us/122717
+2025-05-12,macOS,Apple,CVE-2025-31208,,,Sonoma 14.7.6,macOS Sonoma 14.7.6,CoreAudio: Parsing a file may lead to an unexpected app termination,https://support.apple.com/en-us/122717
+2025-05-12,macOS,Apple,CVE-2025-31196,,,Sonoma 14.7.6,macOS Sonoma 14.7.6,CoreGraphics: Processing a maliciously crafted file may lead to a denial-of-service or potentially disclose memory contents,https://support.apple.com/en-us/122717
+2025-05-12,macOS,Apple,CVE-2025-30453,,,Sonoma 14.7.6,macOS Sonoma 14.7.6,DiskArbitration: A malicious app may be able to gain root privileges,https://support.apple.com/en-us/122717
+2025-05-12,macOS,Apple,CVE-2025-30448,,,Sonoma 14.7.6,macOS Sonoma 14.7.6,iCloud Document Sharing: An attacker may be able to turn on sharing of an iCloud folder without authentication,https://support.apple.com/en-us/122717
+2025-05-12,macOS,Apple,CVE-2025-30442,,,Sonoma 14.7.6,macOS Sonoma 14.7.6,SoftwareUpdate: An app may be able to gain elevated privileges,https://support.apple.com/en-us/122717
+2025-05-12,macOS,Apple,CVE-2025-30440,,,Sonoma 14.7.6,macOS Sonoma 14.7.6,Libinfo: An app may be able to bypass ASLR,https://support.apple.com/en-us/122717
+2025-05-12,macOS,Apple,CVE-2025-26466,,,Sonoma 14.7.6,macOS Sonoma 14.7.6,OpenSSH: Multiple issues in OpenSSH,https://support.apple.com/en-us/122717
+2025-05-12,macOS,Apple,CVE-2025-26465,,,Sonoma 14.7.6,macOS Sonoma 14.7.6,OpenSSH: Multiple issues in OpenSSH,https://support.apple.com/en-us/122717
+2025-05-12,macOS,Apple,CVE-2025-24274,,,Sonoma 14.7.6,macOS Sonoma 14.7.6,Mobile Device Service: A malicious app may be able to gain root privileges,https://support.apple.com/en-us/122717
+2025-05-12,macOS,Apple,CVE-2025-24258,,,Sonoma 14.7.6,macOS Sonoma 14.7.6,DiskArbitration: An app may be able to gain root privileges,https://support.apple.com/en-us/122717
+2025-05-12,macOS,Apple,CVE-2025-24155,,,Sonoma 14.7.6,macOS Sonoma 14.7.6,WebContentFilter: An app may be able to disclose kernel memory,https://support.apple.com/en-us/122717
+2025-05-12,macOS,Apple,CVE-2025-24144,,,Sonoma 14.7.6,macOS Sonoma 14.7.6,Kernel: An app may be able to leak sensitive kernel state,https://support.apple.com/en-us/122717
+2025-05-12,macOS,Apple,CVE-2025-24142,,,Sonoma 14.7.6,macOS Sonoma 14.7.6,Notification Center: An app may be able to access sensitive user data,https://support.apple.com/en-us/122717
+2025-05-12,macOS,Apple,CVE-2024-8176,,,Sonoma 14.7.6,macOS Sonoma 14.7.6,"libexpat: Multiple issues in libexpat, including unexpected app termination or arbitrary code execution",https://support.apple.com/en-us/122717
+2025-05-12,macOS,Apple,CVE-2025-31251,,,Ventura 13.7.6,macOS Ventura 13.7.6,AppleJPEG: Processing a maliciously crafted media file may lead to unexpected app termination or corrupt process memory,https://support.apple.com/en-us/122718
+2025-05-12,macOS,Apple,CVE-2025-31247,,,Ventura 13.7.6,macOS Ventura 13.7.6,SharedFileList: An attacker may gain access to protected parts of the file system,https://support.apple.com/en-us/122718
+2025-05-12,macOS,Apple,CVE-2025-31245,,,Ventura 13.7.6,macOS Ventura 13.7.6,Pro Res: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/122718
+2025-05-12,macOS,Apple,CVE-2025-31242,,,Ventura 13.7.6,macOS Ventura 13.7.6,StoreKit: An app may be able to access sensitive user data,https://support.apple.com/en-us/122718
+2025-05-12,macOS,Apple,CVE-2025-31241,,,Ventura 13.7.6,macOS Ventura 13.7.6,Kernel: A remote attacker may cause an unexpected app termination,https://support.apple.com/en-us/122718
+2025-05-12,macOS,Apple,CVE-2025-31240,,,Ventura 13.7.6,macOS Ventura 13.7.6,afpfs: Mounting a maliciously crafted AFP network share may lead to system termination,https://support.apple.com/en-us/122718
+2025-05-12,macOS,Apple,CVE-2025-31239,,,Ventura 13.7.6,macOS Ventura 13.7.6,CoreMedia: Parsing a file may lead to an unexpected app termination,https://support.apple.com/en-us/122718
+2025-05-12,macOS,Apple,CVE-2025-31237,,,Ventura 13.7.6,macOS Ventura 13.7.6,afpfs: Mounting a maliciously crafted AFP network share may lead to system termination,https://support.apple.com/en-us/122718
+2025-05-12,macOS,Apple,CVE-2025-31235,,,Ventura 13.7.6,macOS Ventura 13.7.6,Audio: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/122718
+2025-05-12,macOS,Apple,CVE-2025-31233,,,Ventura 13.7.6,macOS Ventura 13.7.6,CoreMedia: Processing a maliciously crafted video file may lead to unexpected app termination or corrupt process memory,https://support.apple.com/en-us/122718
+2025-05-12,macOS,Apple,CVE-2025-31232,,,Ventura 13.7.6,macOS Ventura 13.7.6,Installer: A sandboxed app may be able to access sensitive user data,https://support.apple.com/en-us/122718
+2025-05-12,macOS,Apple,CVE-2025-31224,,,Ventura 13.7.6,macOS Ventura 13.7.6,Sandbox: An app may be able to bypass certain Privacy preferences,https://support.apple.com/en-us/122718
+2025-05-12,macOS,Apple,CVE-2025-31222,,,Ventura 13.7.6,macOS Ventura 13.7.6,mDNSResponder: A user may be able to elevate privileges,https://support.apple.com/en-us/122718
+2025-05-12,macOS,Apple,CVE-2025-31221,,,Ventura 13.7.6,macOS Ventura 13.7.6,Security: A remote attacker may be able to leak memory,https://support.apple.com/en-us/122718
+2025-05-12,macOS,Apple,CVE-2025-31220,,,Ventura 13.7.6,macOS Ventura 13.7.6,Weather: A malicious app may be able to read sensitive location information,https://support.apple.com/en-us/122718
+2025-05-12,macOS,Apple,CVE-2025-31219,,,Ventura 13.7.6,macOS Ventura 13.7.6,Kernel: An attacker may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/122718
+2025-05-12,macOS,Apple,CVE-2025-31213,,,Ventura 13.7.6,macOS Ventura 13.7.6,Security: An app may be able to access associated usernames and websites in a user's iCloud Keychain,https://support.apple.com/en-us/122718
+2025-05-12,macOS,Apple,CVE-2025-31209,,,Ventura 13.7.6,macOS Ventura 13.7.6,CoreGraphics: Parsing a file may lead to disclosure of user information,https://support.apple.com/en-us/122718
+2025-05-12,macOS,Apple,CVE-2025-31208,,,Ventura 13.7.6,macOS Ventura 13.7.6,CoreAudio: Parsing a file may lead to an unexpected app termination,https://support.apple.com/en-us/122718
+2025-05-12,macOS,Apple,CVE-2025-31196,,,Ventura 13.7.6,macOS Ventura 13.7.6,CoreGraphics: Processing a maliciously crafted file may lead to a denial-of-service or potentially disclose memory contents,https://support.apple.com/en-us/122718
+2025-05-12,macOS,Apple,CVE-2025-30453,,,Ventura 13.7.6,macOS Ventura 13.7.6,DiskArbitration: A malicious app may be able to gain root privileges,https://support.apple.com/en-us/122718
+2025-05-12,macOS,Apple,CVE-2025-30448,,,Ventura 13.7.6,macOS Ventura 13.7.6,iCloud Document Sharing: An attacker may be able to turn on sharing of an iCloud folder without authentication,https://support.apple.com/en-us/122718
+2025-05-12,macOS,Apple,CVE-2025-30442,,,Ventura 13.7.6,macOS Ventura 13.7.6,SoftwareUpdate: An app may be able to gain elevated privileges,https://support.apple.com/en-us/122718
+2025-05-12,macOS,Apple,CVE-2025-30440,,,Ventura 13.7.6,macOS Ventura 13.7.6,Libinfo: An app may be able to bypass ASLR,https://support.apple.com/en-us/122718
+2025-05-12,macOS,Apple,CVE-2025-24274,,,Ventura 13.7.6,macOS Ventura 13.7.6,Mobile Device Service: A malicious app may be able to gain root privileges,https://support.apple.com/en-us/122718
+2025-05-12,macOS,Apple,CVE-2025-24258,,,Ventura 13.7.6,macOS Ventura 13.7.6,DiskArbitration: An app may be able to gain root privileges,https://support.apple.com/en-us/122718
+2025-05-12,macOS,Apple,CVE-2025-24155,,,Ventura 13.7.6,macOS Ventura 13.7.6,WebContentFilter: An app may be able to disclose kernel memory,https://support.apple.com/en-us/122718
+2025-05-12,macOS,Apple,CVE-2025-24144,,,Ventura 13.7.6,macOS Ventura 13.7.6,Kernel: An app may be able to leak sensitive kernel state,https://support.apple.com/en-us/122718
+2025-05-12,macOS,Apple,CVE-2025-24142,,,Ventura 13.7.6,macOS Ventura 13.7.6,Notification Center: An app may be able to access sensitive user data,https://support.apple.com/en-us/122718
+2025-05-12,macOS,Apple,CVE-2024-8176,,,Ventura 13.7.6,macOS Ventura 13.7.6,"libexpat: Multiple issues in libexpat, including unexpected app termination or arbitrary code execution",https://support.apple.com/en-us/122718
+2025-05-12,Safari,Apple,CVE-2025-31266,,,18.5,Safari 18.5,Safari: A website may be able to spoof the domain name in the title of a pop-up window,https://support.apple.com/en-us/122719
+2025-05-12,Safari,Apple,CVE-2025-31257,,,18.5,Safari 18.5,WebKit: Processing maliciously crafted web content may lead to an unexpected Safari crash,https://support.apple.com/en-us/122719
+2025-05-12,Safari,Apple,CVE-2025-31238,,,18.5,Safari 18.5,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/122719
+2025-05-12,Safari,Apple,CVE-2025-31223,,,18.5,Safari 18.5,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/122719
+2025-05-12,Safari,Apple,CVE-2025-31217,,,18.5,Safari 18.5,WebKit: Processing maliciously crafted web content may lead to an unexpected Safari crash,https://support.apple.com/en-us/122719
+2025-05-12,Safari,Apple,CVE-2025-31215,,,18.5,Safari 18.5,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/122719
+2025-05-12,Safari,Apple,CVE-2025-31206,,,18.5,Safari 18.5,WebKit: Processing maliciously crafted web content may lead to an unexpected Safari crash,https://support.apple.com/en-us/122719
+2025-05-12,Safari,Apple,CVE-2025-31205,,,18.5,Safari 18.5,WebKit: A malicious website may exfiltrate data cross-origin,https://support.apple.com/en-us/122719
+2025-05-12,Safari,Apple,CVE-2025-31204,,,18.5,Safari 18.5,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/122719
+2025-05-12,Safari,Apple,CVE-2025-24223,,,18.5,Safari 18.5,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/122719
+2025-05-12,Safari,Apple,CVE-2025-24213,,,18.5,Safari 18.5,WebKit: A type confusion issue could lead to memory corruption,https://support.apple.com/en-us/122719
+2025-05-06,Google Chrome,Google,CVE-2025-4372,medium,,136.0.7103.92,Chrome 136.0.7103.92,Use after free in WebAudio,https://chromereleases.googleblog.com/2025/05/stable-channel-update-for-desktop.html

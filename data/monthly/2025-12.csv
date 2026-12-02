@@ -1,0 +1,191 @@
+date,product,vendor,id,severity,exploited,fixed_in,advisory,title,url
+2025-12-18,Firefox,Mozilla,CVE-2025-14861,high,,146.0.1,MFSA 2025-98,Memory safety bugs fixed in Firefox 146.0.1,https://www.mozilla.org/en-US/security/advisories/mfsa2025-98/
+2025-12-18,Firefox,Mozilla,CVE-2025-14860,high,,146.0.1,MFSA 2025-98,Use-after-free in the Disability Access APIs component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-98/
+2025-12-16,Google Chrome,Google,CVE-2025-14766,high,,143.0.7499.146,Chrome 143.0.7499.146,Out of bounds read and write in V8,https://chromereleases.googleblog.com/2025/12/stable-channel-update-for-desktop_16.html
+2025-12-16,Google Chrome,Google,CVE-2025-14765,high,,143.0.7499.146,Chrome 143.0.7499.146,Use after free in WebGPU,https://chromereleases.googleblog.com/2025/12/stable-channel-update-for-desktop_16.html
+2025-12-12,macOS,Apple,CVE-2025-9086,,,Tahoe 26.2,macOS Tahoe 26.2,curl: Multiple issues in curl,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-5918,,,Tahoe 26.2,macOS Tahoe 26.2,libarchive: Processing a file may lead to memory corruption,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-46305,,,Tahoe 26.2,macOS Tahoe 26.2,Multi-Touch: A malicious HID device may cause an unexpected process crash,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-46304,,,Tahoe 26.2,macOS Tahoe 26.2,Multi-Touch: A malicious HID device may cause an unexpected process crash,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-46303,,,Tahoe 26.2,macOS Tahoe 26.2,Multi-Touch: A malicious HID device may cause an unexpected process crash,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-46302,,,Tahoe 26.2,macOS Tahoe 26.2,Multi-Touch: A malicious HID device may cause an unexpected process crash,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-46301,,,Tahoe 26.2,macOS Tahoe 26.2,Multi-Touch: A malicious HID device may cause an unexpected process crash,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-46300,,,Tahoe 26.2,macOS Tahoe 26.2,Multi-Touch: A malicious HID device may cause an unexpected process crash,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-46299,,,Tahoe 26.2,macOS Tahoe 26.2,WebKit: Processing maliciously crafted web content may disclose internal states of the app,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-46298,,,Tahoe 26.2,macOS Tahoe 26.2,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-46297,,,Tahoe 26.2,macOS Tahoe 26.2,AppSandbox: An app may be able to access protected files within an App Sandbox container,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-46291,,,Tahoe 26.2,macOS Tahoe 26.2,LaunchServices: An app may bypass Gatekeeper checks,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-46290,,,Tahoe 26.2,macOS Tahoe 26.2,Security: A remote attacker may be able to cause a denial-of-service,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-46289,,,Tahoe 26.2,macOS Tahoe 26.2,AppSandbox: An app may be able to access protected user data,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-46288,,,Tahoe 26.2,macOS Tahoe 26.2,App Store: An app may be able to access sensitive payment tokens,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-46287,,,Tahoe 26.2,macOS Tahoe 26.2,Calling Framework: An attacker may be able to spoof their FaceTime caller ID,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-46285,,,Tahoe 26.2,macOS Tahoe 26.2,Kernel: An app may be able to gain root privileges,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-46283,,,Tahoe 26.2,macOS Tahoe 26.2,CoreServices: An app may be able to access sensitive user data,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-46282,,,Tahoe 26.2,macOS Tahoe 26.2,WebKit: An app may be able to access sensitive user data,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-46281,,,Tahoe 26.2,macOS Tahoe 26.2,File Bookmark: An app may be able to break out of its sandbox,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-46279,,,Tahoe 26.2,macOS Tahoe 26.2,Icons: An app may be able to identify what other apps a user has installed,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-46278,,,Tahoe 26.2,macOS Tahoe 26.2,Game Center: An app may be able to access protected user data,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-46277,,,Tahoe 26.2,macOS Tahoe 26.2,Screen Time: An app may be able to access a user’s Safari history,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-46276,,,Tahoe 26.2,macOS Tahoe 26.2,Messages: An app may be able to access sensitive user data,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-43542,,,Tahoe 26.2,macOS Tahoe 26.2,FaceTime: Password fields may be unintentionally revealed when remotely controlling a device over FaceTime,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-43541,,,Tahoe 26.2,macOS Tahoe 26.2,WebKit: Processing maliciously crafted web content may lead to an unexpected Safari crash,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-43539,,,Tahoe 26.2,macOS Tahoe 26.2,AppleJPEG: Processing a file may lead to memory corruption,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-43538,,,Tahoe 26.2,macOS Tahoe 26.2,Screen Time: An app may be able to access sensitive user data,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-43536,,,Tahoe 26.2,macOS Tahoe 26.2,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-43535,,,Tahoe 26.2,macOS Tahoe 26.2,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-43533,,,Tahoe 26.2,macOS Tahoe 26.2,Multi-Touch: A malicious HID device may cause an unexpected process crash,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-43532,,,Tahoe 26.2,macOS Tahoe 26.2,Foundation: Processing malicious data may lead to unexpected app termination,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-43531,,,Tahoe 26.2,macOS Tahoe 26.2,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-43530,,,Tahoe 26.2,macOS Tahoe 26.2,VoiceOver: An app may be able to access sensitive user data,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-43529,,yes,Tahoe 26.2,macOS Tahoe 26.2,WebKit: Processing maliciously crafted web content may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 26. CVE-2025-14174 was also issued in r,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-43527,,,Tahoe 26.2,macOS Tahoe 26.2,StorageKit: An app may be able to gain root privileges,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-43526,,,Tahoe 26.2,macOS Tahoe 26.2,"Safari: On a Mac with Lockdown Mode enabled, web content opened via a file URL may be able to use Web APIs that should be restricted",https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-43524,,,Tahoe 26.2,macOS Tahoe 26.2,Icons: An app may be able to break out of its sandbox,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-43523,,,Tahoe 26.2,macOS Tahoe 26.2,AppleMobileFileIntegrity: An app may be able to access sensitive user data,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-43522,,,Tahoe 26.2,macOS Tahoe 26.2,AppleMobileFileIntegrity: An app may be able to access user-sensitive data,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-43521,,,Tahoe 26.2,macOS Tahoe 26.2,AppleMobileFileIntegrity: An app may be able to access sensitive user data,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-43519,,,Tahoe 26.2,macOS Tahoe 26.2,AppleMobileFileIntegrity: An app may be able to access sensitive user data,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-43518,,,Tahoe 26.2,macOS Tahoe 26.2,Foundation: An app may be able to inappropriately access files through the spellcheck API,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-43517,,,Tahoe 26.2,macOS Tahoe 26.2,Call History: An app may be able to access protected user data,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-43516,,,Tahoe 26.2,macOS Tahoe 26.2,Voice Control: A user with Voice Control enabled may be able to transcribe another user's activity,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-43514,,,Tahoe 26.2,macOS Tahoe 26.2,Siri: An app may be able to access protected user data,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-43513,,,Tahoe 26.2,macOS Tahoe 26.2,MDM Configuration Tools: An app may be able to read sensitive location information,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-43512,,,Tahoe 26.2,macOS Tahoe 26.2,Kernel: An app may be able to elevate privileges,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-43511,,,Tahoe 26.2,macOS Tahoe 26.2,WebKit Web Inspector: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-43509,,,Tahoe 26.2,macOS Tahoe 26.2,Networking: An app may be able to access sensitive user data,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-43501,,,Tahoe 26.2,macOS Tahoe 26.2,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-43482,,,Tahoe 26.2,macOS Tahoe 26.2,Audio: An app may be able to cause a denial-of-service,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-43428,,,Tahoe 26.2,macOS Tahoe 26.2,Photos: Photos in the Hidden Photos Album may be viewed without authentication,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-43417,,,Tahoe 26.2,macOS Tahoe 26.2,File Bookmark: An app may be able to access user-sensitive data,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-43416,,,Tahoe 26.2,macOS Tahoe 26.2,sudo: An app may be able to access protected user data,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-43410,,,Tahoe 26.2,macOS Tahoe 26.2,Notes: An attacker with physical access may be able to view deleted notes,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-14174,,yes,Tahoe 26.2,macOS Tahoe 26.2,WebKit: Processing maliciously crafted web content may lead to memory corruption. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 26. CVE-2025-43529 was also issued in response,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2024-8906,,,Tahoe 26.2,macOS Tahoe 26.2,Safari Downloads: A download's origin may be incorrectly associated,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2024-7264,,,Tahoe 26.2,macOS Tahoe 26.2,curl: Multiple issues in curl,https://support.apple.com/en-us/125886
+2025-12-12,macOS,Apple,CVE-2025-9086,,,Sequoia 15.7.3,macOS Sequoia 15.7.3,curl: Multiple issues in curl,https://support.apple.com/en-us/125887
+2025-12-12,macOS,Apple,CVE-2025-5918,,,Sequoia 15.7.3,macOS Sequoia 15.7.3,libarchive: Processing a file may lead to memory corruption,https://support.apple.com/en-us/125887
+2025-12-12,macOS,Apple,CVE-2025-46289,,,Sequoia 15.7.3,macOS Sequoia 15.7.3,AppSandbox: An app may be able to access protected user data,https://support.apple.com/en-us/125887
+2025-12-12,macOS,Apple,CVE-2025-46287,,,Sequoia 15.7.3,macOS Sequoia 15.7.3,Call History: An attacker may be able to spoof their FaceTime caller ID,https://support.apple.com/en-us/125887
+2025-12-12,macOS,Apple,CVE-2025-46285,,,Sequoia 15.7.3,macOS Sequoia 15.7.3,Kernel: An app may be able to gain root privileges,https://support.apple.com/en-us/125887
+2025-12-12,macOS,Apple,CVE-2025-46276,,,Sequoia 15.7.3,macOS Sequoia 15.7.3,Messages: An app may be able to access sensitive user data,https://support.apple.com/en-us/125887
+2025-12-12,macOS,Apple,CVE-2025-43542,,,Sequoia 15.7.3,macOS Sequoia 15.7.3,FaceTime: Password fields may be unintentionally revealed when remotely controlling a device over FaceTime,https://support.apple.com/en-us/125887
+2025-12-12,macOS,Apple,CVE-2025-43539,,,Sequoia 15.7.3,macOS Sequoia 15.7.3,AppleJPEG: Processing a file may lead to memory corruption,https://support.apple.com/en-us/125887
+2025-12-12,macOS,Apple,CVE-2025-43532,,,Sequoia 15.7.3,macOS Sequoia 15.7.3,Foundation: Processing malicious data may lead to unexpected app termination,https://support.apple.com/en-us/125887
+2025-12-12,macOS,Apple,CVE-2025-43530,,,Sequoia 15.7.3,macOS Sequoia 15.7.3,VoiceOver: An app may be able to access sensitive user data,https://support.apple.com/en-us/125887
+2025-12-12,macOS,Apple,CVE-2025-43527,,,Sequoia 15.7.3,macOS Sequoia 15.7.3,StorageKit: An app may be able to gain root privileges,https://support.apple.com/en-us/125887
+2025-12-12,macOS,Apple,CVE-2025-43523,,,Sequoia 15.7.3,macOS Sequoia 15.7.3,AppleMobileFileIntegrity: An app may be able to access sensitive user data,https://support.apple.com/en-us/125887
+2025-12-12,macOS,Apple,CVE-2025-43522,,,Sequoia 15.7.3,macOS Sequoia 15.7.3,AppleMobileFileIntegrity: An app may be able to access user-sensitive data,https://support.apple.com/en-us/125887
+2025-12-12,macOS,Apple,CVE-2025-43521,,,Sequoia 15.7.3,macOS Sequoia 15.7.3,AppleMobileFileIntegrity: An app may be able to access sensitive user data,https://support.apple.com/en-us/125887
+2025-12-12,macOS,Apple,CVE-2025-43519,,,Sequoia 15.7.3,macOS Sequoia 15.7.3,AppleMobileFileIntegrity: An app may be able to access sensitive user data,https://support.apple.com/en-us/125887
+2025-12-12,macOS,Apple,CVE-2025-43518,,,Sequoia 15.7.3,macOS Sequoia 15.7.3,Foundation: An app may be able to inappropriately access files through the spellcheck API,https://support.apple.com/en-us/125887
+2025-12-12,macOS,Apple,CVE-2025-43517,,,Sequoia 15.7.3,macOS Sequoia 15.7.3,Call History: An app may be able to access protected user data,https://support.apple.com/en-us/125887
+2025-12-12,macOS,Apple,CVE-2025-43516,,,Sequoia 15.7.3,macOS Sequoia 15.7.3,Voice Control: A user with Voice Control enabled may be able to transcribe another user's activity,https://support.apple.com/en-us/125887
+2025-12-12,macOS,Apple,CVE-2025-43513,,,Sequoia 15.7.3,macOS Sequoia 15.7.3,MDM Configuration Tools: An app may be able to read sensitive location information,https://support.apple.com/en-us/125887
+2025-12-12,macOS,Apple,CVE-2025-43512,,,Sequoia 15.7.3,macOS Sequoia 15.7.3,Kernel: An app may be able to elevate privileges,https://support.apple.com/en-us/125887
+2025-12-12,macOS,Apple,CVE-2025-43509,,,Sequoia 15.7.3,macOS Sequoia 15.7.3,Networking: An app may be able to access sensitive user data,https://support.apple.com/en-us/125887
+2025-12-12,macOS,Apple,CVE-2025-43482,,,Sequoia 15.7.3,macOS Sequoia 15.7.3,Audio: An app may be able to cause a denial-of-service,https://support.apple.com/en-us/125887
+2025-12-12,macOS,Apple,CVE-2025-43463,,,Sequoia 15.7.3,macOS Sequoia 15.7.3,StorageKit: An app may be able to access sensitive user data,https://support.apple.com/en-us/125887
+2025-12-12,macOS,Apple,CVE-2025-43416,,,Sequoia 15.7.3,macOS Sequoia 15.7.3,sudo: An app may be able to access protected user data,https://support.apple.com/en-us/125887
+2025-12-12,macOS,Apple,CVE-2025-43320,,,Sequoia 15.7.3,macOS Sequoia 15.7.3,AppleMobileFileIntegrity: An app may be able to bypass launch constraint protections and execute malicious code with elevated privileges,https://support.apple.com/en-us/125887
+2025-12-12,macOS,Apple,CVE-2024-7264,,,Sequoia 15.7.3,macOS Sequoia 15.7.3,curl: Multiple issues in curl,https://support.apple.com/en-us/125887
+2025-12-12,macOS,Apple,CVE-2025-9086,,,Sonoma 14.8.3,macOS Sonoma 14.8.3,curl: Multiple issues in curl,https://support.apple.com/en-us/125888
+2025-12-12,macOS,Apple,CVE-2025-5918,,,Sonoma 14.8.3,macOS Sonoma 14.8.3,libarchive: Processing a file may lead to memory corruption,https://support.apple.com/en-us/125888
+2025-12-12,macOS,Apple,CVE-2025-46289,,,Sonoma 14.8.3,macOS Sonoma 14.8.3,AppSandbox: An app may be able to access protected user data,https://support.apple.com/en-us/125888
+2025-12-12,macOS,Apple,CVE-2025-46287,,,Sonoma 14.8.3,macOS Sonoma 14.8.3,Call History: An attacker may be able to spoof their FaceTime caller ID,https://support.apple.com/en-us/125888
+2025-12-12,macOS,Apple,CVE-2025-46285,,,Sonoma 14.8.3,macOS Sonoma 14.8.3,Kernel: An app may be able to gain root privileges,https://support.apple.com/en-us/125888
+2025-12-12,macOS,Apple,CVE-2025-46276,,,Sonoma 14.8.3,macOS Sonoma 14.8.3,Messages: An app may be able to access sensitive user data,https://support.apple.com/en-us/125888
+2025-12-12,macOS,Apple,CVE-2025-43539,,,Sonoma 14.8.3,macOS Sonoma 14.8.3,AppleJPEG: Processing a file may lead to memory corruption,https://support.apple.com/en-us/125888
+2025-12-12,macOS,Apple,CVE-2025-43538,,,Sonoma 14.8.3,macOS Sonoma 14.8.3,Screen Time: An app may be able to access sensitive user data,https://support.apple.com/en-us/125888
+2025-12-12,macOS,Apple,CVE-2025-43532,,,Sonoma 14.8.3,macOS Sonoma 14.8.3,Foundation: Processing malicious data may lead to unexpected app termination,https://support.apple.com/en-us/125888
+2025-12-12,macOS,Apple,CVE-2025-43530,,,Sonoma 14.8.3,macOS Sonoma 14.8.3,VoiceOver: An app may be able to access sensitive user data,https://support.apple.com/en-us/125888
+2025-12-12,macOS,Apple,CVE-2025-43519,,,Sonoma 14.8.3,macOS Sonoma 14.8.3,AppleMobileFileIntegrity: An app may be able to access sensitive user data,https://support.apple.com/en-us/125888
+2025-12-12,macOS,Apple,CVE-2025-43518,,,Sonoma 14.8.3,macOS Sonoma 14.8.3,Foundation: An app may be able to inappropriately access files through the spellcheck API,https://support.apple.com/en-us/125888
+2025-12-12,macOS,Apple,CVE-2025-43517,,,Sonoma 14.8.3,macOS Sonoma 14.8.3,Call History: An app may be able to access protected user data,https://support.apple.com/en-us/125888
+2025-12-12,macOS,Apple,CVE-2025-43516,,,Sonoma 14.8.3,macOS Sonoma 14.8.3,Voice Control: A user with Voice Control enabled may be able to transcribe another user's activity,https://support.apple.com/en-us/125888
+2025-12-12,macOS,Apple,CVE-2025-43513,,,Sonoma 14.8.3,macOS Sonoma 14.8.3,MDM Configuration Tools: An app may be able to read sensitive location information,https://support.apple.com/en-us/125888
+2025-12-12,macOS,Apple,CVE-2025-43512,,,Sonoma 14.8.3,macOS Sonoma 14.8.3,Kernel: An app may be able to elevate privileges,https://support.apple.com/en-us/125888
+2025-12-12,macOS,Apple,CVE-2025-43509,,,Sonoma 14.8.3,macOS Sonoma 14.8.3,Networking: An app may be able to access sensitive user data,https://support.apple.com/en-us/125888
+2025-12-12,macOS,Apple,CVE-2025-43482,,,Sonoma 14.8.3,macOS Sonoma 14.8.3,Audio: An app may be able to cause a denial-of-service,https://support.apple.com/en-us/125888
+2025-12-12,macOS,Apple,CVE-2025-43463,,,Sonoma 14.8.3,macOS Sonoma 14.8.3,StorageKit: An app may be able to access sensitive user data,https://support.apple.com/en-us/125888
+2025-12-12,macOS,Apple,CVE-2025-43416,,,Sonoma 14.8.3,macOS Sonoma 14.8.3,sudo: An app may be able to access protected user data,https://support.apple.com/en-us/125888
+2025-12-12,macOS,Apple,CVE-2024-7264,,,Sonoma 14.8.3,macOS Sonoma 14.8.3,curl: Multiple issues in curl,https://support.apple.com/en-us/125888
+2025-12-12,Safari,Apple,CVE-2025-46299,,,26.2,Safari 26.2,WebKit: Processing maliciously crafted web content may disclose internal states of the app,https://support.apple.com/en-us/125892
+2025-12-12,Safari,Apple,CVE-2025-46298,,,26.2,Safari 26.2,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/125892
+2025-12-12,Safari,Apple,CVE-2025-46282,,,26.2,Safari 26.2,WebKit: An app may be able to access sensitive user data,https://support.apple.com/en-us/125892
+2025-12-12,Safari,Apple,CVE-2025-43541,,,26.2,Safari 26.2,WebKit: Processing maliciously crafted web content may lead to an unexpected Safari crash,https://support.apple.com/en-us/125892
+2025-12-12,Safari,Apple,CVE-2025-43536,,,26.2,Safari 26.2,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/125892
+2025-12-12,Safari,Apple,CVE-2025-43535,,,26.2,Safari 26.2,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/125892
+2025-12-12,Safari,Apple,CVE-2025-43531,,,26.2,Safari 26.2,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/125892
+2025-12-12,Safari,Apple,CVE-2025-43529,,yes,26.2,Safari 26.2,WebKit: Processing maliciously crafted web content may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 26. CVE-2025-14174 was also issued in r,https://support.apple.com/en-us/125892
+2025-12-12,Safari,Apple,CVE-2025-43526,,,26.2,Safari 26.2,"Safari: On a Mac with Lockdown Mode enabled, web content opened via a file URL may be able to use Web APIs that should be restricted",https://support.apple.com/en-us/125892
+2025-12-12,Safari,Apple,CVE-2025-43511,,,26.2,Safari 26.2,WebKit Web Inspector: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/125892
+2025-12-12,Safari,Apple,CVE-2025-43501,,,26.2,Safari 26.2,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/125892
+2025-12-12,Safari,Apple,CVE-2025-14174,,yes,26.2,Safari 26.2,WebKit: Processing maliciously crafted web content may lead to memory corruption. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 26. CVE-2025-43529 was also issued in response,https://support.apple.com/en-us/125892
+2025-12-12,Safari,Apple,CVE-2024-8906,,,26.2,Safari 26.2,Safari Downloads: A download's origin may be incorrectly associated,https://support.apple.com/en-us/125892
+2025-12-10,Google Chrome,Google,CVE-2025-14373,medium,,143.0.7499.109,Chrome 143.0.7499.109,Inappropriate implementation in Toolbar,https://chromereleases.googleblog.com/2025/12/stable-channel-update-for-desktop_10.html
+2025-12-10,Google Chrome,Google,CVE-2025-14372,medium,,143.0.7499.109,Chrome 143.0.7499.109,Use after free in Password Manager,https://chromereleases.googleblog.com/2025/12/stable-channel-update-for-desktop_10.html
+2025-12-10,Google Chrome,Google,CVE-2025-14174,high,yes,143.0.7499.109,Chrome 143.0.7499.109,Out of bounds memory access in ANGLE,https://chromereleases.googleblog.com/2025/12/stable-channel-update-for-desktop_10.html
+2025-12-09,Thunderbird,Mozilla,CVE-2025-14333,medium,,146,MFSA 2025-95,"Memory safety bugs fixed in Firefox ESR 140.6, Thunderbird ESR 140.6, Firefox 146 and Thunderbird 146",https://www.mozilla.org/en-US/security/advisories/mfsa2025-95/
+2025-12-09,Thunderbird,Mozilla,CVE-2025-14332,medium,,146,MFSA 2025-95,Memory safety bugs fixed in Firefox 146 and Thunderbird 146,https://www.mozilla.org/en-US/security/advisories/mfsa2025-95/
+2025-12-09,Thunderbird,Mozilla,CVE-2025-14331,medium,,146,MFSA 2025-95,Same-origin policy bypass in the Request Handling component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-95/
+2025-12-09,Thunderbird,Mozilla,CVE-2025-14330,medium,,146,MFSA 2025-95,JIT miscompilation in the JavaScript Engine: JIT component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-95/
+2025-12-09,Thunderbird,Mozilla,CVE-2025-14329,medium,,146,MFSA 2025-95,Privilege escalation in the Netmonitor component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-95/
+2025-12-09,Thunderbird,Mozilla,CVE-2025-14328,medium,,146,MFSA 2025-95,Privilege escalation in the Netmonitor component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-95/
+2025-12-09,Thunderbird,Mozilla,CVE-2025-14327,medium,,146,MFSA 2025-95,Spoofing issue in the Downloads Panel component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-95/
+2025-12-09,Thunderbird,Mozilla,CVE-2025-14326,medium,,146,MFSA 2025-95,Use-after-free in the Audio/Video: GMP component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-95/
+2025-12-09,Thunderbird,Mozilla,CVE-2025-14325,high,,146,MFSA 2025-95,JIT miscompilation in the JavaScript Engine: JIT component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-95/
+2025-12-09,Thunderbird,Mozilla,CVE-2025-14324,high,,146,MFSA 2025-95,JIT miscompilation in the JavaScript Engine: JIT component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-95/
+2025-12-09,Thunderbird,Mozilla,CVE-2025-14323,high,,146,MFSA 2025-95,Privilege escalation in the DOM: Notifications component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-95/
+2025-12-09,Thunderbird,Mozilla,CVE-2025-14322,high,,146,MFSA 2025-95,Sandbox escape due to incorrect boundary conditions in the Graphics: CanvasWebGL component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-95/
+2025-12-09,Thunderbird,Mozilla,CVE-2025-14321,high,,146,MFSA 2025-95,Use-after-free in the WebRTC: Signaling component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-95/
+2025-12-09,Thunderbird,Mozilla,CVE-2025-14333,medium,,140.6,MFSA 2025-96,"Memory safety bugs fixed in Firefox ESR 140.6, Thunderbird ESR 140.6, Firefox 146 and Thunderbird 146",https://www.mozilla.org/en-US/security/advisories/mfsa2025-96/
+2025-12-09,Thunderbird,Mozilla,CVE-2025-14331,medium,,140.6,MFSA 2025-96,Same-origin policy bypass in the Request Handling component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-96/
+2025-12-09,Thunderbird,Mozilla,CVE-2025-14330,medium,,140.6,MFSA 2025-96,JIT miscompilation in the JavaScript Engine: JIT component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-96/
+2025-12-09,Thunderbird,Mozilla,CVE-2025-14329,medium,,140.6,MFSA 2025-96,Privilege escalation in the Netmonitor component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-96/
+2025-12-09,Thunderbird,Mozilla,CVE-2025-14328,medium,,140.6,MFSA 2025-96,Privilege escalation in the Netmonitor component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-96/
+2025-12-09,Thunderbird,Mozilla,CVE-2025-14325,high,,140.6,MFSA 2025-96,JIT miscompilation in the JavaScript Engine: JIT component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-96/
+2025-12-09,Thunderbird,Mozilla,CVE-2025-14324,high,,140.6,MFSA 2025-96,JIT miscompilation in the JavaScript Engine: JIT component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-96/
+2025-12-09,Thunderbird,Mozilla,CVE-2025-14323,high,,140.6,MFSA 2025-96,Privilege escalation in the DOM: Notifications component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-96/
+2025-12-09,Thunderbird,Mozilla,CVE-2025-14322,high,,140.6,MFSA 2025-96,Sandbox escape due to incorrect boundary conditions in the Graphics: CanvasWebGL component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-96/
+2025-12-09,Thunderbird,Mozilla,CVE-2025-14321,high,,140.6,MFSA 2025-96,Use-after-free in the WebRTC: Signaling component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-96/
+2025-12-09,Firefox ESR,Mozilla,CVE-2025-14333,medium,,140.6,MFSA 2025-94,"Memory safety bugs fixed in Firefox ESR 140.6, Thunderbird ESR 140.6, Firefox 146 and Thunderbird 146",https://www.mozilla.org/en-US/security/advisories/mfsa2025-94/
+2025-12-09,Firefox ESR,Mozilla,CVE-2025-14331,medium,,140.6,MFSA 2025-94,Same-origin policy bypass in the Request Handling component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-94/
+2025-12-09,Firefox ESR,Mozilla,CVE-2025-14330,medium,,140.6,MFSA 2025-94,JIT miscompilation in the JavaScript Engine: JIT component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-94/
+2025-12-09,Firefox ESR,Mozilla,CVE-2025-14329,medium,,140.6,MFSA 2025-94,Privilege escalation in the Netmonitor component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-94/
+2025-12-09,Firefox ESR,Mozilla,CVE-2025-14328,medium,,140.6,MFSA 2025-94,Privilege escalation in the Netmonitor component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-94/
+2025-12-09,Firefox ESR,Mozilla,CVE-2025-14325,high,,140.6,MFSA 2025-94,JIT miscompilation in the JavaScript Engine: JIT component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-94/
+2025-12-09,Firefox ESR,Mozilla,CVE-2025-14324,high,,140.6,MFSA 2025-94,JIT miscompilation in the JavaScript Engine: JIT component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-94/
+2025-12-09,Firefox ESR,Mozilla,CVE-2025-14323,high,,140.6,MFSA 2025-94,Privilege escalation in the DOM: Notifications component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-94/
+2025-12-09,Firefox ESR,Mozilla,CVE-2025-14322,high,,140.6,MFSA 2025-94,Sandbox escape due to incorrect boundary conditions in the Graphics: CanvasWebGL component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-94/
+2025-12-09,Firefox ESR,Mozilla,CVE-2025-14321,high,,140.6,MFSA 2025-94,Use-after-free in the WebRTC: Signaling component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-94/
+2025-12-09,Firefox ESR,Mozilla,CVE-2025-14331,medium,,115.31,MFSA 2025-93,Same-origin policy bypass in the Request Handling component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-93/
+2025-12-09,Firefox ESR,Mozilla,CVE-2025-14324,high,,115.31,MFSA 2025-93,JIT miscompilation in the JavaScript Engine: JIT component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-93/
+2025-12-09,Firefox ESR,Mozilla,CVE-2025-14323,high,,115.31,MFSA 2025-93,Privilege escalation in the DOM: Notifications component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-93/
+2025-12-09,Firefox ESR,Mozilla,CVE-2025-14322,high,,115.31,MFSA 2025-93,Sandbox escape due to incorrect boundary conditions in the Graphics: CanvasWebGL component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-93/
+2025-12-09,Firefox,Mozilla,CVE-2025-14333,medium,,146,MFSA 2025-92,"Memory safety bugs fixed in Firefox ESR 140.6, Thunderbird ESR 140.6, Firefox 146 and Thunderbird 146",https://www.mozilla.org/en-US/security/advisories/mfsa2025-92/
+2025-12-09,Firefox,Mozilla,CVE-2025-14332,medium,,146,MFSA 2025-92,Memory safety bugs fixed in Firefox 146 and Thunderbird 146,https://www.mozilla.org/en-US/security/advisories/mfsa2025-92/
+2025-12-09,Firefox,Mozilla,CVE-2025-14331,medium,,146,MFSA 2025-92,Same-origin policy bypass in the Request Handling component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-92/
+2025-12-09,Firefox,Mozilla,CVE-2025-14330,medium,,146,MFSA 2025-92,JIT miscompilation in the JavaScript Engine: JIT component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-92/
+2025-12-09,Firefox,Mozilla,CVE-2025-14329,medium,,146,MFSA 2025-92,Privilege escalation in the Netmonitor component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-92/
+2025-12-09,Firefox,Mozilla,CVE-2025-14328,medium,,146,MFSA 2025-92,Privilege escalation in the Netmonitor component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-92/
+2025-12-09,Firefox,Mozilla,CVE-2025-14327,medium,,146,MFSA 2025-92,Spoofing issue in the Downloads Panel component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-92/
+2025-12-09,Firefox,Mozilla,CVE-2025-14326,medium,,146,MFSA 2025-92,Use-after-free in the Audio/Video: GMP component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-92/
+2025-12-09,Firefox,Mozilla,CVE-2025-14325,high,,146,MFSA 2025-92,JIT miscompilation in the JavaScript Engine: JIT component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-92/
+2025-12-09,Firefox,Mozilla,CVE-2025-14324,high,,146,MFSA 2025-92,JIT miscompilation in the JavaScript Engine: JIT component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-92/
+2025-12-09,Firefox,Mozilla,CVE-2025-14323,high,,146,MFSA 2025-92,Privilege escalation in the DOM: Notifications component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-92/
+2025-12-09,Firefox,Mozilla,CVE-2025-14322,high,,146,MFSA 2025-92,Sandbox escape due to incorrect boundary conditions in the Graphics: CanvasWebGL component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-92/
+2025-12-09,Firefox,Mozilla,CVE-2025-14321,high,,146,MFSA 2025-92,Use-after-free in the WebRTC: Signaling component,https://www.mozilla.org/en-US/security/advisories/mfsa2025-92/
+2025-12-02,Google Chrome,Google,CVE-2025-13721,medium,,143.0.7499.40,Chrome 143.0.7499.40,Race in v8,https://chromereleases.googleblog.com/2025/12/stable-channel-update-for-desktop.html
+2025-12-02,Google Chrome,Google,CVE-2025-13720,medium,,143.0.7499.40,Chrome 143.0.7499.40,Bad cast in Loader,https://chromereleases.googleblog.com/2025/12/stable-channel-update-for-desktop.html
+2025-12-02,Google Chrome,Google,CVE-2025-13640,low,,143.0.7499.40,Chrome 143.0.7499.40,Inappropriate implementation in Passwords,https://chromereleases.googleblog.com/2025/12/stable-channel-update-for-desktop.html
+2025-12-02,Google Chrome,Google,CVE-2025-13639,low,,143.0.7499.40,Chrome 143.0.7499.40,Inappropriate implementation in WebRTC,https://chromereleases.googleblog.com/2025/12/stable-channel-update-for-desktop.html
+2025-12-02,Google Chrome,Google,CVE-2025-13638,low,,143.0.7499.40,Chrome 143.0.7499.40,Use after free in Media Stream,https://chromereleases.googleblog.com/2025/12/stable-channel-update-for-desktop.html
+2025-12-02,Google Chrome,Google,CVE-2025-13637,low,,143.0.7499.40,Chrome 143.0.7499.40,Inappropriate implementation in Downloads,https://chromereleases.googleblog.com/2025/12/stable-channel-update-for-desktop.html
+2025-12-02,Google Chrome,Google,CVE-2025-13636,low,,143.0.7499.40,Chrome 143.0.7499.40,Inappropriate implementation in Split View,https://chromereleases.googleblog.com/2025/12/stable-channel-update-for-desktop.html
+2025-12-02,Google Chrome,Google,CVE-2025-13635,low,,143.0.7499.40,Chrome 143.0.7499.40,Inappropriate implementation in Downloads,https://chromereleases.googleblog.com/2025/12/stable-channel-update-for-desktop.html
+2025-12-02,Google Chrome,Google,CVE-2025-13634,medium,,143.0.7499.40,Chrome 143.0.7499.40,Inappropriate implementation in Downloads,https://chromereleases.googleblog.com/2025/12/stable-channel-update-for-desktop.html
+2025-12-02,Google Chrome,Google,CVE-2025-13633,high,,143.0.7499.40,Chrome 143.0.7499.40,Use after free in Digital Credentials,https://chromereleases.googleblog.com/2025/12/stable-channel-update-for-desktop.html
+2025-12-02,Google Chrome,Google,CVE-2025-13632,high,,143.0.7499.40,Chrome 143.0.7499.40,Inappropriate implementation in DevTools,https://chromereleases.googleblog.com/2025/12/stable-channel-update-for-desktop.html
+2025-12-02,Google Chrome,Google,CVE-2025-13631,high,,143.0.7499.40,Chrome 143.0.7499.40,Inappropriate implementation in Google Updater,https://chromereleases.googleblog.com/2025/12/stable-channel-update-for-desktop.html
+2025-12-02,Google Chrome,Google,CVE-2025-13630,high,,143.0.7499.40,Chrome 143.0.7499.40,Type Confusion in V8,https://chromereleases.googleblog.com/2025/12/stable-channel-update-for-desktop.html
+2025-12,VLC media player,VideoLAN,CVE-2025-51602,high,,,VideoLAN-SB-VLC-3022,Multiple vulnerabilities fixed in VLC media player,https://www.videolan.org/security/sb-vlc3022.html

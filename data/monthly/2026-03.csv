@@ -1,0 +1,502 @@
+date,product,vendor,id,severity,exploited,fixed_in,advisory,title,url
+2026-03-31,Google Chrome,Google,CVE-2026-5292,medium,,146.0.7680.177,Chrome 146.0.7680.177,Out of bounds read in WebCodecs,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_31.html
+2026-03-31,Google Chrome,Google,CVE-2026-5291,medium,,146.0.7680.177,Chrome 146.0.7680.177,Inappropriate implementation in WebGL,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_31.html
+2026-03-31,Google Chrome,Google,CVE-2026-5290,high,,146.0.7680.177,Chrome 146.0.7680.177,Use after free in Compositing,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_31.html
+2026-03-31,Google Chrome,Google,CVE-2026-5289,high,,146.0.7680.177,Chrome 146.0.7680.177,Use after free in Navigation,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_31.html
+2026-03-31,Google Chrome,Google,CVE-2026-5288,high,,146.0.7680.177,Chrome 146.0.7680.177,Use after free in WebView,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_31.html
+2026-03-31,Google Chrome,Google,CVE-2026-5287,high,,146.0.7680.177,Chrome 146.0.7680.177,Use after free in PDF,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_31.html
+2026-03-31,Google Chrome,Google,CVE-2026-5286,high,,146.0.7680.177,Chrome 146.0.7680.177,Use after free in Dawn,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_31.html
+2026-03-31,Google Chrome,Google,CVE-2026-5285,high,,146.0.7680.177,Chrome 146.0.7680.177,Use after free in WebGL,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_31.html
+2026-03-31,Google Chrome,Google,CVE-2026-5284,high,,146.0.7680.177,Chrome 146.0.7680.177,Use after free in Dawn,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_31.html
+2026-03-31,Google Chrome,Google,CVE-2026-5283,high,,146.0.7680.177,Chrome 146.0.7680.177,Inappropriate implementation in ANGLE,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_31.html
+2026-03-31,Google Chrome,Google,CVE-2026-5282,high,,146.0.7680.177,Chrome 146.0.7680.177,Out of bounds read in WebCodecs,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_31.html
+2026-03-31,Google Chrome,Google,CVE-2026-5281,high,yes,146.0.7680.177,Chrome 146.0.7680.177,Use after free in Dawn,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_31.html
+2026-03-31,Google Chrome,Google,CVE-2026-5280,high,,146.0.7680.177,Chrome 146.0.7680.177,Use after free in WebCodecs,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_31.html
+2026-03-31,Google Chrome,Google,CVE-2026-5279,high,,146.0.7680.177,Chrome 146.0.7680.177,Object corruption in V8,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_31.html
+2026-03-31,Google Chrome,Google,CVE-2026-5278,high,,146.0.7680.177,Chrome 146.0.7680.177,Use after free in Web MIDI,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_31.html
+2026-03-31,Google Chrome,Google,CVE-2026-5277,high,,146.0.7680.177,Chrome 146.0.7680.177,Integer overflow in ANGLE,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_31.html
+2026-03-31,Google Chrome,Google,CVE-2026-5276,high,,146.0.7680.177,Chrome 146.0.7680.177,Insufficient policy enforcement in WebUSB,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_31.html
+2026-03-31,Google Chrome,Google,CVE-2026-5275,high,,146.0.7680.177,Chrome 146.0.7680.177,Heap buffer overflow in ANGLE,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_31.html
+2026-03-31,Google Chrome,Google,CVE-2026-5274,high,,146.0.7680.177,Chrome 146.0.7680.177,Integer overflow in Codecs,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_31.html
+2026-03-31,Google Chrome,Google,CVE-2026-5273,high,,146.0.7680.177,Chrome 146.0.7680.177,Use after free in CSS,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_31.html
+2026-03-31,Google Chrome,Google,CVE-2026-5272,high,,146.0.7680.177,Chrome 146.0.7680.177,Heap buffer overflow in GPU,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_31.html
+2026-03-24,macOS,Apple,CVE-2026-28926,,,Tahoe 26.4,macOS Tahoe 26.4,Disk Images: An app may be able to elevate privileges,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28910,,,Tahoe 26.4,macOS Tahoe 26.4,Archive Utility: A malicious app may be able to access arbitrary files,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28896,,,Tahoe 26.4,macOS Tahoe 26.4,ppp: An attacker may be able to cause unexpected system termination or read kernel memory,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28894,,,Tahoe 26.4,macOS Tahoe 26.4,Calling Framework: A remote attacker may be able to cause a denial-of-service,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28893,,,Tahoe 26.4,macOS Tahoe 26.4,CUPS: A document may be written to a temporary file when using print preview,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28892,,,Tahoe 26.4,macOS Tahoe 26.4,Diagnostics: An app may be able to modify protected parts of the file system,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28891,,,Tahoe 26.4,macOS Tahoe 26.4,NetAuth: An app may be able to break out of its sandbox,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28888,,,Tahoe 26.4,macOS Tahoe 26.4,CUPS: An app may be able to gain root privileges,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28886,,,Tahoe 26.4,macOS Tahoe 26.4,CoreUtils: A user in a privileged network position may be able to cause a denial-of-service,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28882,,,Tahoe 26.4,macOS Tahoe 26.4,libxpc: An app may be able to enumerate a user's installed apps,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28881,,,Tahoe 26.4,macOS Tahoe 26.4,iCloud: An app may be able to access sensitive user data,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28880,,,Tahoe 26.4,macOS Tahoe 26.4,iCloud: An app may be able to enumerate a user's installed apps,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28879,,,Tahoe 26.4,macOS Tahoe 26.4,Audio: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28878,,,Tahoe 26.4,macOS Tahoe 26.4,Crash Reporter: An app may be able to enumerate a user's installed apps,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28877,,,Tahoe 26.4,macOS Tahoe 26.4,Accounts: An app may be able to access sensitive user data,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28876,,,Tahoe 26.4,macOS Tahoe 26.4,DeviceLink: An app may be able to access sensitive user data,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28871,,,Tahoe 26.4,macOS Tahoe 26.4,WebKit: Visiting a maliciously crafted website may lead to a cross-site scripting attack,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28870,,,Tahoe 26.4,macOS Tahoe 26.4,GeoServices: An app may be able to access sensitive user data,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28868,,,Tahoe 26.4,macOS Tahoe 26.4,Kernel: An app may be able to disclose kernel memory,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28867,,,Tahoe 26.4,macOS Tahoe 26.4,Kernel: An app may be able to leak sensitive kernel state,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28866,,,Tahoe 26.4,macOS Tahoe 26.4,Clipboard: An app may be able to access sensitive user data,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28865,,,Tahoe 26.4,macOS Tahoe 26.4,802.1X: An attacker in a privileged network position may be able to intercept network traffic,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28864,,,Tahoe 26.4,macOS Tahoe 26.4,Security: A local attacker may gain access to user's Keychain items,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28862,,,Tahoe 26.4,macOS Tahoe 26.4,Phone: An app may be able to access user-sensitive data,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28861,,,Tahoe 26.4,macOS Tahoe 26.4,WebKit: A malicious website may be able to access script message handlers intended for other origins,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28860,,,Tahoe 26.4,macOS Tahoe 26.4,Security: A local attacker may be able to modify the state of the Keychain,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28859,,,Tahoe 26.4,macOS Tahoe 26.4,WebKit: A malicious website may be able to process restricted web content outside the sandbox,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28857,,,Tahoe 26.4,macOS Tahoe 26.4,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28852,,,Tahoe 26.4,macOS Tahoe 26.4,UIFoundation: An app may be able to cause a denial-of-service,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28845,,,Tahoe 26.4,macOS Tahoe 26.4,LaunchServices: An app may be able to access protected user data,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28844,,,Tahoe 26.4,macOS Tahoe 26.4,SystemMigration: An attacker may gain access to protected parts of the file system,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28842,,,Tahoe 26.4,macOS Tahoe 26.4,IOGraphics: A buffer overflow may result in memory corruption and unexpected app termination,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28841,,,Tahoe 26.4,macOS Tahoe 26.4,IOGraphics: A buffer overflow may result in memory corruption and unexpected app termination,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28840,,,Tahoe 26.4,macOS Tahoe 26.4,PackageKit: An app may be able to gain root privileges,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28839,,,Tahoe 26.4,macOS Tahoe 26.4,NetAuth: An app may be able to access sensitive user data,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28838,,,Tahoe 26.4,macOS Tahoe 26.4,CoreServices: An app may be able to break out of its sandbox,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28837,,,Tahoe 26.4,macOS Tahoe 26.4,System Settings: An app may be able to access sensitive user data,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28835,,,Tahoe 26.4,macOS Tahoe 26.4,SMB: Mounting a maliciously crafted SMB network share may lead to system termination,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28834,,,Tahoe 26.4,macOS Tahoe 26.4,GPU Drivers: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28833,,,Tahoe 26.4,macOS Tahoe 26.4,iCloud: An app may be able to enumerate a user's installed apps,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28832,,,Tahoe 26.4,macOS Tahoe 26.4,File System: An app may be able to disclose kernel memory,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28831,,,Tahoe 26.4,macOS Tahoe 26.4,Printing: An app may be able to access sensitive user data,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28830,,,Tahoe 26.4,macOS Tahoe 26.4,Security: An app may be able to access sensitive user data,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28829,,,Tahoe 26.4,macOS Tahoe 26.4,WebDAV: An app may be able to modify protected parts of the file system,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28828,,,Tahoe 26.4,macOS Tahoe 26.4,TCC: An app may be able to access sensitive user data,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28827,,,Tahoe 26.4,macOS Tahoe 26.4,NetFSFramework: An app may be able to break out of its sandbox,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28826,,,Tahoe 26.4,macOS Tahoe 26.4,NSColorPanel: A malicious app may be able to break out of its sandbox,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28825,,,Tahoe 26.4,macOS Tahoe 26.4,SMB: An app may be able to modify protected parts of the file system,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28824,,,Tahoe 26.4,macOS Tahoe 26.4,AppleMobileFileIntegrity: An app may be able to access sensitive user data,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28823,,,Tahoe 26.4,macOS Tahoe 26.4,Admin Framework: An app with root privileges may be able to delete protected system files,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28822,,,Tahoe 26.4,macOS Tahoe 26.4,Audio: An attacker may be able to cause unexpected app termination,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28821,,,Tahoe 26.4,macOS Tahoe 26.4,CoreServices: An app may be able to gain elevated privileges,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28820,,,Tahoe 26.4,macOS Tahoe 26.4,StorageKit: An app may be able to access sensitive user data,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28818,,,Tahoe 26.4,macOS Tahoe 26.4,Spotlight: An app may be able to access sensitive user data,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28817,,,Tahoe 26.4,macOS Tahoe 26.4,Printing: A sandboxed process may be able to circumvent sandbox restrictions,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28816,,,Tahoe 26.4,macOS Tahoe 26.4,Notes: An app may be able to delete files for which it does not have permission,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-20701,,,Tahoe 26.4,macOS Tahoe 26.4,NetAuth: An app may be able to connect to a network share without user consent,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-20699,,,Tahoe 26.4,macOS Tahoe 26.4,AppleMobileFileIntegrity: An app may be able to access user-sensitive data,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-20698,,,Tahoe 26.4,macOS Tahoe 26.4,Kernel: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-20697,,,Tahoe 26.4,macOS Tahoe 26.4,Spotlight: An app may be able to access sensitive user data,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-20696,,,Tahoe 26.4,macOS Tahoe 26.4,AppleMobileFileIntegrity: An app may be able to access sensitive user data,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-20695,,,Tahoe 26.4,macOS Tahoe 26.4,Kernel: An app may be able to determine kernel memory layout,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-20694,,,Tahoe 26.4,macOS Tahoe 26.4,MigrationKit: An app may be able to access user-sensitive data,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-20693,,,Tahoe 26.4,macOS Tahoe 26.4,PackageKit: An attacker with root privileges may be able to delete protected system files,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-20692,,,Tahoe 26.4,macOS Tahoe 26.4,"Mail: ""Hide IP Address"" and ""Block All Remote Content"" may not apply to all mail content",https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-20691,,,Tahoe 26.4,macOS Tahoe 26.4,WebKit Sandboxing: A maliciously crafted webpage may be able to fingerprint the user,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-20690,,,Tahoe 26.4,macOS Tahoe 26.4,CoreMedia: Processing an audio stream in a maliciously crafted media file may terminate the process,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-20688,,,Tahoe 26.4,macOS Tahoe 26.4,Printing: An app may be able to break out of its sandbox,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-20687,,,Tahoe 26.4,macOS Tahoe 26.4,Kernel: An app may be able to cause unexpected system termination or write kernel memory,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-20684,,,Tahoe 26.4,macOS Tahoe 26.4,AppleScript: An app may bypass Gatekeeper checks,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-20679,,,Tahoe 26.4,macOS Tahoe 26.4,CoreUI: Processing a maliciously crafted file may lead to unexpected app termination,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-20665,,,Tahoe 26.4,macOS Tahoe 26.4,WebKit: Processing maliciously crafted web content may prevent Content Security Policy from being enforced,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-20664,,,Tahoe 26.4,macOS Tahoe 26.4,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-20657,,,Tahoe 26.4,macOS Tahoe 26.4,Vision: Parsing a maliciously crafted file may lead to an unexpected app termination,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-20643,,,Tahoe 26.4,macOS Tahoe 26.4,WebKit: Processing maliciously crafted web content may bypass Same Origin Policy,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-20633,,,Tahoe 26.4,macOS Tahoe 26.4,Archive Utility: An app may be able to access user-sensitive data,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-20632,,,Tahoe 26.4,macOS Tahoe 26.4,Music: An app may be able to access sensitive user data,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-20631,,,Tahoe 26.4,macOS Tahoe 26.4,PackageKit: A user may be able to elevate privileges,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-20607,,,Tahoe 26.4,macOS Tahoe 26.4,libxpc: An app may be able to access protected user data,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2025-66200,,,Tahoe 26.4,macOS Tahoe 26.4,apache: Multiple issues in Apache,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2025-65082,,,Tahoe 26.4,macOS Tahoe 26.4,apache: Multiple issues in Apache,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2025-64505,,,Tahoe 26.4,macOS Tahoe 26.4,ImageIO: Processing a maliciously crafted file may lead to unexpected app termination,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2025-59775,,,Tahoe 26.4,macOS Tahoe 26.4,apache: Multiple issues in Apache,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2025-58098,,,Tahoe 26.4,macOS Tahoe 26.4,apache: Multiple issues in Apache,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2025-55753,,,Tahoe 26.4,macOS Tahoe 26.4,apache: Multiple issues in Apache,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2025-14524,,,Tahoe 26.4,macOS Tahoe 26.4,curl: An issue existed in curl which may result in unintentionally sending sensitive information via an incorrect connection,https://support.apple.com/en-us/126794
+2026-03-24,macOS,Apple,CVE-2026-28894,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,Calling Framework: A remote attacker may be able to cause a denial-of-service,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-28892,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,Diagnostics: An app may be able to modify protected parts of the file system,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-28891,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,NetAuth: An app may be able to break out of its sandbox,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-28888,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,CUPS: An app may be able to gain root privileges,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-28886,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,CoreUtils: A user in a privileged network position may be able to cause a denial-of-service,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-28880,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,iCloud: An app may be able to enumerate a user's installed apps,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-28879,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,Audio: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-28877,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,Accounts: An app may be able to access sensitive user data,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-28876,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,DeviceLink: An app may be able to access sensitive user data,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-28868,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,Kernel: An app may be able to disclose kernel memory,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-28867,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,Kernel: An app may be able to leak sensitive kernel state,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-28866,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,Clipboard: An app may be able to access sensitive user data,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-28865,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,802.1X: An attacker in a privileged network position may be able to intercept network traffic,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-28864,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,Security: A local attacker may gain access to user's Keychain items,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-28862,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,Phone: An app may be able to access user-sensitive data,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-28860,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,Security: A local attacker may be able to modify the state of the Keychain,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-28852,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,UIFoundation: An app may be able to cause a denial-of-service,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-28839,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,NetAuth: An app may be able to access sensitive user data,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-28838,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,CoreServices: An app may be able to break out of its sandbox,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-28835,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,SMB: Mounting a maliciously crafted SMB network share may lead to system termination,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-28834,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,GPU Drivers: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-28832,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,File System: An app may be able to disclose kernel memory,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-28831,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,Printing: An app may be able to access sensitive user data,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-28829,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,Kernel: An app may be able to modify protected parts of the file system,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-28828,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,TCC: An app may be able to access sensitive user data,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-28827,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,NetFSFramework: An app may be able to break out of its sandbox,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-28826,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,NSColorPanel: A malicious app may be able to break out of its sandbox,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-28825,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,SMB: An app may be able to modify protected parts of the file system,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-28824,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,AppleMobileFileIntegrity: An app may be able to access sensitive user data,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-28822,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,Audio: An attacker may be able to cause unexpected app termination,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-28821,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,CoreServices: An app may be able to gain elevated privileges,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-28818,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,Spotlight: An app may be able to access sensitive user data,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-28817,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,Printing: A sandboxed process may be able to circumvent sandbox restrictions,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-28816,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,Notes: An app may be able to delete files for which it does not have permission,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-20701,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,NetAuth: An app may be able to connect to a network share without user consent,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-20699,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,AppleMobileFileIntegrity: An app may be able to access user-sensitive data,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-20697,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,Spotlight: An app may be able to access sensitive user data,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-20695,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,Kernel: An app may be able to determine kernel memory layout,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-20694,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,MigrationKit: An app may be able to access user-sensitive data,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-20693,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,PackageKit: An attacker with root privileges may be able to delete protected system files,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-20692,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,"Mail: ""Hide IP Address"" and ""Block All Remote Content"" may not apply to all mail content",https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-20690,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,CoreMedia: Processing an audio stream in a maliciously crafted media file may terminate the process,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-20688,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,Printing: An app may be able to break out of its sandbox,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-20687,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,Kernel: An app may be able to cause unexpected system termination or write kernel memory,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-20679,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,CoreUI: Processing a maliciously crafted file may lead to unexpected app termination,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-20668,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,Focus: An app may be able to access sensitive user data,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-20660,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,CFNetwork: A remote user may be able to write arbitrary files,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-20657,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,Vision: Parsing a maliciously crafted file may lead to an unexpected app termination,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-20651,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,Messages: An app may be able to access sensitive user data,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-20639,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,configd: Processing a maliciously crafted string may lead to heap corruption,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-20637,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,AppleKeyStore: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-20633,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,DesktopServices: An app may be able to access user-sensitive data,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-20607,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,libxpc: An app may be able to access protected user data,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2025-66200,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,apache: Multiple issues in Apache,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2025-65082,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,apache: Multiple issues in Apache,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2025-64505,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,ImageIO: Processing a maliciously crafted file may lead to unexpected app termination,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2025-59775,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,apache: Multiple issues in Apache,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2025-58098,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,apache: Multiple issues in Apache,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2025-55753,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,apache: Multiple issues in Apache,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2025-14524,,,Sequoia 15.7.5,macOS Sequoia 15.7.5,curl: An issue existed in curl which may result in unintentionally sending sensitive information via an incorrect connection,https://support.apple.com/en-us/126795
+2026-03-24,macOS,Apple,CVE-2026-28894,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,Calling Framework: A remote attacker may be able to cause a denial-of-service,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-28892,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,Diagnostics: An app may be able to modify protected parts of the file system,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-28891,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,NetAuth: An app may be able to break out of its sandbox,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-28888,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,CUPS: An app may be able to gain root privileges,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-28886,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,CoreUtils: A user in a privileged network position may be able to cause a denial-of-service,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-28880,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,iCloud: An app may be able to enumerate a user's installed apps,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-28879,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,Audio: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-28878,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,Crash Reporter: An app may be able to enumerate a user's installed apps,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-28877,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,Accounts: An app may be able to access sensitive user data,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-28876,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,DeviceLink: An app may be able to access sensitive user data,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-28868,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,Kernel: An app may be able to disclose kernel memory,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-28866,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,Clipboard: An app may be able to access sensitive user data,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-28865,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,802.1X: An attacker in a privileged network position may be able to intercept network traffic,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-28864,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,Security: A local attacker may gain access to user's Keychain items,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-28862,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,Phone: An app may be able to access user-sensitive data,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-28860,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,Security: A local attacker may be able to modify the state of the Keychain,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-28839,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,NetAuth: An app may be able to access sensitive user data,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-28838,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,CoreServices: An app may be able to break out of its sandbox,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-28835,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,SMB: Mounting a maliciously crafted SMB network share may lead to system termination,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-28834,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,GPU Drivers: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-28832,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,File System: An app may be able to disclose kernel memory,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-28831,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,Printing: An app may be able to access sensitive user data,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-28829,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,Kernel: An app may be able to modify protected parts of the file system,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-28828,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,TCC: An app may be able to access sensitive user data,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-28827,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,NetFSFramework: An app may be able to break out of its sandbox,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-28826,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,NSColorPanel: A malicious app may be able to break out of its sandbox,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-28825,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,SMB: An app may be able to modify protected parts of the file system,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-28824,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,AppleMobileFileIntegrity: An app may be able to access sensitive user data,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-28822,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,Audio: An attacker may be able to cause unexpected app termination,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-28821,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,CoreServices: An app may be able to gain elevated privileges,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-28818,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,Spotlight: An app may be able to access sensitive user data,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-28817,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,Printing: A sandboxed process may be able to circumvent sandbox restrictions,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-28816,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,Notes: An app may be able to delete files for which it does not have permission,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-20701,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,NetAuth: An app may be able to connect to a network share without user consent,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-20699,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,AppleMobileFileIntegrity: An app may be able to access user-sensitive data,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-20697,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,Spotlight: An app may be able to access sensitive user data,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-20695,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,Kernel: An app may be able to determine kernel memory layout,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-20694,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,MigrationKit: An app may be able to access user-sensitive data,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-20693,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,PackageKit: An attacker with root privileges may be able to delete protected system files,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-20692,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,"Mail: ""Hide IP Address"" and ""Block All Remote Content"" may not apply to all mail content",https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-20690,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,CoreMedia: Processing an audio stream in a maliciously crafted media file may terminate the process,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-20688,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,Printing: An app may be able to break out of its sandbox,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-20679,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,CoreUI: Processing a maliciously crafted file may lead to unexpected app termination,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-20668,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,Focus: An app may be able to access sensitive user data,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-20657,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,Vision: Parsing a maliciously crafted file may lead to an unexpected app termination,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-20639,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,configd: Processing a maliciously crafted string may lead to heap corruption,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-20637,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,AppleKeyStore: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-20633,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,Archive Utility: An app may be able to access user-sensitive data,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2026-20607,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,libxpc: An app may be able to access protected user data,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2025-66200,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,apache: Multiple issues in Apache,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2025-65082,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,apache: Multiple issues in Apache,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2025-64505,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,ImageIO: Processing a maliciously crafted file may lead to unexpected app termination,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2025-59775,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,apache: Multiple issues in Apache,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2025-58098,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,apache: Multiple issues in Apache,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2025-55753,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,apache: Multiple issues in Apache,https://support.apple.com/en-us/126796
+2026-03-24,macOS,Apple,CVE-2025-14524,,,Sonoma 14.8.5,macOS Sonoma 14.8.5,curl: An issue existed in curl which may result in unintentionally sending sensitive information via an incorrect connection,https://support.apple.com/en-us/126796
+2026-03-24,Xcode,Apple,CVE-2026-28890,,,26.4,Xcode 26.4,otool: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/126801
+2026-03-24,Xcode,Apple,CVE-2026-28889,,,26.4,Xcode 26.4,Simulator: An app may be able to read arbitrary files as root,https://support.apple.com/en-us/126801
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4729,high,,149,MFSA 2026-23,Memory safety bugs fixed in Firefox 149 and Thunderbird 149,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4728,low,,149,MFSA 2026-23,Spoofing issue in the Privacy: Anti-Tracking component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4727,low,,149,MFSA 2026-23,Denial-of-service in the Libraries component in NSS,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4726,low,,149,MFSA 2026-23,Denial-of-service in the XML component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4725,medium,,149,MFSA 2026-23,Sandbox escape due to use-after-free in the Graphics: Canvas2D component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4724,medium,,149,MFSA 2026-23,Undefined behavior in the Audio/Video component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4723,medium,,149,MFSA 2026-23,Use-after-free in the JavaScript Engine component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4722,medium,,149,MFSA 2026-23,Privilege escalation in the IPC component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4721,high,,149,MFSA 2026-23,"Memory safety bugs fixed in Firefox ESR 115.34, Firefox ESR 140.9, Thunderbird ESR 140.9, Firefox 149 and Thunderbird 149",https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4720,high,,149,MFSA 2026-23,"Memory safety bugs fixed in Firefox ESR 140.9, Thunderbird ESR 140.9, Firefox 149 and Thunderbird 149",https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4719,low,,149,MFSA 2026-23,Incorrect boundary conditions in the Graphics: Text component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4718,low,,149,MFSA 2026-23,Undefined behavior in the WebRTC: Signaling component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4717,medium,,149,MFSA 2026-23,Privilege escalation in the Netmonitor component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4716,medium,,149,MFSA 2026-23,"Incorrect boundary conditions, uninitialized memory in the JavaScript Engine component",https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4715,medium,,149,MFSA 2026-23,Uninitialized memory in the Graphics: Canvas2D component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4714,medium,,149,MFSA 2026-23,Incorrect boundary conditions in the Audio/Video component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4713,medium,,149,MFSA 2026-23,Incorrect boundary conditions in the Graphics component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4712,medium,,149,MFSA 2026-23,Information disclosure in the Widget: Cocoa component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4711,medium,,149,MFSA 2026-23,Use-after-free in the Widget: Cocoa component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4710,medium,,149,MFSA 2026-23,Incorrect boundary conditions in the Audio/Video component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4709,high,,149,MFSA 2026-23,Incorrect boundary conditions in the Audio/Video: GMP component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4708,medium,,149,MFSA 2026-23,Incorrect boundary conditions in the Graphics component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4707,medium,,149,MFSA 2026-23,Incorrect boundary conditions in the Graphics: Canvas2D component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4706,medium,,149,MFSA 2026-23,Incorrect boundary conditions in the Graphics: Canvas2D component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4705,medium,,149,MFSA 2026-23,Undefined behavior in the WebRTC: Signaling component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4704,medium,,149,MFSA 2026-23,Denial-of-service in the WebRTC: Signaling component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4702,medium,,149,MFSA 2026-23,JIT miscompilation in the JavaScript Engine component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4701,medium,,149,MFSA 2026-23,Use-after-free in the JavaScript Engine component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4700,medium,,149,MFSA 2026-23,Mitigation bypass in the Networking: HTTP component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4699,high,,149,MFSA 2026-23,Incorrect boundary conditions in the Layout: Text and Fonts component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4698,high,,149,MFSA 2026-23,JIT miscompilation in the JavaScript Engine: JIT component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4697,high,,149,MFSA 2026-23,Incorrect boundary conditions in the Audio/Video: Web Codecs component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4696,high,,149,MFSA 2026-23,Use-after-free in the Layout: Text and Fonts component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4695,high,,149,MFSA 2026-23,Incorrect boundary conditions in the Audio/Video: Web Codecs component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4694,high,,149,MFSA 2026-23,"Incorrect boundary conditions, integer overflow in the Graphics component",https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4693,high,,149,MFSA 2026-23,Incorrect boundary conditions in the Audio/Video: Playback component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4692,high,,149,MFSA 2026-23,Sandbox escape in the Responsive Design Mode component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4691,high,,149,MFSA 2026-23,Use-after-free in the CSS Parsing and Computation component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4690,high,,149,MFSA 2026-23,"Sandbox escape due to incorrect boundary conditions, integer overflow in the XPCOM component",https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4689,high,,149,MFSA 2026-23,"Sandbox escape due to incorrect boundary conditions, integer overflow in the XPCOM component",https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4688,high,,149,MFSA 2026-23,Sandbox escape due to use-after-free in the Disability Access APIs component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4687,high,,149,MFSA 2026-23,Sandbox escape due to incorrect boundary conditions in the Telemetry component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4686,high,,149,MFSA 2026-23,Incorrect boundary conditions in the Graphics: Canvas2D component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4685,high,,149,MFSA 2026-23,Incorrect boundary conditions in the Graphics: Canvas2D component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4684,high,,149,MFSA 2026-23,"Race condition, use-after-free in the Graphics: WebRender component",https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4371,high,,149,MFSA 2026-23,Out of bounds read in IMAP parsing,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-3889,low,,149,MFSA 2026-23,Spoofing issue in Thunderbird,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2025-59375,low,,149,MFSA 2026-23,Denial-of-service in the XML component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-23/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4721,high,,140.9,MFSA 2026-24,"Memory safety bugs fixed in Firefox ESR 115.34, Firefox ESR 140.9, Thunderbird ESR 140.9, Firefox 149 and Thunderbird 149",https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4720,high,,140.9,MFSA 2026-24,"Memory safety bugs fixed in Firefox ESR 140.9, Thunderbird ESR 140.9, Firefox 149 and Thunderbird 149",https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4719,low,,140.9,MFSA 2026-24,Incorrect boundary conditions in the Graphics: Text component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4718,low,,140.9,MFSA 2026-24,Undefined behavior in the WebRTC: Signaling component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4717,medium,,140.9,MFSA 2026-24,Privilege escalation in the Netmonitor component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4716,medium,,140.9,MFSA 2026-24,"Incorrect boundary conditions, uninitialized memory in the JavaScript Engine component",https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4715,medium,,140.9,MFSA 2026-24,Uninitialized memory in the Graphics: Canvas2D component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4714,medium,,140.9,MFSA 2026-24,Incorrect boundary conditions in the Audio/Video component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4713,medium,,140.9,MFSA 2026-24,Incorrect boundary conditions in the Graphics component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4712,medium,,140.9,MFSA 2026-24,Information disclosure in the Widget: Cocoa component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4711,medium,,140.9,MFSA 2026-24,Use-after-free in the Widget: Cocoa component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4710,medium,,140.9,MFSA 2026-24,Incorrect boundary conditions in the Audio/Video component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4709,high,,140.9,MFSA 2026-24,Incorrect boundary conditions in the Audio/Video: GMP component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4708,medium,,140.9,MFSA 2026-24,Incorrect boundary conditions in the Graphics component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4707,medium,,140.9,MFSA 2026-24,Incorrect boundary conditions in the Graphics: Canvas2D component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4706,medium,,140.9,MFSA 2026-24,Incorrect boundary conditions in the Graphics: Canvas2D component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4705,medium,,140.9,MFSA 2026-24,Undefined behavior in the WebRTC: Signaling component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4704,medium,,140.9,MFSA 2026-24,Denial-of-service in the WebRTC: Signaling component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4702,medium,,140.9,MFSA 2026-24,JIT miscompilation in the JavaScript Engine component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4701,medium,,140.9,MFSA 2026-24,Use-after-free in the JavaScript Engine component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4700,medium,,140.9,MFSA 2026-24,Mitigation bypass in the Networking: HTTP component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4699,high,,140.9,MFSA 2026-24,Incorrect boundary conditions in the Layout: Text and Fonts component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4698,high,,140.9,MFSA 2026-24,JIT miscompilation in the JavaScript Engine: JIT component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4697,high,,140.9,MFSA 2026-24,Incorrect boundary conditions in the Audio/Video: Web Codecs component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4696,high,,140.9,MFSA 2026-24,Use-after-free in the Layout: Text and Fonts component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4695,high,,140.9,MFSA 2026-24,Incorrect boundary conditions in the Audio/Video: Web Codecs component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4694,high,,140.9,MFSA 2026-24,"Incorrect boundary conditions, integer overflow in the Graphics component",https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4693,high,,140.9,MFSA 2026-24,Incorrect boundary conditions in the Audio/Video: Playback component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4692,high,,140.9,MFSA 2026-24,Sandbox escape in the Responsive Design Mode component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4691,high,,140.9,MFSA 2026-24,Use-after-free in the CSS Parsing and Computation component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4690,high,,140.9,MFSA 2026-24,"Sandbox escape due to incorrect boundary conditions, integer overflow in the XPCOM component",https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4689,high,,140.9,MFSA 2026-24,"Sandbox escape due to incorrect boundary conditions, integer overflow in the XPCOM component",https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4688,high,,140.9,MFSA 2026-24,Sandbox escape due to use-after-free in the Disability Access APIs component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4687,high,,140.9,MFSA 2026-24,Sandbox escape due to incorrect boundary conditions in the Telemetry component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4686,high,,140.9,MFSA 2026-24,Incorrect boundary conditions in the Graphics: Canvas2D component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4685,high,,140.9,MFSA 2026-24,Incorrect boundary conditions in the Graphics: Canvas2D component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4684,high,,140.9,MFSA 2026-24,"Race condition, use-after-free in the Graphics: WebRender component",https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-4371,high,,140.9,MFSA 2026-24,Out of bounds read in IMAP parsing,https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Thunderbird,Mozilla,CVE-2026-3889,low,,140.9,MFSA 2026-24,Spoofing issue in Thunderbird,https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Thunderbird,Mozilla,CVE-2025-59375,low,,140.9,MFSA 2026-24,Denial-of-service in the XML component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-24/
+2026-03-24,Safari,Apple,CVE-2026-28871,,,26.4,Safari 26.4,WebKit: Visiting a maliciously crafted website may lead to a cross-site scripting attack,https://support.apple.com/en-us/126800
+2026-03-24,Safari,Apple,CVE-2026-28861,,,26.4,Safari 26.4,WebKit: A malicious website may be able to access script message handlers intended for other origins,https://support.apple.com/en-us/126800
+2026-03-24,Safari,Apple,CVE-2026-28859,,,26.4,Safari 26.4,WebKit: A malicious website may be able to process restricted web content outside the sandbox,https://support.apple.com/en-us/126800
+2026-03-24,Safari,Apple,CVE-2026-28857,,,26.4,Safari 26.4,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/126800
+2026-03-24,Safari,Apple,CVE-2026-20691,,,26.4,Safari 26.4,WebKit Sandboxing: A maliciously crafted webpage may be able to fingerprint the user,https://support.apple.com/en-us/126800
+2026-03-24,Safari,Apple,CVE-2026-20665,,,26.4,Safari 26.4,WebKit: Processing maliciously crafted web content may prevent Content Security Policy from being enforced,https://support.apple.com/en-us/126800
+2026-03-24,Safari,Apple,CVE-2026-20664,,,26.4,Safari 26.4,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/126800
+2026-03-24,Safari,Apple,CVE-2026-20643,,,26.4,Safari 26.4,WebKit: Processing maliciously crafted web content may bypass Same Origin Policy,https://support.apple.com/en-us/126800
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4721,high,,140.9,MFSA 2026-22,"Memory safety bugs fixed in Firefox ESR 115.34, Firefox ESR 140.9, Thunderbird ESR 140.9, Firefox 149 and Thunderbird 149",https://www.mozilla.org/en-US/security/advisories/mfsa2026-22/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4720,high,,140.9,MFSA 2026-22,"Memory safety bugs fixed in Firefox ESR 140.9, Thunderbird ESR 140.9, Firefox 149 and Thunderbird 149",https://www.mozilla.org/en-US/security/advisories/mfsa2026-22/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4719,low,,140.9,MFSA 2026-22,Incorrect boundary conditions in the Graphics: Text component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-22/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4718,low,,140.9,MFSA 2026-22,Undefined behavior in the WebRTC: Signaling component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-22/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4717,medium,,140.9,MFSA 2026-22,Privilege escalation in the Netmonitor component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-22/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4716,medium,,140.9,MFSA 2026-22,"Incorrect boundary conditions, uninitialized memory in the JavaScript Engine component",https://www.mozilla.org/en-US/security/advisories/mfsa2026-22/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4715,medium,,140.9,MFSA 2026-22,Uninitialized memory in the Graphics: Canvas2D component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-22/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4714,medium,,140.9,MFSA 2026-22,Incorrect boundary conditions in the Audio/Video component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-22/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4713,medium,,140.9,MFSA 2026-22,Incorrect boundary conditions in the Graphics component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-22/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4712,medium,,140.9,MFSA 2026-22,Information disclosure in the Widget: Cocoa component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-22/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4711,medium,,140.9,MFSA 2026-22,Use-after-free in the Widget: Cocoa component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-22/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4710,medium,,140.9,MFSA 2026-22,Incorrect boundary conditions in the Audio/Video component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-22/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4709,high,,140.9,MFSA 2026-22,Incorrect boundary conditions in the Audio/Video: GMP component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-22/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4708,medium,,140.9,MFSA 2026-22,Incorrect boundary conditions in the Graphics component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-22/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4707,medium,,140.9,MFSA 2026-22,Incorrect boundary conditions in the Graphics: Canvas2D component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-22/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4706,medium,,140.9,MFSA 2026-22,Incorrect boundary conditions in the Graphics: Canvas2D component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-22/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4705,medium,,140.9,MFSA 2026-22,Undefined behavior in the WebRTC: Signaling component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-22/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4704,medium,,140.9,MFSA 2026-22,Denial-of-service in the WebRTC: Signaling component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-22/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4702,medium,,140.9,MFSA 2026-22,JIT miscompilation in the JavaScript Engine component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-22/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4701,medium,,140.9,MFSA 2026-22,Use-after-free in the JavaScript Engine component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-22/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4700,medium,,140.9,MFSA 2026-22,Mitigation bypass in the Networking: HTTP component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-22/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4699,high,,140.9,MFSA 2026-22,Incorrect boundary conditions in the Layout: Text and Fonts component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-22/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4698,high,,140.9,MFSA 2026-22,JIT miscompilation in the JavaScript Engine: JIT component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-22/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4697,high,,140.9,MFSA 2026-22,Incorrect boundary conditions in the Audio/Video: Web Codecs component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-22/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4696,high,,140.9,MFSA 2026-22,Use-after-free in the Layout: Text and Fonts component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-22/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4695,high,,140.9,MFSA 2026-22,Incorrect boundary conditions in the Audio/Video: Web Codecs component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-22/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4694,high,,140.9,MFSA 2026-22,"Incorrect boundary conditions, integer overflow in the Graphics component",https://www.mozilla.org/en-US/security/advisories/mfsa2026-22/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4693,high,,140.9,MFSA 2026-22,Incorrect boundary conditions in the Audio/Video: Playback component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-22/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4692,high,,140.9,MFSA 2026-22,Sandbox escape in the Responsive Design Mode component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-22/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4691,high,,140.9,MFSA 2026-22,Use-after-free in the CSS Parsing and Computation component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-22/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4690,high,,140.9,MFSA 2026-22,"Sandbox escape due to incorrect boundary conditions, integer overflow in the XPCOM component",https://www.mozilla.org/en-US/security/advisories/mfsa2026-22/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4689,high,,140.9,MFSA 2026-22,"Sandbox escape due to incorrect boundary conditions, integer overflow in the XPCOM component",https://www.mozilla.org/en-US/security/advisories/mfsa2026-22/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4688,high,,140.9,MFSA 2026-22,Sandbox escape due to use-after-free in the Disability Access APIs component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-22/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4687,high,,140.9,MFSA 2026-22,Sandbox escape due to incorrect boundary conditions in the Telemetry component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-22/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4686,high,,140.9,MFSA 2026-22,Incorrect boundary conditions in the Graphics: Canvas2D component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-22/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4685,high,,140.9,MFSA 2026-22,Incorrect boundary conditions in the Graphics: Canvas2D component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-22/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4684,high,,140.9,MFSA 2026-22,"Race condition, use-after-free in the Graphics: WebRender component",https://www.mozilla.org/en-US/security/advisories/mfsa2026-22/
+2026-03-24,Firefox ESR,Mozilla,CVE-2025-59375,low,,140.9,MFSA 2026-22,Denial-of-service in the XML component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-22/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4721,high,,115.34,MFSA 2026-21,"Memory safety bugs fixed in Firefox ESR 115.34, Firefox ESR 140.9, Thunderbird ESR 140.9, Firefox 149 and Thunderbird 149",https://www.mozilla.org/en-US/security/advisories/mfsa2026-21/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4709,high,,115.34,MFSA 2026-21,Incorrect boundary conditions in the Audio/Video: GMP component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-21/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4707,medium,,115.34,MFSA 2026-21,Incorrect boundary conditions in the Graphics: Canvas2D component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-21/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4706,medium,,115.34,MFSA 2026-21,Incorrect boundary conditions in the Graphics: Canvas2D component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-21/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4699,high,,115.34,MFSA 2026-21,Incorrect boundary conditions in the Layout: Text and Fonts component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-21/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4698,high,,115.34,MFSA 2026-21,JIT miscompilation in the JavaScript Engine: JIT component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-21/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4696,high,,115.34,MFSA 2026-21,Use-after-free in the Layout: Text and Fonts component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-21/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4694,high,,115.34,MFSA 2026-21,"Incorrect boundary conditions, integer overflow in the Graphics component",https://www.mozilla.org/en-US/security/advisories/mfsa2026-21/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4693,high,,115.34,MFSA 2026-21,Incorrect boundary conditions in the Audio/Video: Playback component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-21/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4692,high,,115.34,MFSA 2026-21,Sandbox escape in the Responsive Design Mode component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-21/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4691,high,,115.34,MFSA 2026-21,Use-after-free in the CSS Parsing and Computation component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-21/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4690,high,,115.34,MFSA 2026-21,"Sandbox escape due to incorrect boundary conditions, integer overflow in the XPCOM component",https://www.mozilla.org/en-US/security/advisories/mfsa2026-21/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4689,high,,115.34,MFSA 2026-21,"Sandbox escape due to incorrect boundary conditions, integer overflow in the XPCOM component",https://www.mozilla.org/en-US/security/advisories/mfsa2026-21/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4687,high,,115.34,MFSA 2026-21,Sandbox escape due to incorrect boundary conditions in the Telemetry component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-21/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4686,high,,115.34,MFSA 2026-21,Incorrect boundary conditions in the Graphics: Canvas2D component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-21/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4685,high,,115.34,MFSA 2026-21,Incorrect boundary conditions in the Graphics: Canvas2D component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-21/
+2026-03-24,Firefox ESR,Mozilla,CVE-2026-4684,high,,115.34,MFSA 2026-21,"Race condition, use-after-free in the Graphics: WebRender component",https://www.mozilla.org/en-US/security/advisories/mfsa2026-21/
+2026-03-24,Firefox,Mozilla,CVE-2026-4729,high,,149,MFSA 2026-20,Memory safety bugs fixed in Firefox 149 and Thunderbird 149,https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4728,low,,149,MFSA 2026-20,Spoofing issue in the Privacy: Anti-Tracking component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4727,low,,149,MFSA 2026-20,Denial-of-service in the Libraries component in NSS,https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4726,low,,149,MFSA 2026-20,Denial-of-service in the XML component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4725,medium,,149,MFSA 2026-20,Sandbox escape due to use-after-free in the Graphics: Canvas2D component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4724,medium,,149,MFSA 2026-20,Undefined behavior in the Audio/Video component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4723,medium,,149,MFSA 2026-20,Use-after-free in the JavaScript Engine component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4722,medium,,149,MFSA 2026-20,Privilege escalation in the IPC component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4721,high,,149,MFSA 2026-20,"Memory safety bugs fixed in Firefox ESR 115.34, Firefox ESR 140.9, Thunderbird ESR 140.9, Firefox 149 and Thunderbird 149",https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4720,high,,149,MFSA 2026-20,"Memory safety bugs fixed in Firefox ESR 140.9, Thunderbird ESR 140.9, Firefox 149 and Thunderbird 149",https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4719,low,,149,MFSA 2026-20,Incorrect boundary conditions in the Graphics: Text component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4718,low,,149,MFSA 2026-20,Undefined behavior in the WebRTC: Signaling component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4717,medium,,149,MFSA 2026-20,Privilege escalation in the Netmonitor component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4716,medium,,149,MFSA 2026-20,"Incorrect boundary conditions, uninitialized memory in the JavaScript Engine component",https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4715,medium,,149,MFSA 2026-20,Uninitialized memory in the Graphics: Canvas2D component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4714,medium,,149,MFSA 2026-20,Incorrect boundary conditions in the Audio/Video component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4713,medium,,149,MFSA 2026-20,Incorrect boundary conditions in the Graphics component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4712,medium,,149,MFSA 2026-20,Information disclosure in the Widget: Cocoa component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4711,medium,,149,MFSA 2026-20,Use-after-free in the Widget: Cocoa component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4710,medium,,149,MFSA 2026-20,Incorrect boundary conditions in the Audio/Video component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4709,high,,149,MFSA 2026-20,Incorrect boundary conditions in the Audio/Video: GMP component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4708,medium,,149,MFSA 2026-20,Incorrect boundary conditions in the Graphics component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4707,medium,,149,MFSA 2026-20,Incorrect boundary conditions in the Graphics: Canvas2D component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4706,medium,,149,MFSA 2026-20,Incorrect boundary conditions in the Graphics: Canvas2D component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4705,medium,,149,MFSA 2026-20,Undefined behavior in the WebRTC: Signaling component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4704,medium,,149,MFSA 2026-20,Denial-of-service in the WebRTC: Signaling component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4702,medium,,149,MFSA 2026-20,JIT miscompilation in the JavaScript Engine component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4701,medium,,149,MFSA 2026-20,Use-after-free in the JavaScript Engine component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4700,medium,,149,MFSA 2026-20,Mitigation bypass in the Networking: HTTP component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4699,high,,149,MFSA 2026-20,Incorrect boundary conditions in the Layout: Text and Fonts component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4698,high,,149,MFSA 2026-20,JIT miscompilation in the JavaScript Engine: JIT component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4697,high,,149,MFSA 2026-20,Incorrect boundary conditions in the Audio/Video: Web Codecs component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4696,high,,149,MFSA 2026-20,Use-after-free in the Layout: Text and Fonts component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4695,high,,149,MFSA 2026-20,Incorrect boundary conditions in the Audio/Video: Web Codecs component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4694,high,,149,MFSA 2026-20,"Incorrect boundary conditions, integer overflow in the Graphics component",https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4693,high,,149,MFSA 2026-20,Incorrect boundary conditions in the Audio/Video: Playback component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4692,high,,149,MFSA 2026-20,Sandbox escape in the Responsive Design Mode component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4691,high,,149,MFSA 2026-20,Use-after-free in the CSS Parsing and Computation component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4690,high,,149,MFSA 2026-20,"Sandbox escape due to incorrect boundary conditions, integer overflow in the XPCOM component",https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4689,high,,149,MFSA 2026-20,"Sandbox escape due to incorrect boundary conditions, integer overflow in the XPCOM component",https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4688,high,,149,MFSA 2026-20,Sandbox escape due to use-after-free in the Disability Access APIs component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4687,high,,149,MFSA 2026-20,Sandbox escape due to incorrect boundary conditions in the Telemetry component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4686,high,,149,MFSA 2026-20,Incorrect boundary conditions in the Graphics: Canvas2D component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4685,high,,149,MFSA 2026-20,Incorrect boundary conditions in the Graphics: Canvas2D component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2026-4684,high,,149,MFSA 2026-20,"Race condition, use-after-free in the Graphics: WebRender component",https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-24,Firefox,Mozilla,CVE-2025-59375,low,,149,MFSA 2026-20,Denial-of-service in the XML component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-20/
+2026-03-23,Google Chrome,Google,CVE-2026-4680,high,,146.0.7680.164,Chrome 146.0.7680.164,Use after free in FedCM,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_23.html
+2026-03-23,Google Chrome,Google,CVE-2026-4679,high,,146.0.7680.164,Chrome 146.0.7680.164,Integer overflow in Fonts,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_23.html
+2026-03-23,Google Chrome,Google,CVE-2026-4678,high,,146.0.7680.164,Chrome 146.0.7680.164,Use after free in WebGPU,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_23.html
+2026-03-23,Google Chrome,Google,CVE-2026-4677,high,,146.0.7680.164,Chrome 146.0.7680.164,Out of bounds read in WebAudio,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_23.html
+2026-03-23,Google Chrome,Google,CVE-2026-4676,high,,146.0.7680.164,Chrome 146.0.7680.164,Use after free in Dawn,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_23.html
+2026-03-23,Google Chrome,Google,CVE-2026-4675,high,,146.0.7680.164,Chrome 146.0.7680.164,Heap buffer overflow in WebGL,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_23.html
+2026-03-23,Google Chrome,Google,CVE-2026-4674,high,,146.0.7680.164,Chrome 146.0.7680.164,Out of bounds read in CSS,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_23.html
+2026-03-23,Google Chrome,Google,CVE-2026-4673,high,,146.0.7680.164,Chrome 146.0.7680.164,Heap buffer overflow in WebAudio,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_23.html
+2026-03-18,Google Chrome,Google,CVE-2026-4464,medium,,146.0.7680.153,Chrome 146.0.7680.153,Integer overflow in ANGLE,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_18.html
+2026-03-18,Google Chrome,Google,CVE-2026-4463,high,,146.0.7680.153,Chrome 146.0.7680.153,Heap buffer overflow in WebRTC,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_18.html
+2026-03-18,Google Chrome,Google,CVE-2026-4462,high,,146.0.7680.153,Chrome 146.0.7680.153,Out of bounds read in Blink,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_18.html
+2026-03-18,Google Chrome,Google,CVE-2026-4461,high,,146.0.7680.153,Chrome 146.0.7680.153,Inappropriate implementation in V8,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_18.html
+2026-03-18,Google Chrome,Google,CVE-2026-4460,high,,146.0.7680.153,Chrome 146.0.7680.153,Out of bounds read in Skia,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_18.html
+2026-03-18,Google Chrome,Google,CVE-2026-4459,high,,146.0.7680.153,Chrome 146.0.7680.153,Out of bounds read and write in WebAudio,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_18.html
+2026-03-18,Google Chrome,Google,CVE-2026-4458,high,,146.0.7680.153,Chrome 146.0.7680.153,Use after free in Extensions,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_18.html
+2026-03-18,Google Chrome,Google,CVE-2026-4457,high,,146.0.7680.153,Chrome 146.0.7680.153,Type Confusion in V8,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_18.html
+2026-03-18,Google Chrome,Google,CVE-2026-4456,high,,146.0.7680.153,Chrome 146.0.7680.153,Use after free in Digital Credentials API,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_18.html
+2026-03-18,Google Chrome,Google,CVE-2026-4455,high,,146.0.7680.153,Chrome 146.0.7680.153,Heap buffer overflow in PDFium,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_18.html
+2026-03-18,Google Chrome,Google,CVE-2026-4454,high,,146.0.7680.153,Chrome 146.0.7680.153,Use after free in Network,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_18.html
+2026-03-18,Google Chrome,Google,CVE-2026-4453,high,,146.0.7680.153,Chrome 146.0.7680.153,Integer overflow in Dawn,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_18.html
+2026-03-18,Google Chrome,Google,CVE-2026-4452,high,,146.0.7680.153,Chrome 146.0.7680.153,Integer overflow in ANGLE,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_18.html
+2026-03-18,Google Chrome,Google,CVE-2026-4451,high,,146.0.7680.153,Chrome 146.0.7680.153,Insufficient validation of untrusted input in Navigation,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_18.html
+2026-03-18,Google Chrome,Google,CVE-2026-4450,high,,146.0.7680.153,Chrome 146.0.7680.153,Out of bounds write in V8,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_18.html
+2026-03-18,Google Chrome,Google,CVE-2026-4449,high,,146.0.7680.153,Chrome 146.0.7680.153,Use after free in Blink,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_18.html
+2026-03-18,Google Chrome,Google,CVE-2026-4448,high,,146.0.7680.153,Chrome 146.0.7680.153,Heap buffer overflow in ANGLE,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_18.html
+2026-03-18,Google Chrome,Google,CVE-2026-4447,high,,146.0.7680.153,Chrome 146.0.7680.153,Inappropriate implementation in V8,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_18.html
+2026-03-18,Google Chrome,Google,CVE-2026-4446,high,,146.0.7680.153,Chrome 146.0.7680.153,Use after free in WebRTC,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_18.html
+2026-03-18,Google Chrome,Google,CVE-2026-4445,high,,146.0.7680.153,Chrome 146.0.7680.153,Use after free in WebRTC,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_18.html
+2026-03-18,Google Chrome,Google,CVE-2026-4444,high,,146.0.7680.153,Chrome 146.0.7680.153,Stack buffer overflow in WebRTC,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_18.html
+2026-03-18,Google Chrome,Google,CVE-2026-4443,high,,146.0.7680.153,Chrome 146.0.7680.153,Heap buffer overflow in WebAudio,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_18.html
+2026-03-18,Google Chrome,Google,CVE-2026-4442,high,,146.0.7680.153,Chrome 146.0.7680.153,Heap buffer overflow in CSS,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_18.html
+2026-03-18,Google Chrome,Google,CVE-2026-4441,critical,,146.0.7680.153,Chrome 146.0.7680.153,Use after free in Base,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_18.html
+2026-03-18,Google Chrome,Google,CVE-2026-4440,critical,,146.0.7680.153,Chrome 146.0.7680.153,Out of bounds read and write in WebGL,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_18.html
+2026-03-18,Google Chrome,Google,CVE-2026-4439,critical,,146.0.7680.153,Chrome 146.0.7680.153,Out of bounds memory access in WebGL,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_18.html
+2026-03-13,Google Chrome,Google,CVE-2026-3909,high,yes,146.0.7680.80,Chrome 146.0.7680.80,Out of bounds write in Skia,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_13.html
+2026-03-12,Google Chrome,Google,CVE-2026-3910,high,yes,146.0.7680.75,Chrome 146.0.7680.75,Inappropriate implementation in V8,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_12.html
+2026-03-12,Google Chrome,Google,CVE-2026-3909,,,146.0.7680.75,Chrome 146.0.7680.75,,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_12.html
+2026-03-10,Google Chrome,Google,CVE-2026-3942,low,,146.0.7680.71,Chrome 146.0.7680.71,Incorrect security UI in PictureInPicture,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_10.html
+2026-03-10,Google Chrome,Google,CVE-2026-3941,low,,146.0.7680.71,Chrome 146.0.7680.71,Insufficient policy enforcement in DevTools,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_10.html
+2026-03-10,Google Chrome,Google,CVE-2026-3940,low,,146.0.7680.71,Chrome 146.0.7680.71,Insufficient policy enforcement in DevTools,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_10.html
+2026-03-10,Google Chrome,Google,CVE-2026-3939,low,,146.0.7680.71,Chrome 146.0.7680.71,Insufficient policy enforcement in PDF,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_10.html
+2026-03-10,Google Chrome,Google,CVE-2026-3938,low,,146.0.7680.71,Chrome 146.0.7680.71,Insufficient policy enforcement in Clipboard,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_10.html
+2026-03-10,Google Chrome,Google,CVE-2026-3937,low,,146.0.7680.71,Chrome 146.0.7680.71,Incorrect security UI in Downloads,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_10.html
+2026-03-10,Google Chrome,Google,CVE-2026-3936,medium,,146.0.7680.71,Chrome 146.0.7680.71,Use after free in WebView,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_10.html
+2026-03-10,Google Chrome,Google,CVE-2026-3935,medium,,146.0.7680.71,Chrome 146.0.7680.71,Incorrect security UI in WebAppInstalls,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_10.html
+2026-03-10,Google Chrome,Google,CVE-2026-3934,medium,,146.0.7680.71,Chrome 146.0.7680.71,Insufficient policy enforcement in ChromeDriver,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_10.html
+2026-03-10,Google Chrome,Google,CVE-2026-3932,medium,,146.0.7680.71,Chrome 146.0.7680.71,Insufficient policy enforcement in PDF,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_10.html
+2026-03-10,Google Chrome,Google,CVE-2026-3931,medium,,146.0.7680.71,Chrome 146.0.7680.71,Heap buffer overflow in Skia,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_10.html
+2026-03-10,Google Chrome,Google,CVE-2026-3930,medium,,146.0.7680.71,Chrome 146.0.7680.71,Unsafe navigation in Navigation,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_10.html
+2026-03-10,Google Chrome,Google,CVE-2026-3929,medium,,146.0.7680.71,Chrome 146.0.7680.71,Side-channel information leakage in ResourceTiming,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_10.html
+2026-03-10,Google Chrome,Google,CVE-2026-3928,medium,,146.0.7680.71,Chrome 146.0.7680.71,Insufficient policy enforcement in Extensions,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_10.html
+2026-03-10,Google Chrome,Google,CVE-2026-3927,medium,,146.0.7680.71,Chrome 146.0.7680.71,Incorrect security UI in PictureInPicture,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_10.html
+2026-03-10,Google Chrome,Google,CVE-2026-3926,medium,,146.0.7680.71,Chrome 146.0.7680.71,Out of bounds read in V8,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_10.html
+2026-03-10,Google Chrome,Google,CVE-2026-3925,medium,,146.0.7680.71,Chrome 146.0.7680.71,Incorrect security UI in LookalikeChecks,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_10.html
+2026-03-10,Google Chrome,Google,CVE-2026-3924,high,,146.0.7680.71,Chrome 146.0.7680.71,Use after free in WindowDialog,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_10.html
+2026-03-10,Google Chrome,Google,CVE-2026-3923,high,,146.0.7680.71,Chrome 146.0.7680.71,Use after free in WebMIDI,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_10.html
+2026-03-10,Google Chrome,Google,CVE-2026-3922,high,,146.0.7680.71,Chrome 146.0.7680.71,Use after free in MediaStream,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_10.html
+2026-03-10,Google Chrome,Google,CVE-2026-3921,high,,146.0.7680.71,Chrome 146.0.7680.71,Use after free in TextEncoding,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_10.html
+2026-03-10,Google Chrome,Google,CVE-2026-3920,high,,146.0.7680.71,Chrome 146.0.7680.71,Out of bounds memory access in WebML,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_10.html
+2026-03-10,Google Chrome,Google,CVE-2026-3919,high,,146.0.7680.71,Chrome 146.0.7680.71,Use after free in Extensions,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_10.html
+2026-03-10,Google Chrome,Google,CVE-2026-3918,high,,146.0.7680.71,Chrome 146.0.7680.71,Use after free in WebMCP,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_10.html
+2026-03-10,Google Chrome,Google,CVE-2026-3917,high,,146.0.7680.71,Chrome 146.0.7680.71,Use after free in Agents,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_10.html
+2026-03-10,Google Chrome,Google,CVE-2026-3916,high,,146.0.7680.71,Chrome 146.0.7680.71,Out of bounds read in Web Speech,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_10.html
+2026-03-10,Google Chrome,Google,CVE-2026-3915,high,,146.0.7680.71,Chrome 146.0.7680.71,Heap buffer overflow in WebML,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_10.html
+2026-03-10,Google Chrome,Google,CVE-2026-3914,high,,146.0.7680.71,Chrome 146.0.7680.71,Integer overflow in WebML,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_10.html
+2026-03-10,Google Chrome,Google,CVE-2026-3913,critical,,146.0.7680.71,Chrome 146.0.7680.71,Heap buffer overflow in WebML,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_10.html
+2026-03-10,Firefox,Mozilla,CVE-2026-3847,high,,148.0.2,MFSA 2026-19,Memory safety bugs fixed in Firefox 148.0.2,https://www.mozilla.org/en-US/security/advisories/mfsa2026-19/
+2026-03-10,Firefox,Mozilla,CVE-2026-3846,high,,148.0.2,MFSA 2026-19,Same-origin policy bypass in the CSS Parsing and Computation component,https://www.mozilla.org/en-US/security/advisories/mfsa2026-19/
+2026-03-10,Firefox,Mozilla,CVE-2026-3845,high,,148.0.2,MFSA 2026-19,Heap buffer overflow in the Audio/Video: Playback component in Firefox for Android,https://www.mozilla.org/en-US/security/advisories/mfsa2026-19/
+2026-03-09,KeePassXC,KeePassXC,CVE-2026-4158,medium,,2.7.12,GHSA-4gr2-cr97-q9fx,ZDI-CAN-29156: OpenSSL config exploitation,https://github.com/keepassxreboot/keepassxc/security/advisories/GHSA-4gr2-cr97-q9fx
+2026-03-03,Google Chrome,Google,CVE-2026-3545,high,,145.0.7632.159,Chrome 145.0.7632.159,Insufficient data validation in Navigation,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop.html
+2026-03-03,Google Chrome,Google,CVE-2026-3544,high,,145.0.7632.159,Chrome 145.0.7632.159,Heap buffer overflow in WebCodecs,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop.html
+2026-03-03,Google Chrome,Google,CVE-2026-3543,high,,145.0.7632.159,Chrome 145.0.7632.159,Inappropriate implementation in V8,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop.html
+2026-03-03,Google Chrome,Google,CVE-2026-3542,high,,145.0.7632.159,Chrome 145.0.7632.159,Inappropriate implementation in WebAssembly,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop.html
+2026-03-03,Google Chrome,Google,CVE-2026-3541,high,,145.0.7632.159,Chrome 145.0.7632.159,Inappropriate implementation in CSS,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop.html
+2026-03-03,Google Chrome,Google,CVE-2026-3540,high,,145.0.7632.159,Chrome 145.0.7632.159,Inappropriate implementation in WebAudio,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop.html
+2026-03-03,Google Chrome,Google,CVE-2026-3538,critical,,145.0.7632.159,Chrome 145.0.7632.159,Integer overflow in Skia,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop.html
+2026-03-03,Google Chrome,Google,CVE-2026-3537,critical,,145.0.7632.159,Chrome 145.0.7632.159,Object lifecycle issue in PowerVR,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop.html
+2026-03-03,Google Chrome,Google,CVE-2026-3536,critical,,145.0.7632.159,Chrome 145.0.7632.159,Integer overflow in ANGLE,https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop.html
