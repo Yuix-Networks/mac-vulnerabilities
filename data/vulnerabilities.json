@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-11",
+  "product": "Zed",
+  "vendor": "Zed Industries",
+  "id": "GHSA-v428-q8gr-cfpg",
+  "severity": "high",
+  "exploited": "",
+  "fixed_in": "1.3.5",
+  "advisory": "GHSA-v428-q8gr-cfpg",
+  "title": "Zed Agent Remote Code Execution via Malicious Configuration and Symlink Bypass",
+  "url": "https://github.com/zed-industries/zed/security/advisories/GHSA-v428-q8gr-cfpg"
+ },
+ {
   "date": "2026-12-08",
   "product": "Visual Studio Code",
   "vendor": "Microsoft",

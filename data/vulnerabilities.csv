@@ -1,4 +1,5 @@
 date,product,vendor,id,severity,exploited,fixed_in,advisory,title,url
+2026-12-11,Zed,Zed Industries,GHSA-v428-q8gr-cfpg,high,,1.3.5,GHSA-v428-q8gr-cfpg,Zed Agent Remote Code Execution via Malicious Configuration and Symlink Bypass,https://github.com/zed-industries/zed/security/advisories/GHSA-v428-q8gr-cfpg
 2026-12-08,Visual Studio Code,Microsoft,CVE-2026-145694,high,,1.149.1,GHSA-r9cv-jv78-67q5,Information Disclosure via Unescaped Filename in Markdown Preview Error Page,https://github.com/microsoft/vscode/security/advisories/GHSA-r9cv-jv78-67q5
 2026-12-08,Visual Studio Code,Microsoft,CVE-2026-139932,high,,1.149.1,GHSA-79rc-jp25-34c5,Agent network policy bypass for reserved localhost subdomains,https://github.com/microsoft/vscode/security/advisories/GHSA-79rc-jp25-34c5
 2026-12-08,Visual Studio Code,Microsoft,CVE-2026-139931,high,,1.149.1,GHSA-x468-fqwv-r2vp,Remote Code Execution via Untrusted Shell Environment in Terminal Suggestions,https://github.com/microsoft/vscode/security/advisories/GHSA-x468-fqwv-r2vp
