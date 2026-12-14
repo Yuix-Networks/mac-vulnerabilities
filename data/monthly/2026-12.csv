@@ -1,4 +1,722 @@
 date,product,vendor,id,severity,exploited,fixed_in,advisory,title,url
+2026-12-14,macOS,Apple,CVE-2026-145442,,,Golden Gate 27.3,macOS Golden Gate 27.3,Security: An app may bypass Gatekeeper checks,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145441,,,Golden Gate 27.3,macOS Golden Gate 27.3,AppleAVD: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145439,,,Golden Gate 27.3,macOS Golden Gate 27.3,CoreSpeech: An app may be able to bypass Privacy preferences,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145436,,,Golden Gate 27.3,macOS Golden Gate 27.3,CoreAnimation: An app may be able to capture a user's screen,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145430,,,Golden Gate 27.3,macOS Golden Gate 27.3,Model I/O: Processing a maliciously crafted file may lead to unexpected app termination,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145427,,,Golden Gate 27.3,macOS Golden Gate 27.3,Audio: Processing a maliciously crafted audio file may lead to memory corruption,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145426,,,Golden Gate 27.3,macOS Golden Gate 27.3,AVEVideoEncoder: An app may be able to cause unexpected system termination or write kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145424,,,Golden Gate 27.3,macOS Golden Gate 27.3,WebKit: A malicious website may exfiltrate data cross-origin,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145421,,,Golden Gate 27.3,macOS Golden Gate 27.3,Secure Exclaves: An attacker may be able to elevate their privileges,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145420,,,Golden Gate 27.3,macOS Golden Gate 27.3,libcryptex: An app may be able to cause unexpected process termination or disclose process memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145417,,,Golden Gate 27.3,macOS Golden Gate 27.3,Spotlight: An app may be able to access sensitive user data,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145416,,,Golden Gate 27.3,macOS Golden Gate 27.3,WebKit: Maliciously crafted web content may violate iframe sandboxing policy,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145415,,,Golden Gate 27.3,macOS Golden Gate 27.3,BOM: Processing a maliciously crafted file may lead to heap corruption,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145412,,,Golden Gate 27.3,macOS Golden Gate 27.3,ColorSync: Processing a maliciously crafted file may result in unexpected app termination or disclosure of process memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145411,,,Golden Gate 27.3,macOS Golden Gate 27.3,MediaRemote: A sandboxed app may be able to access the System Keychain,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145410,,,Golden Gate 27.3,macOS Golden Gate 27.3,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145409,,,Golden Gate 27.3,macOS Golden Gate 27.3,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145407,,,Golden Gate 27.3,macOS Golden Gate 27.3,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145406,,,Golden Gate 27.3,macOS Golden Gate 27.3,WebKit: An app may be able to read sensitive location information,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145405,,,Golden Gate 27.3,macOS Golden Gate 27.3,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145404,,,Golden Gate 27.3,macOS Golden Gate 27.3,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145403,,,Golden Gate 27.3,macOS Golden Gate 27.3,Kernel: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145402,,,Golden Gate 27.3,macOS Golden Gate 27.3,Secure Exclaves: An attacker that has already achieved kernel code execution may be able to bypass kernel memory protections,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145401,,,Golden Gate 27.3,macOS Golden Gate 27.3,BackBoardServices: An unprivileged app may be able to log keystrokes in other apps including those using secure input mode,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145400,,,Golden Gate 27.3,macOS Golden Gate 27.3,CoreMedia: Processing a maliciously crafted media file may lead to disclosure of process memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145398,,,Golden Gate 27.3,macOS Golden Gate 27.3,CoreGraphics: Processing maliciously crafted web content may result in the disclosure of process memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145397,,,Golden Gate 27.3,macOS Golden Gate 27.3,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145396,,,Golden Gate 27.3,macOS Golden Gate 27.3,Secure Exclaves: An attacker that has already achieved kernel code execution may be able to bypass kernel memory protections,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145393,,,Golden Gate 27.3,macOS Golden Gate 27.3,CUPS: A remote user may cause an unexpected app termination or arbitrary code execution,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145392,,,Golden Gate 27.3,macOS Golden Gate 27.3,HFS: Mounting a maliciously crafted disk image may cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145391,,,Golden Gate 27.3,macOS Golden Gate 27.3,HFS: A local user may be able to cause unexpected system termination or read kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145390,,,Golden Gate 27.3,macOS Golden Gate 27.3,udf: Mounting a maliciously crafted disk image may cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145389,,,Golden Gate 27.3,macOS Golden Gate 27.3,Xsan: Connecting to a malicious Xsan server may cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145387,,,Golden Gate 27.3,macOS Golden Gate 27.3,SMB: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145386,,,Golden Gate 27.3,macOS Golden Gate 27.3,AppKit: An app may be able to access sensitive user data,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145385,,,Golden Gate 27.3,macOS Golden Gate 27.3,Apple Software Restore: A malicious app may be able to break out of its sandbox,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145383,,,Golden Gate 27.3,macOS Golden Gate 27.3,Wi-Fi: An app may be able to read sensitive location information,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145381,,,Golden Gate 27.3,macOS Golden Gate 27.3,Remote Management: An app may be able to gain root privileges,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145380,,,Golden Gate 27.3,macOS Golden Gate 27.3,udf: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145379,,,Golden Gate 27.3,macOS Golden Gate 27.3,udf: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145378,,,Golden Gate 27.3,macOS Golden Gate 27.3,fsck_msdos: Mounting a maliciously crafted disk image may cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145377,,,Golden Gate 27.3,macOS Golden Gate 27.3,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145376,,,Golden Gate 27.3,macOS Golden Gate 27.3,APFS: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-145375,,,Golden Gate 27.3,macOS Golden Gate 27.3,DesktopServices: A malicious app may be able to delete files for which it does not have privileges,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132557,,,Golden Gate 27.3,macOS Golden Gate 27.3,SMB: An app may be able to cause unexpected system termination or read kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132556,,,Golden Gate 27.3,macOS Golden Gate 27.3,CUPS: An app may be able to cause a denial-of-service,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132555,,,Golden Gate 27.3,macOS Golden Gate 27.3,IOThunderboltFamily: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132554,,,Golden Gate 27.3,macOS Golden Gate 27.3,App Store: An app may be able to elevate privileges,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132553,,,Golden Gate 27.3,macOS Golden Gate 27.3,Model I/O: An app may be able to cause a denial-of-service,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132552,,,Golden Gate 27.3,macOS Golden Gate 27.3,Model I/O: A remote attacker may be able to cause a denial-of-service,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132551,,,Golden Gate 27.3,macOS Golden Gate 27.3,Model I/O: A remote attacker may be able to cause a denial-of-service,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132549,,,Golden Gate 27.3,macOS Golden Gate 27.3,BOM: Extracting a maliciously crafted archive may lead to unexpected modification of file permissions,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132546,,,Golden Gate 27.3,macOS Golden Gate 27.3,ImageIO: A remote attacker may be able to cause unexpected app termination,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132544,,,Golden Gate 27.3,macOS Golden Gate 27.3,GPUTools: Unpacking a maliciously crafted archive may lead to unexpected app termination or arbitrary code execution,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132543,,,Golden Gate 27.3,macOS Golden Gate 27.3,GPUTools: Unpacking a maliciously crafted archive may lead to unexpected app termination or arbitrary code execution,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132542,,,Golden Gate 27.3,macOS Golden Gate 27.3,GPUTools: An app may be able to cause a denial-of-service,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132539,,,Golden Gate 27.3,macOS Golden Gate 27.3,CoreIO: A malicious USB device may be able to cause unexpected system termination or read kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132537,,,Golden Gate 27.3,macOS Golden Gate 27.3,Kernel: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132534,,,Golden Gate 27.3,macOS Golden Gate 27.3,Kernel: A remote attacker may be able to cause unexpected system termination,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132533,,,Golden Gate 27.3,macOS Golden Gate 27.3,AVEVideoEncoder: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132531,,,Golden Gate 27.3,macOS Golden Gate 27.3,CoreMedia Playback: Processing a maliciously crafted media file may lead to disclosure of process memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132530,,,Golden Gate 27.3,macOS Golden Gate 27.3,ImageIO: Processing a maliciously crafted image may result in disclosure of process memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132528,,,Golden Gate 27.3,macOS Golden Gate 27.3,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132527,,,Golden Gate 27.3,macOS Golden Gate 27.3,Mail: The sender of an email may be able to determine the IP address of the recipient,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132526,,,Golden Gate 27.3,macOS Golden Gate 27.3,Wi-Fi: An attacker in physical proximity may be able to corrupt process memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132525,,,Golden Gate 27.3,macOS Golden Gate 27.3,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132524,,,Golden Gate 27.3,macOS Golden Gate 27.3,BOM: Processing a maliciously crafted file may lead to unexpected app termination or corrupt process memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132522,,,Golden Gate 27.3,macOS Golden Gate 27.3,WebKit: Processing maliciously crafted web content may result in the disclosure of process memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132521,,,Golden Gate 27.3,macOS Golden Gate 27.3,WebKit Storage: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132520,,,Golden Gate 27.3,macOS Golden Gate 27.3,WebKit Storage: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132519,,,Golden Gate 27.3,macOS Golden Gate 27.3,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132518,,,Golden Gate 27.3,macOS Golden Gate 27.3,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132517,,,Golden Gate 27.3,macOS Golden Gate 27.3,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132515,,,Golden Gate 27.3,macOS Golden Gate 27.3,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132514,,,Golden Gate 27.3,macOS Golden Gate 27.3,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132513,,,Golden Gate 27.3,macOS Golden Gate 27.3,WebRTC: Processing maliciously crafted web content may result in the disclosure of process memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132512,,,Golden Gate 27.3,macOS Golden Gate 27.3,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132511,,,Golden Gate 27.3,macOS Golden Gate 27.3,CoreUI: Processing a maliciously crafted file may lead to unexpected app termination or corrupt process memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132510,,,Golden Gate 27.3,macOS Golden Gate 27.3,FaceTime: An app may be able to access sensitive user data,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132509,,,Golden Gate 27.3,macOS Golden Gate 27.3,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132508,,,Golden Gate 27.3,macOS Golden Gate 27.3,Logging: An attacker may be able to cause unexpected system termination or read kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132491,,,Golden Gate 27.3,macOS Golden Gate 27.3,Kernel: Connecting to a malicious NFS server may lead to kernel memory corruption,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132490,,,Golden Gate 27.3,macOS Golden Gate 27.3,AVEVideoEncoder: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132488,,,Golden Gate 27.3,macOS Golden Gate 27.3,Shortcuts: An app may be able to access sensitive user data,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132487,,,Golden Gate 27.3,macOS Golden Gate 27.3,Xsan: An app may be able to disclose kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132486,,,Golden Gate 27.3,macOS Golden Gate 27.3,libxpc: A malicious app may be able to break out of its sandbox,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132485,,,Golden Gate 27.3,macOS Golden Gate 27.3,AVEVideoEncoder: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132484,,,Golden Gate 27.3,macOS Golden Gate 27.3,CoreServices: An app may bypass Gatekeeper checks,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132483,,,Golden Gate 27.3,macOS Golden Gate 27.3,Compute Graph: Processing a maliciously crafted file may lead to unexpected app termination or corrupt process memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132480,,,Golden Gate 27.3,macOS Golden Gate 27.3,LibreSSL: An attacker in a privileged network position may intercept SSL/TLS connections,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132477,,,Golden Gate 27.3,macOS Golden Gate 27.3,Remote Management: An attacker on the network may be able to authenticate to Remote Management without valid credentials,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132474,,,Golden Gate 27.3,macOS Golden Gate 27.3,Feedback Assistant: Authentication credentials may be sent to a server on another origin,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132473,,,Golden Gate 27.3,macOS Golden Gate 27.3,OpenSSH: A remote attacker may be able to cause arbitrary code execution,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132470,,,Golden Gate 27.3,macOS Golden Gate 27.3,Compression: An app may be able to disclose kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132467,,,Golden Gate 27.3,macOS Golden Gate 27.3,CoreAccessories: An app may be able to cause unexpected system termination or corrupt process memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132466,,,Golden Gate 27.3,macOS Golden Gate 27.3,FaceTime: A malicious app may be able to break out of its sandbox,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132465,,,Golden Gate 27.3,macOS Golden Gate 27.3,Apple Neural Engine: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132464,,,Golden Gate 27.3,macOS Golden Gate 27.3,Bluetooth: An app may be able to gain root privileges,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132463,,,Golden Gate 27.3,macOS Golden Gate 27.3,Kernel: A remote attacker may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132460,,,Golden Gate 27.3,macOS Golden Gate 27.3,Kernel: A remote attacker may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132459,,,Golden Gate 27.3,macOS Golden Gate 27.3,ColorSync: Processing a maliciously crafted file may lead to unexpected app termination,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132458,,,Golden Gate 27.3,macOS Golden Gate 27.3,Notifications: An app may be able to access sensitive user data,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132457,,,Golden Gate 27.3,macOS Golden Gate 27.3,Crash Reporter: An app may be able to access sensitive user data,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132456,,,Golden Gate 27.3,macOS Golden Gate 27.3,Focus: An app may be able to access sensitive user data,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132454,,,Golden Gate 27.3,macOS Golden Gate 27.3,APFS: Mounting a maliciously crafted disk image may cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132453,,,Golden Gate 27.3,macOS Golden Gate 27.3,rsync: A remote attacker may be able to overwrite existing files,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132452,,,Golden Gate 27.3,macOS Golden Gate 27.3,WebKit Process Model: Processing maliciously crafted web content may disclose sensitive user information,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132450,,,Golden Gate 27.3,macOS Golden Gate 27.3,Shortcuts: A shortcut may be able to use sensitive data with certain actions without prompting the user,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132448,,,Golden Gate 27.3,macOS Golden Gate 27.3,Bluetooth: An app may gain unauthorized access to Bluetooth,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132447,,,Golden Gate 27.3,macOS Golden Gate 27.3,rapportd: An attacker on the local network may be able to cause unexpected system termination or corrupt process memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132445,,,Golden Gate 27.3,macOS Golden Gate 27.3,Game Center: An app may be able to access sensitive user data,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132444,,,Golden Gate 27.3,macOS Golden Gate 27.3,ReplayKit: An app may be able to capture a user's screen,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132443,,,Golden Gate 27.3,macOS Golden Gate 27.3,iCloud: An app may be able to access sensitive user data,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132442,,,Golden Gate 27.3,macOS Golden Gate 27.3,ImageIO: Processing a maliciously crafted image may lead to unexpected app termination,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132441,,,Golden Gate 27.3,macOS Golden Gate 27.3,Game Center: An app may be able to access sensitive user data,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132439,,,Golden Gate 27.3,macOS Golden Gate 27.3,Kernel: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132438,,,Golden Gate 27.3,macOS Golden Gate 27.3,CoreAudio: Processing maliciously crafted web content may result in the disclosure of process memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132437,,,Golden Gate 27.3,macOS Golden Gate 27.3,Photos Storage: An app may be able to bypass certain Privacy preferences,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132436,,,Golden Gate 27.3,macOS Golden Gate 27.3,Model I/O: Processing a maliciously crafted file may lead to unexpected app termination or arbitrary code execution,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132434,,,Golden Gate 27.3,macOS Golden Gate 27.3,Pro Res: An app may be able to cause unexpected system termination or corrupt process memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132430,,,Golden Gate 27.3,macOS Golden Gate 27.3,Software Update: An app may be able to modify protected parts of the file system,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132429,,,Golden Gate 27.3,macOS Golden Gate 27.3,Crash Reporter: An app may be able to gain root privileges,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132427,,,Golden Gate 27.3,macOS Golden Gate 27.3,AppleJPEG: Processing a maliciously crafted image may lead to unexpected app termination,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132426,,,Golden Gate 27.3,macOS Golden Gate 27.3,AppleJPEG: Processing a maliciously crafted image may lead to unexpected app termination,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132424,,,Golden Gate 27.3,macOS Golden Gate 27.3,AppleJPEG: Processing a maliciously crafted image may lead to unexpected app termination,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132421,,,Golden Gate 27.3,macOS Golden Gate 27.3,Security: An app may be able to cause unexpected system termination or corrupt process memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132420,,,Golden Gate 27.3,macOS Golden Gate 27.3,Spotlight: An app may be able to access sensitive user data,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132418,,,Golden Gate 27.3,macOS Golden Gate 27.3,CoreMedia: An app may be able to cause unexpected process termination or disclose process memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132416,,,Golden Gate 27.3,macOS Golden Gate 27.3,Kernel: An app may be able to determine kernel memory layout,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132415,,,Golden Gate 27.3,macOS Golden Gate 27.3,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132414,,,Golden Gate 27.3,macOS Golden Gate 27.3,Compression: An archive may be able to bypass Gatekeeper,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132411,,,Golden Gate 27.3,macOS Golden Gate 27.3,WebKit: Processing maliciously crafted web content may lead to unexpected behavior,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132410,,,Golden Gate 27.3,macOS Golden Gate 27.3,Analytics: A malicious app may be able to break out of its sandbox,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132409,,,Golden Gate 27.3,macOS Golden Gate 27.3,Kernel: An app may be able to gain root privileges,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132408,,,Golden Gate 27.3,macOS Golden Gate 27.3,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132407,,,Golden Gate 27.3,macOS Golden Gate 27.3,Siri: An app may be able to access protected user data,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132406,,,Golden Gate 27.3,macOS Golden Gate 27.3,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132404,,,Golden Gate 27.3,macOS Golden Gate 27.3,App Store: Processing maliciously crafted web content may lead to unexpected behavior,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132403,,,Golden Gate 27.3,macOS Golden Gate 27.3,CoreUI: Processing a maliciously crafted file may lead to unexpected app termination or corrupt process memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132402,,,Golden Gate 27.3,macOS Golden Gate 27.3,Storage: An app may be able to access sensitive user data,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132401,,,Golden Gate 27.3,macOS Golden Gate 27.3,CoreUI: Processing a maliciously crafted file may lead to unexpected app termination,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132400,,,Golden Gate 27.3,macOS Golden Gate 27.3,CoreUI: Parsing a maliciously crafted file may lead to an unexpected app termination,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132399,,,Golden Gate 27.3,macOS Golden Gate 27.3,Icons: Processing a maliciously crafted file may lead to unexpected app termination,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132386,,,Golden Gate 27.3,macOS Golden Gate 27.3,SceneKit: An app may be able to cause a denial-of-service,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132382,,,Golden Gate 27.3,macOS Golden Gate 27.3,Siri: An app may be able to modify protected parts of the file system,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132375,,,Golden Gate 27.3,macOS Golden Gate 27.3,Virtualization: An app may be able to cause a denial-of-service,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132374,,,Golden Gate 27.3,macOS Golden Gate 27.3,Safari Downloads: An app may bypass Gatekeeper checks,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132370,,,Golden Gate 27.3,macOS Golden Gate 27.3,LaunchServices: An app may be able to bypass Gatekeeper checks,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132369,,,Golden Gate 27.3,macOS Golden Gate 27.3,AppleMobileFileIntegrity: An app may be able to gain elevated privileges,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132368,,,Golden Gate 27.3,macOS Golden Gate 27.3,udf: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132367,,,Golden Gate 27.3,macOS Golden Gate 27.3,udf: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132366,,,Golden Gate 27.3,macOS Golden Gate 27.3,udf: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132365,,,Golden Gate 27.3,macOS Golden Gate 27.3,Xsan: A remote attacker may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132364,,,Golden Gate 27.3,macOS Golden Gate 27.3,AppleRAID: Mounting a malicious disk image may cause unexpected system termination,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132362,,,Golden Gate 27.3,macOS Golden Gate 27.3,Image Capture: An app may be able to break out of its sandbox,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132361,,,Golden Gate 27.3,macOS Golden Gate 27.3,WebKit: An attacker with arbitrary read and write capability may be able to bypass Pointer Authentication,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132360,,,Golden Gate 27.3,macOS Golden Gate 27.3,Spotlight: An app may be able to gain root privileges,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132358,,,Golden Gate 27.3,macOS Golden Gate 27.3,Wallpaper: An app may be able to access sensitive user data,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132357,,,Golden Gate 27.3,macOS Golden Gate 27.3,HFS: An app may be able to gain root privileges,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132356,,,Golden Gate 27.3,macOS Golden Gate 27.3,DiskArbitration: An app may be able to gain root privileges,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132355,,,Golden Gate 27.3,macOS Golden Gate 27.3,Virtualization: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132354,,,Golden Gate 27.3,macOS Golden Gate 27.3,Disk Utility: An app may be able to gain root privileges,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132353,,,Golden Gate 27.3,macOS Golden Gate 27.3,NSOpenPanel: An app may be able to access sensitive user data,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132352,,,Golden Gate 27.3,macOS Golden Gate 27.3,Kerberos: An attacker may be able to elevate their privileges,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132350,,,Golden Gate 27.3,macOS Golden Gate 27.3,Audio: An app may be able to disclose process memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132349,,,Golden Gate 27.3,macOS Golden Gate 27.3,Audio: Processing a maliciously crafted audio file may disclose restricted memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132348,,,Golden Gate 27.3,macOS Golden Gate 27.3,udf: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132346,,,Golden Gate 27.3,macOS Golden Gate 27.3,Spotlight: An app may be able to access sensitive user data,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132344,,,Golden Gate 27.3,macOS Golden Gate 27.3,IOGPUFamily: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132343,,,Golden Gate 27.3,macOS Golden Gate 27.3,AVEVideoEncoder: An app may be able to cause a denial-of-service,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132342,,,Golden Gate 27.3,macOS Golden Gate 27.3,NSOpenPanel: An app may be able to read and write files outside of its sandbox,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132339,,,Golden Gate 27.3,macOS Golden Gate 27.3,Model I/O: An app may be able to cause a denial-of-service,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132338,,,Golden Gate 27.3,macOS Golden Gate 27.3,Mail: An app may be able to access sensitive user data,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132337,,,Golden Gate 27.3,macOS Golden Gate 27.3,Audio: An app may be able to break out of its sandbox,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132336,,,Golden Gate 27.3,macOS Golden Gate 27.3,udf: A local user may be able to cause unexpected system termination or read kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132335,,,Golden Gate 27.3,macOS Golden Gate 27.3,Spotlight: A malicious app may be able to break out of its sandbox,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132334,,,Golden Gate 27.3,macOS Golden Gate 27.3,Kernel: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132333,,,Golden Gate 27.3,macOS Golden Gate 27.3,Kernel: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132332,,,Golden Gate 27.3,macOS Golden Gate 27.3,Disk Images: Mounting a maliciously crafted disk image may lead to disclosure of process memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132331,,,Golden Gate 27.3,macOS Golden Gate 27.3,sysdiagnose: An app may be able to gain root privileges,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132330,,,Golden Gate 27.3,macOS Golden Gate 27.3,Model I/O: Processing maliciously crafted web content may lead to an unexpected process termination,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132327,,,Golden Gate 27.3,macOS Golden Gate 27.3,Remote Management: A remote attacker may be able to cause unexpected app termination or heap corruption,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132325,,,Golden Gate 27.3,macOS Golden Gate 27.3,cd9660: An app may be able to cause unexpected system termination or write kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132324,,,Golden Gate 27.3,macOS Golden Gate 27.3,Model I/O: Processing a maliciously crafted 3D model may lead to memory corruption,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132323,,,Golden Gate 27.3,macOS Golden Gate 27.3,Model I/O: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132322,,,Golden Gate 27.3,macOS Golden Gate 27.3,HFS: An app may be able to cause unexpected system termination or write kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132320,,,Golden Gate 27.3,macOS Golden Gate 27.3,PackageKit: An app may be able to modify protected parts of the file system,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132318,,,Golden Gate 27.3,macOS Golden Gate 27.3,Model I/O: A remote attacker may be able to cause unexpected application termination or heap corruption,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132317,,,Golden Gate 27.3,macOS Golden Gate 27.3,Shortcuts: An app may be able to capture a user's screen,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132316,,,Golden Gate 27.3,macOS Golden Gate 27.3,Model I/O: An app may be able to cause a denial-of-service,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132314,,,Golden Gate 27.3,macOS Golden Gate 27.3,Model I/O: Processing a maliciously crafted file may result in unexpected app termination or disclosure of process memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132313,,,Golden Gate 27.3,macOS Golden Gate 27.3,Model I/O: Processing a maliciously crafted file may lead to unexpected app termination or corrupt process memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132312,,,Golden Gate 27.3,macOS Golden Gate 27.3,HFS: An app may be able to cause unexpected system termination or write kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132309,,,Golden Gate 27.3,macOS Golden Gate 27.3,Keychain Access: A local attacker may gain access to Keychain items,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132308,,,Golden Gate 27.3,macOS Golden Gate 27.3,Foundation: An app may be able to access protected user data,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132307,,,Golden Gate 27.3,macOS Golden Gate 27.3,AppleDouble: An app may be able to break out of its sandbox,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132306,,,Golden Gate 27.3,macOS Golden Gate 27.3,AirPort: An app may be able to overwrite arbitrary files,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132305,,,Golden Gate 27.3,macOS Golden Gate 27.3,RealityKit: Processing a maliciously crafted USD file may lead to an out-of-bounds write,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132304,,,Golden Gate 27.3,macOS Golden Gate 27.3,CFNetwork: A malicious app may be able to break out of its sandbox,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132301,,,Golden Gate 27.3,macOS Golden Gate 27.3,Music: An app may be able to access sensitive user data,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132298,,,Golden Gate 27.3,macOS Golden Gate 27.3,DesktopServices: An app may bypass Gatekeeper checks,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132292,,,Golden Gate 27.3,macOS Golden Gate 27.3,Remote Management: A remote attacker may be able to cause unexpected system termination,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132289,,,Golden Gate 27.3,macOS Golden Gate 27.3,DesktopServices: A maliciously crafted ZIP archive may bypass Gatekeeper checks,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-132288,,,Golden Gate 27.3,macOS Golden Gate 27.3,SMB: An app may bypass Gatekeeper checks,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-125350,,,Golden Gate 27.3,macOS Golden Gate 27.3,libxslt: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-114018,,,Golden Gate 27.3,macOS Golden Gate 27.3,Unmount Assistant: An app may be able to disclose process memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-114017,,,Golden Gate 27.3,macOS Golden Gate 27.3,LoginWindow: An app may be able to gain root privileges,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-114016,,,Golden Gate 27.3,macOS Golden Gate 27.3,Storage: An app may be able to access user-sensitive data,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-114014,,,Golden Gate 27.3,macOS Golden Gate 27.3,Screen Sharing: Connecting to a malicious VNC server may lead to unexpected app termination or heap corruption,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-114013,,,Golden Gate 27.3,macOS Golden Gate 27.3,SMB: An app may be able to break out of its sandbox,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-114009,,,Golden Gate 27.3,macOS Golden Gate 27.3,xar: Processing a maliciously crafted file may lead to heap corruption,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-114008,,,Golden Gate 27.3,macOS Golden Gate 27.3,IOSurfaceAccelerator: An app may be able to leak sensitive kernel state,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-114007,,,Golden Gate 27.3,macOS Golden Gate 27.3,Local Authentication: An app may be able to access sensitive user data,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-114006,,,Golden Gate 27.3,macOS Golden Gate 27.3,IOMobileFrameBuffer: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-114003,,,Golden Gate 27.3,macOS Golden Gate 27.3,PackageKit: An attacker may gain access to protected parts of the file system,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-114002,,,Golden Gate 27.3,macOS Golden Gate 27.3,PackageKit: An app may be able to modify protected parts of the file system,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-114001,,,Golden Gate 27.3,macOS Golden Gate 27.3,CoreGraphics: Processing a maliciously crafted file may lead to unexpected app termination,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-113999,,,Golden Gate 27.3,macOS Golden Gate 27.3,Model I/O: Processing a maliciously crafted USD file may lead to unexpected app termination,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-113998,,,Golden Gate 27.3,macOS Golden Gate 27.3,HFS: Processing a maliciously crafted disk image may lead to unexpected app termination,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-113996,,,Golden Gate 27.3,macOS Golden Gate 27.3,Setup Assistant: An app may be able to gain root privileges,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-113993,,,Golden Gate 27.3,macOS Golden Gate 27.3,NSOpenPanel: An app may be able to access sensitive user data,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-113992,,,Golden Gate 27.3,macOS Golden Gate 27.3,Messages: Processing a maliciously crafted file may lead to arbitrary javascript code execution,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-113990,,,Golden Gate 27.3,macOS Golden Gate 27.3,SceneKit: Processing a maliciously crafted file may lead to arbitrary code execution,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-113988,,,Golden Gate 27.3,macOS Golden Gate 27.3,WindowServer: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-113977,,,Golden Gate 27.3,macOS Golden Gate 27.3,SceneKit: Processing a maliciously crafted 3D model may lead to memory corruption,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-113975,,,Golden Gate 27.3,macOS Golden Gate 27.3,SceneKit: Processing a maliciously crafted file may lead to unexpected app termination or corrupt process memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-113974,,,Golden Gate 27.3,macOS Golden Gate 27.3,SceneKit: Processing a maliciously crafted file may lead to unexpected app termination or corrupt process memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-113973,,,Golden Gate 27.3,macOS Golden Gate 27.3,SceneKit: Processing a maliciously crafted 3D model may lead to memory corruption,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-113962,,,Golden Gate 27.3,macOS Golden Gate 27.3,RealityKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-113959,,,Golden Gate 27.3,macOS Golden Gate 27.3,Model I/O: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-113931,,,Golden Gate 27.3,macOS Golden Gate 27.3,mDNSResponder: Processing a maliciously crafted network packet may result in disclosure of process memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-113930,,,Golden Gate 27.3,macOS Golden Gate 27.3,CFNetwork: An app may be able to modify system trust settings,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-113929,,,Golden Gate 27.3,macOS Golden Gate 27.3,syslog: An app may be able to gain root privileges,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-113928,,,Golden Gate 27.3,macOS Golden Gate 27.3,APFS: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-113927,,,Golden Gate 27.3,macOS Golden Gate 27.3,IOHIDFamily: An app may be able to leak sensitive kernel state,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-113926,,,Golden Gate 27.3,macOS Golden Gate 27.3,Kernel: An app with arbitrary kernel read and write capability may be able to bypass Pointer Authentication,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-113925,,,Golden Gate 27.3,macOS Golden Gate 27.3,Bluetooth: An attacker on the local network may cause an unexpected app termination,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-113923,,,Golden Gate 27.3,macOS Golden Gate 27.3,Apple Neural Engine: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-113921,,,Golden Gate 27.3,macOS Golden Gate 27.3,Kernel: An app may be able to cause unexpected system termination or write kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-113920,,,Golden Gate 27.3,macOS Golden Gate 27.3,CoreAudio: An app may be able to cause unexpected system termination or corrupt process memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-113918,,,Golden Gate 27.3,macOS Golden Gate 27.3,Apple Neural Engine: An attacker may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-113917,,,Golden Gate 27.3,macOS Golden Gate 27.3,Performance Trace: An app may be able to gain root privileges,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-113916,,,Golden Gate 27.3,macOS Golden Gate 27.3,CoreMedia: Processing a maliciously crafted video file may lead to unexpected app termination,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-113893,,,Golden Gate 27.3,macOS Golden Gate 27.3,Model I/O: Processing a maliciously crafted USD file may lead to unexpected app termination,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-113892,,,Golden Gate 27.3,macOS Golden Gate 27.3,IOGPUFamily: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-113891,,,Golden Gate 27.3,macOS Golden Gate 27.3,libresolv: An attacker on the local network may be able to cause unexpected system termination or corrupt process memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-113890,,,Golden Gate 27.3,macOS Golden Gate 27.3,IOKit SCSI: Inserting a USB device that sends invalid messages may cause a kernel panic,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-113889,,,Golden Gate 27.3,macOS Golden Gate 27.3,exFAT: Processing a maliciously crafted ExFAT volume may lead to unexpected app termination,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-113888,,,Golden Gate 27.3,macOS Golden Gate 27.3,exFAT: An unprivileged user may be able to read restricted kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-113887,,,Golden Gate 27.3,macOS Golden Gate 27.3,Notes: An app may be able to access sensitive user data,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-113885,,,Golden Gate 27.3,macOS Golden Gate 27.3,Time Machine: An app may be able to gain root privileges,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-113884,,,Golden Gate 27.3,macOS Golden Gate 27.3,Bluetooth: An attacker in physical proximity may be able to read unauthorized files,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-113882,,,Golden Gate 27.3,macOS Golden Gate 27.3,ImageIO: Processing a maliciously crafted image may lead to unexpected app termination,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-112597,,,Golden Gate 27.3,macOS Golden Gate 27.3,Remote Control: An unprivileged user may be able to cause unexpected system termination or corrupt daemon memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-112592,,,Golden Gate 27.3,macOS Golden Gate 27.3,Bluetooth: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-112591,,,Golden Gate 27.3,macOS Golden Gate 27.3,Bluetooth: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-112590,,,Golden Gate 27.3,macOS Golden Gate 27.3,Heimdal: An app may be able to cause a denial-of-service,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-112589,,,Golden Gate 27.3,macOS Golden Gate 27.3,StorageKit: An app may be able to gain root privileges,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-112588,,,Golden Gate 27.3,macOS Golden Gate 27.3,Kernel: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-112587,,,Golden Gate 27.3,macOS Golden Gate 27.3,Xsan: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-112586,,,Golden Gate 27.3,macOS Golden Gate 27.3,Xsan: Connecting to a malicious Xsan server may cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-112584,,,Golden Gate 27.3,macOS Golden Gate 27.3,Kernel: An app may be able to disclose kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-112583,,,Golden Gate 27.3,macOS Golden Gate 27.3,IOGPUFamily: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-112581,,,Golden Gate 27.3,macOS Golden Gate 27.3,Kernel: An app may be able to disclose kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-112580,,,Golden Gate 27.3,macOS Golden Gate 27.3,Mail: A remote attacker may be able to cause a denial-of-service,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-112579,,,Golden Gate 27.3,macOS Golden Gate 27.3,CUPS: Adding a malicious printer on the local network may lead to arbitrary code execution,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-112578,,,Golden Gate 27.3,macOS Golden Gate 27.3,IOKit: An app may be able to gain root privileges,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-112411,,,Golden Gate 27.3,macOS Golden Gate 27.3,Compression: An app may be able to disclose kernel memory,https://support.apple.com/en-us/150143
+2026-12-14,macOS,Apple,CVE-2026-86982,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,CoreMedia: Processing a maliciously crafted image may lead to a denial-of-service,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-86869,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,ImageIO: Processing a maliciously crafted image may lead to unexpected app termination,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-84608,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,ImageIO: A remote attacker may be able to cause a denial-of-service,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-84557,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,CoreGraphics: Processing a maliciously crafted file may lead to a denial-of-service or potentially disclose memory contents,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-65394,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,ImageIO: An app may be able to cause a denial of service,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-65387,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,AppleFSCompression: An app may be able to disclose kernel memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-64706,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,ImageIO: Processing a maliciously crafted media file may lead to unexpected app termination or corrupt process memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-43761,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,AppleRAID: Mounting a malicious disk image may cause unexpected system termination,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-145426,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,AVEVideoEncoder: An app may be able to cause unexpected system termination or write kernel memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-145421,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Secure Exclaves: An attacker may be able to elevate their privileges,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-145419,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Accounts: An app may be able to access sensitive user data,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-145417,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Spotlight: An app may be able to access sensitive user data,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-145415,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,BOM: Processing a maliciously crafted file may lead to heap corruption,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-145412,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,ColorSync: Processing a maliciously crafted file may result in unexpected app termination or disclosure of process memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-145402,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Secure Exclaves: An attacker that has already achieved kernel code execution may be able to bypass kernel memory protections,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-145400,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,CoreMedia: Processing a maliciously crafted media file may lead to disclosure of process memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-145396,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Secure Exclaves: An attacker that has already achieved kernel code execution may be able to bypass kernel memory protections,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-145393,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,CUPS: A remote user may cause an unexpected app termination or arbitrary code execution,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-145392,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,HFS: Mounting a maliciously crafted disk image may cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-145391,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,HFS: A local user may be able to cause unexpected system termination or read kernel memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-145390,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,udf: Mounting a maliciously crafted disk image may cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-145389,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Xsan: Connecting to a malicious Xsan server may cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-145385,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Apple Software Restore: A malicious app may be able to break out of its sandbox,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-145383,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Wi-Fi: An app may be able to read sensitive location information,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-145381,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Remote Management: An app may be able to gain root privileges,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-145380,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,udf: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-145379,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,udf: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-145378,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,fsck_msdos: Mounting a maliciously crafted disk image may cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-145376,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,APFS: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-145375,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,DesktopServices: A malicious app may be able to delete files for which it does not have privileges,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132557,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,SMB: An app may be able to cause unexpected system termination or read kernel memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132556,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,CUPS: An app may be able to cause a denial-of-service,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132554,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,App Store: An app may be able to elevate privileges,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132553,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Model I/O: An app may be able to cause a denial-of-service,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132552,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Model I/O: A remote attacker may be able to cause a denial-of-service,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132551,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Model I/O: A remote attacker may be able to cause a denial-of-service,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132546,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,ImageIO: A remote attacker may be able to cause unexpected app termination,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132537,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Kernel: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132534,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Kernel: A remote attacker may be able to cause unexpected system termination,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132533,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,AVEVideoEncoder: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132531,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,CoreMedia Playback: Processing a maliciously crafted media file may lead to disclosure of process memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132511,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,CoreUI: Processing a maliciously crafted file may lead to unexpected app termination or corrupt process memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132508,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Logging: An attacker may be able to cause unexpected system termination or read kernel memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132491,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Kernel: Connecting to a malicious NFS server may lead to kernel memory corruption,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132490,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,AVEVideoEncoder: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132488,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Shortcuts: An app may be able to access sensitive user data,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132485,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,AVEVideoEncoder: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132484,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,CoreServices: An app may bypass Gatekeeper checks,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132474,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Feedback Assistant: Authentication credentials may be sent to a server on another origin,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132471,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Telephony: A remote attacker may be able to cause a denial-of-service,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132470,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Compression: An app may be able to disclose kernel memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132467,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,CoreAccessories: An app may be able to cause unexpected system termination or corrupt process memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132466,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,FaceTime: A malicious app may be able to break out of its sandbox,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132464,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Bluetooth: An app may be able to gain root privileges,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132460,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Kernel: A remote attacker may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132459,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,ColorSync: Processing a maliciously crafted file may lead to unexpected app termination,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132458,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Notifications: An app may be able to access sensitive user data,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132457,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Crash Reporter: An app may be able to access sensitive user data,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132456,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Focus: An app may be able to access sensitive user data,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132453,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,rsync: A remote attacker may be able to overwrite existing files,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132447,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,rapportd: An attacker on the local network may be able to cause unexpected system termination or corrupt process memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132445,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Game Center: An app may be able to access sensitive user data,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132444,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,ReplayKit: An app may be able to capture a user's screen,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132442,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,ImageIO: Processing a maliciously crafted image may lead to unexpected app termination,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132439,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Kernel: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132438,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,CoreAudio: Processing maliciously crafted web content may result in the disclosure of process memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132437,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Photos Storage: An app may be able to bypass certain Privacy preferences,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132436,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Model I/O: Processing a maliciously crafted file may lead to unexpected app termination or arbitrary code execution,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132434,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Pro Res: An app may be able to cause unexpected system termination or corrupt process memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132430,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Software Update: An app may be able to modify protected parts of the file system,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132429,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Crash Reporter: An app may be able to gain root privileges,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132427,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,AppleJPEG: Processing a maliciously crafted image may lead to unexpected app termination,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132426,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,AppleJPEG: Processing a maliciously crafted image may lead to unexpected app termination,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132424,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,AppleJPEG: Processing a maliciously crafted image may lead to unexpected app termination,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132421,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Security: An app may be able to cause unexpected system termination or corrupt process memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132418,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,CoreMedia: An app may be able to cause unexpected process termination or disclose process memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132416,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Kernel: An app may be able to determine kernel memory layout,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132414,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Compression: An archive may be able to bypass Gatekeeper,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132405,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,CoreMedia: Processing a maliciously crafted movie may result in the disclosure of process memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132404,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,App Store: Processing maliciously crafted web content may lead to unexpected behavior,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132403,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,CoreUI: Processing a maliciously crafted file may lead to unexpected app termination or corrupt process memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132402,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Storage: An app may be able to access sensitive user data,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132401,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,CoreUI: Processing a maliciously crafted file may lead to unexpected app termination,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132400,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,CoreUI: Parsing a maliciously crafted file may lead to an unexpected app termination,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132399,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Icons: Processing a maliciously crafted file may lead to unexpected app termination,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132387,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,mBoot: An attacker with physical access to a locked device may be able to view sensitive user information,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132386,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,SceneKit: An app may be able to cause a denial-of-service,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132370,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,LaunchServices: An app may be able to bypass Gatekeeper checks,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132368,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,udf: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132367,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,udf: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132366,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,udf: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132365,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Xsan: A remote attacker may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132362,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Image Capture: An app may be able to break out of its sandbox,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132360,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Spotlight: An app may be able to gain root privileges,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132358,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Wallpaper: An app may be able to access sensitive user data,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132357,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,HFS: An app may be able to gain root privileges,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132356,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,DiskArbitration: An app may be able to gain root privileges,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132355,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Kernel: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132354,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Disk Utility: An app may be able to gain root privileges,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132353,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,NSOpenPanel: An app may be able to access sensitive user data,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132352,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Kerberos: An attacker may be able to elevate their privileges,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132350,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Audio: An app may be able to disclose process memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132349,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Audio: Processing a maliciously crafted audio file may disclose restricted memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132348,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,udf: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132346,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Spotlight: An app may be able to access sensitive user data,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132344,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,IOGPUFamily: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132343,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,AVEVideoEncoder: An app may be able to cause a denial-of-service,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132342,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,NSOpenPanel: An app may be able to read and write files outside of its sandbox,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132339,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Model I/O: An app may be able to cause a denial-of-service,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132338,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Mail: An app may be able to access sensitive user data,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132337,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Audio: An app may be able to break out of its sandbox,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132336,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,udf: A local user may be able to cause unexpected system termination or read kernel memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132335,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Spotlight: A malicious app may be able to break out of its sandbox,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132334,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Kernel: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132331,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,sysdiagnose: An app may be able to gain root privileges,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132330,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Model I/O: Processing maliciously crafted web content may lead to an unexpected process termination,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132327,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Remote Management: A remote attacker may be able to cause unexpected app termination or heap corruption,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132325,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,cd9660: An app may be able to cause unexpected system termination or write kernel memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132324,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Model I/O: Processing a maliciously crafted 3D model may lead to memory corruption,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132323,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Model I/O: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132322,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,HFS: An app may be able to cause unexpected system termination or write kernel memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132320,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,PackageKit: An app may be able to modify protected parts of the file system,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132317,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Shortcuts: An app may be able to capture a user's screen,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132316,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Model I/O: An app may be able to cause a denial-of-service,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132314,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Model I/O: Processing a maliciously crafted file may result in unexpected app termination or disclosure of process memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132313,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Model I/O: Processing a maliciously crafted file may lead to unexpected app termination or corrupt process memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132312,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,HFS: An app may be able to cause unexpected system termination or write kernel memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132309,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Keychain Access: A local attacker may gain access to Keychain items,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132306,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,AirPort: An app may be able to overwrite arbitrary files,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132304,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,CFNetwork: A malicious app may be able to break out of its sandbox,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132298,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,DesktopServices: An app may bypass Gatekeeper checks,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132292,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Remote Management: A remote attacker may be able to cause unexpected system termination,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132289,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,DesktopServices: A maliciously crafted ZIP archive may bypass Gatekeeper checks,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-132288,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,SMB: An app may bypass Gatekeeper checks,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-114024,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Messages: An app may be able to access sensitive user data,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-114018,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Unmount Assistant: An app may be able to disclose process memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-114017,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,LoginWindow: An app may be able to gain root privileges,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-114016,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Storage: An app may be able to access user-sensitive data,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-114009,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,xar: Processing a maliciously crafted file may lead to heap corruption,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-114007,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Local Authentication: An app may be able to access sensitive user data,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-114003,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,PackageKit: An attacker may gain access to protected parts of the file system,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-114002,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,PackageKit: An app may be able to modify protected parts of the file system,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-114001,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,CoreGraphics: Processing a maliciously crafted file may lead to unexpected app termination,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-113998,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,HFS: Processing a maliciously crafted disk image may lead to unexpected app termination,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-113993,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,NSOpenPanel: An app may be able to access sensitive user data,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-113992,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Messages: Processing a maliciously crafted file may lead to arbitrary javascript code execution,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-113990,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,SceneKit: Processing a maliciously crafted file may lead to arbitrary code execution,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-113988,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,WindowServer: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-113980,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Installer: An app may bypass Gatekeeper checks,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-113977,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,SceneKit: Processing a maliciously crafted 3D model may lead to memory corruption,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-113975,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,SceneKit: Processing a maliciously crafted file may lead to unexpected app termination or corrupt process memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-113974,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,SceneKit: Processing a maliciously crafted file may lead to unexpected app termination or corrupt process memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-113973,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,SceneKit: Processing a maliciously crafted 3D model may lead to memory corruption,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-113931,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,mDNSResponder: Processing a maliciously crafted network packet may result in disclosure of process memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-113929,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,syslog: An app may be able to gain root privileges,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-113928,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,APFS: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-113927,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,IOHIDFamily: An app may be able to leak sensitive kernel state,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-113926,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Kernel: An app with arbitrary kernel read and write capability may be able to bypass Pointer Authentication,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-113925,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Bluetooth: An attacker on the local network may cause an unexpected app termination,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-113921,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Kernel: An app may be able to cause unexpected system termination or write kernel memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-113917,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Performance Trace: An app may be able to gain root privileges,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-113916,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,CoreMedia: Processing a maliciously crafted video file may lead to unexpected app termination,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-113894,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Photos Storage: An app may be able to access sensitive user data,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-113893,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Model I/O: Processing a maliciously crafted USD file may lead to unexpected app termination,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-113892,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,IOGPUFamily: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-113891,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,libresolv: An attacker on the local network may be able to cause unexpected system termination or corrupt process memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-113890,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,IOKit SCSI: Inserting a USB device that sends invalid messages may cause a kernel panic,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-113888,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,exFAT: An unprivileged user may be able to read restricted kernel memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-113887,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Notes: An app may be able to access sensitive user data,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-113885,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Time Machine: An app may be able to gain root privileges,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-113884,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Bluetooth: An attacker in physical proximity may be able to read unauthorized files,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-113882,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,ImageIO: Processing a maliciously crafted image may lead to unexpected app termination,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-112694,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Kernel: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-112674,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Power Services: An app may be able to gain root privileges,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-112597,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Remote Control: An unprivileged user may be able to cause unexpected system termination or corrupt daemon memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-112592,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Bluetooth: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-112591,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Bluetooth: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-112590,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Heimdal: An app may be able to cause a denial-of-service,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-112588,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Kernel: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-112587,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Xsan: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-112586,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Xsan: Connecting to a malicious Xsan server may cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-112584,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Kernel: An app may be able to disclose kernel memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-112583,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,IOGPUFamily: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-112581,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Kernel: An app may be able to disclose kernel memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-112580,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Mail: A remote attacker may be able to cause a denial-of-service,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-112579,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,CUPS: Adding a malicious printer on the local network may lead to arbitrary code execution,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-112578,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,IOKit: An app may be able to gain root privileges,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-112574,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Wallet: A malicious app may be able to break out of its sandbox,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-112573,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,GlobalPreferences: An app may be able to identify what other apps a user has installed,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-112549,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Kernel: An app may be able to cause unexpected system termination or write kernel memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-112490,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Kernel: An attacker on the local network may be able to cause a denial-of-service,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-112489,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Kernel: A remote attacker may be able to cause unexpected system termination,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-112463,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,ImageIO: Processing a maliciously crafted image may corrupt process memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-112461,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Model I/O: Processing a maliciously crafted 3D model may lead to memory corruption,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-112460,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Maps: An app may be able to access sensitive user data,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-112458,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Printing: A malicious app may be able to break out of its sandbox,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-112452,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,ImageIO: Processing a maliciously crafted image may result in disclosure of process memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-112450,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,ImageIO: Processing a maliciously crafted image may corrupt process memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-112445,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,libxpc: An app may be able to gain root privileges,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-112439,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,AirPlay: An app may be able to gain root privileges,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-112436,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,LaunchServices: An app may be able to break out of its sandbox,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-112435,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,ImageIO: Processing a maliciously crafted image may lead to unexpected process termination,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-112431,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,SharedFileList: An app may be able to gain root privileges,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-112420,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,Photos Storage: An app may be able to access sensitive user data,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-112419,,,Tahoe 26.7.4,macOS Tahoe 26.7.4,ImageIO: Processing a maliciously crafted image may result in disclosure of process memory,https://support.apple.com/en-us/150144
+2026-12-14,macOS,Apple,CVE-2026-86869,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,ImageIO: Processing a maliciously crafted image may lead to unexpected app termination,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-84608,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,ImageIO: A remote attacker may be able to cause a denial-of-service,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-84557,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,CoreGraphics: Processing a maliciously crafted file may lead to a denial-of-service or potentially disclose memory contents,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-65387,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,AppleFSCompression: An app may be able to disclose kernel memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-65386,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Audio: An app may be able to access sensitive user data,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-43761,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,AppleRAID: Mounting a malicious disk image may cause unexpected system termination,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-145426,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,AVEVideoEncoder: An app may be able to cause unexpected system termination or write kernel memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-145421,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Secure Exclaves: An attacker may be able to elevate their privileges,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-145419,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Accounts: An app may be able to access sensitive user data,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-145417,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Spotlight: An app may be able to access sensitive user data,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-145415,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,BOM: Processing a maliciously crafted file may lead to heap corruption,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-145402,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Secure Exclaves: An attacker that has already achieved kernel code execution may be able to bypass kernel memory protections,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-145400,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,CoreMedia: Processing a maliciously crafted media file may lead to disclosure of process memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-145396,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Secure Exclaves: An attacker that has already achieved kernel code execution may be able to bypass kernel memory protections,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-145393,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,CUPS: A remote user may cause an unexpected app termination or arbitrary code execution,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-145392,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,HFS: Mounting a maliciously crafted disk image may cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-145391,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,HFS: A local user may be able to cause unexpected system termination or read kernel memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-145390,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,udf: Mounting a maliciously crafted disk image may cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-145389,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Xsan: Connecting to a malicious Xsan server may cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-145385,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Apple Software Restore: A malicious app may be able to break out of its sandbox,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-145383,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Wi-Fi: An app may be able to read sensitive location information,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-145381,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Remote Management: An app may be able to gain root privileges,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-145380,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,udf: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-145379,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,udf: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-145378,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,fsck_msdos: Mounting a maliciously crafted disk image may cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-145376,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,APFS: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-145375,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,DesktopServices: A malicious app may be able to delete files for which it does not have privileges,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132557,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,SMB: An app may be able to cause unexpected system termination or read kernel memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132556,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,CUPS: An app may be able to cause a denial-of-service,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132553,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Model I/O: An app may be able to cause a denial-of-service,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132552,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Model I/O: A remote attacker may be able to cause a denial-of-service,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132551,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Model I/O: A remote attacker may be able to cause a denial-of-service,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132546,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,ImageIO: A remote attacker may be able to cause unexpected app termination,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132537,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Kernel: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132534,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Kernel: A remote attacker may be able to cause unexpected system termination,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132533,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,AVEVideoEncoder: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132531,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,CoreMedia Playback: Processing a maliciously crafted media file may lead to disclosure of process memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132511,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,CoreUI: Processing a maliciously crafted file may lead to unexpected app termination or corrupt process memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132508,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Logging: An attacker may be able to cause unexpected system termination or read kernel memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132491,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Kernel: Connecting to a malicious NFS server may lead to kernel memory corruption,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132490,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,AVEVideoEncoder: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132488,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Shortcuts: An app may be able to access sensitive user data,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132485,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,AVEVideoEncoder: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132484,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,CoreServices: An app may bypass Gatekeeper checks,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132474,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Feedback Assistant: Authentication credentials may be sent to a server on another origin,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132471,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Telephony: A remote attacker may be able to cause a denial-of-service,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132470,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Compression: An app may be able to disclose kernel memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132467,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,CoreAccessories: An app may be able to cause unexpected system termination or corrupt process memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132466,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,FaceTime: A malicious app may be able to break out of its sandbox,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132460,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Kernel: A remote attacker may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132459,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,ColorSync: Processing a maliciously crafted file may lead to unexpected app termination,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132458,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Notifications: An app may be able to access sensitive user data,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132457,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Crash Reporter: An app may be able to access sensitive user data,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132456,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Focus: An app may be able to access sensitive user data,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132453,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,rsync: A remote attacker may be able to overwrite existing files,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132447,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,rapportd: An attacker on the local network may be able to cause unexpected system termination or corrupt process memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132445,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Game Center: An app may be able to access sensitive user data,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132444,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,ReplayKit: An app may be able to capture a user's screen,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132442,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,ImageIO: Processing a maliciously crafted image may lead to unexpected app termination,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132439,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Kernel: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132438,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,CoreAudio: Processing maliciously crafted web content may result in the disclosure of process memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132437,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Photos Storage: An app may be able to bypass certain Privacy preferences,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132436,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Model I/O: Processing a maliciously crafted file may lead to unexpected app termination or arbitrary code execution,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132434,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Pro Res: An app may be able to cause unexpected system termination or corrupt process memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132430,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Software Update: An app may be able to modify protected parts of the file system,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132429,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Kernel: An app may be able to gain root privileges,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132427,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,AppleJPEG: Processing a maliciously crafted image may lead to unexpected app termination,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132426,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,AppleJPEG: Processing a maliciously crafted image may lead to unexpected app termination,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132424,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,AppleJPEG: Processing a maliciously crafted image may lead to unexpected app termination,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132421,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Security: An app may be able to cause unexpected system termination or corrupt process memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132418,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,CoreMedia: An app may be able to cause unexpected process termination or disclose process memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132416,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Kernel: An app may be able to determine kernel memory layout,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132404,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,App Store: Processing maliciously crafted web content may lead to unexpected behavior,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132403,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,CoreUI: Processing a maliciously crafted file may lead to unexpected app termination or corrupt process memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132402,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Storage: An app may be able to access sensitive user data,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132401,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,CoreUI: Processing a maliciously crafted file may lead to unexpected app termination,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132400,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,CoreUI: Parsing a maliciously crafted file may lead to an unexpected app termination,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132399,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Icons: Processing a maliciously crafted file may lead to unexpected app termination,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132387,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Kernel: An attacker with physical access to a locked device may be able to view sensitive user information,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132386,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,SceneKit: An app may be able to cause a denial-of-service,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132370,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,LaunchServices: An app may be able to bypass Gatekeeper checks,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132368,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,udf: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132367,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,udf: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132366,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,udf: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132365,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Xsan: A remote attacker may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132362,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Image Capture: An app may be able to break out of its sandbox,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132360,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Spotlight: An app may be able to gain root privileges,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132358,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Wallpaper: An app may be able to access sensitive user data,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132357,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,HFS: An app may be able to gain root privileges,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132356,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,DiskArbitration: An app may be able to gain root privileges,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132355,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Kernel: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132354,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Disk Utility: An app may be able to gain root privileges,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132353,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,NSOpenPanel: An app may be able to access sensitive user data,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132352,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Kerberos: An attacker may be able to elevate their privileges,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132350,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Audio: An app may be able to disclose process memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132349,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Audio: Processing a maliciously crafted audio file may disclose restricted memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132348,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,udf: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132346,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Spotlight: An app may be able to access sensitive user data,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132343,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,AVEVideoEncoder: An app may be able to cause a denial-of-service,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132342,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,NSOpenPanel: An app may be able to read and write files outside of its sandbox,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132339,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Model I/O: An app may be able to cause a denial-of-service,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132338,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Mail: An app may be able to access sensitive user data,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132337,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Audio: An app may be able to break out of its sandbox,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132336,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,udf: A local user may be able to cause unexpected system termination or read kernel memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132335,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Spotlight: A malicious app may be able to break out of its sandbox,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132334,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Kernel: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132330,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Model I/O: Processing maliciously crafted web content may lead to an unexpected process termination,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132327,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Remote Management: A remote attacker may be able to cause unexpected app termination or heap corruption,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132325,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,cd9660: An app may be able to cause unexpected system termination or write kernel memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132324,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Model I/O: Processing a maliciously crafted 3D model may lead to memory corruption,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132323,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Model I/O: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132322,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,HFS: An app may be able to cause unexpected system termination or write kernel memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132320,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,PackageKit: An app may be able to modify protected parts of the file system,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132316,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Model I/O: An app may be able to cause a denial-of-service,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132313,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Model I/O: Processing a maliciously crafted file may lead to unexpected app termination or corrupt process memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132312,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,HFS: An app may be able to cause unexpected system termination or write kernel memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132309,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Keychain Access: A local attacker may gain access to Keychain items,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132306,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,AirPort: An app may be able to overwrite arbitrary files,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132304,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,CFNetwork: A malicious app may be able to break out of its sandbox,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132298,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,DesktopServices: An app may bypass Gatekeeper checks,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132292,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Remote Management: A remote attacker may be able to cause unexpected system termination,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132289,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,DesktopServices: A maliciously crafted ZIP archive may bypass Gatekeeper checks,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-132288,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,SMB: An app may bypass Gatekeeper checks,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-114024,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Messages: An app may be able to access sensitive user data,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-114018,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Unmount Assistant: An app may be able to disclose process memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-114017,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,LoginWindow: An app may be able to gain root privileges,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-114016,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Storage: An app may be able to access user-sensitive data,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-114015,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,ImageIO: Processing a maliciously crafted image may lead to unexpected app termination,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-114009,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,xar: Processing a maliciously crafted file may lead to heap corruption,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-114007,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Local Authentication: An app may be able to access sensitive user data,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-114003,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,PackageKit: An attacker may gain access to protected parts of the file system,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-114002,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,PackageKit: An app may be able to modify protected parts of the file system,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-114001,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,CoreGraphics: Processing a maliciously crafted file may lead to unexpected app termination,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-113998,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,HFS: Processing a maliciously crafted disk image may lead to unexpected app termination,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-113993,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,NSOpenPanel: An app may be able to access sensitive user data,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-113992,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Messages: Processing a maliciously crafted file may lead to arbitrary javascript code execution,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-113990,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,SceneKit: Processing a maliciously crafted file may lead to arbitrary code execution,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-113988,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,WindowServer: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-113980,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Installer: An app may bypass Gatekeeper checks,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-113977,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,SceneKit: Processing a maliciously crafted 3D model may lead to memory corruption,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-113975,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,SceneKit: Processing a maliciously crafted file may lead to unexpected app termination or corrupt process memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-113974,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,SceneKit: Processing a maliciously crafted file may lead to unexpected app termination or corrupt process memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-113973,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,SceneKit: Processing a maliciously crafted 3D model may lead to memory corruption,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-113931,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,mDNSResponder: Processing a maliciously crafted network packet may result in disclosure of process memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-113929,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,syslog: An app may be able to gain root privileges,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-113928,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,APFS: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-113926,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Kernel: An app with arbitrary kernel read and write capability may be able to bypass Pointer Authentication,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-113925,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Bluetooth: An attacker on the local network may cause an unexpected app termination,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-113921,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Kernel: An app may be able to cause unexpected system termination or write kernel memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-113920,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,CoreAudio: An app may be able to cause unexpected system termination or corrupt process memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-113917,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Performance Trace: An app may be able to gain root privileges,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-113916,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,CoreMedia: Processing a maliciously crafted video file may lead to unexpected app termination,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-113894,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Photos Storage: An app may be able to access sensitive user data,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-113893,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Model I/O: Processing a maliciously crafted USD file may lead to unexpected app termination,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-113892,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,IOGPUFamily: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-113891,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,libresolv: An attacker on the local network may be able to cause unexpected system termination or corrupt process memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-113890,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,IOKit SCSI: Inserting a USB device that sends invalid messages may cause a kernel panic,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-113888,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,exFAT: An unprivileged user may be able to read restricted kernel memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-113887,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Notes: An app may be able to access sensitive user data,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-113885,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Time Machine: An app may be able to gain root privileges,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-113884,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Bluetooth: An attacker in physical proximity may be able to read unauthorized files,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-113882,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,ImageIO: Processing a maliciously crafted image may lead to unexpected app termination,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112694,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Kernel: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112674,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Power Services: An app may be able to gain root privileges,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112667,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,ImageIO: Processing a maliciously crafted image may corrupt process memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112664,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,ImageIO: Processing a maliciously crafted image may result in memory corruption,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112663,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,GPU Drivers: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112661,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,ImageIO: Processing a maliciously crafted image may result in memory corruption,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112657,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Kernel: An app may be able to disclose kernel memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112650,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,ImageIO: Processing a maliciously crafted image may result in memory corruption,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112649,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,ImageIO: Processing a maliciously crafted image may result in memory corruption,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112648,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,ImageIO: Processing a maliciously crafted image may result in disclosure of process memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112645,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,ImageIO: Processing a maliciously crafted image may result in memory corruption,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112644,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,ImageIO: Processing a maliciously crafted image may result in memory corruption,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112641,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,ImageIO: Processing a maliciously crafted image may lead to unexpected app termination,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112636,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,ImageIO: Processing a maliciously crafted image may result in disclosure of process memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112631,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,ImageIO: Processing a maliciously crafted image may result in disclosure of process memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112592,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Bluetooth: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112591,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Bluetooth: An app may be able to cause unexpected system termination,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112590,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Heimdal: An app may be able to cause a denial-of-service,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112588,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Kernel: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112587,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Xsan: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112586,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Xsan: Connecting to a malicious Xsan server may cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112584,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Kernel: An app may be able to disclose kernel memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112583,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,IOGPUFamily: An app may be able to cause unexpected system termination or corrupt kernel memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112581,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Kernel: An app may be able to disclose kernel memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112580,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Mail: A remote attacker may be able to cause a denial-of-service,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112579,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,CUPS: Adding a malicious printer on the local network may lead to arbitrary code execution,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112578,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,IOKit: An app may be able to gain root privileges,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112574,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Wallet: A malicious app may be able to break out of its sandbox,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112573,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,GlobalPreferences: An app may be able to identify what other apps a user has installed,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112549,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Kernel: An app may be able to cause unexpected system termination or write kernel memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112528,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Audio: An attacker on the local network may be able to disclose process memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112527,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Audio: An app may be able to cause unexpected process termination or disclose process memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112509,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,ImageIO: Processing a maliciously crafted image may result in disclosure of process memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112490,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Kernel: An attacker on the local network may be able to cause a denial-of-service,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112489,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Kernel: A remote attacker may be able to cause unexpected system termination,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112463,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,ImageIO: Processing a maliciously crafted image may corrupt process memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112461,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Model I/O: Processing a maliciously crafted 3D model may lead to memory corruption,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112460,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Maps: An app may be able to access sensitive user data,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112458,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Printing: A malicious app may be able to break out of its sandbox,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112452,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,ImageIO: Processing a maliciously crafted image may result in disclosure of process memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112450,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,ImageIO: Processing a maliciously crafted image may corrupt process memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112445,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,libxpc: An app may be able to gain root privileges,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112439,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,AirPlay: An app may be able to gain root privileges,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112436,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,LaunchServices: An app may be able to break out of its sandbox,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112435,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,ImageIO: Processing a maliciously crafted image may lead to unexpected process termination,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112431,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,SharedFileList: An app may be able to gain root privileges,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112422,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Audio: An app may be able to cause unexpected system termination or corrupt process memory,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112420,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Photos Storage: An app may be able to access sensitive user data,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-112412,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,APFS: An app may be able to cause unexpected system termination or write kernel memory,https://support.apple.com/en-us/150145
+2026-12-14,Xcode,Apple,CVE-2026-145433,,,27.3,Xcode 27.3,CoreDevice: An application may be able to access restricted files,https://support.apple.com/en-us/150150
+2026-12-14,Xcode,Apple,CVE-2026-132384,,,27.3,Xcode 27.3,Xcode Cloud: Authentication credentials may be sent to a server on another origin,https://support.apple.com/en-us/150150
+2026-12-14,Xcode,Apple,CVE-2026-132383,,,27.3,Xcode 27.3,Xcode: Cloning a maliciously crafted repository may result in remote code execution,https://support.apple.com/en-us/150150
+2026-12-14,Safari,Apple,CVE-2026-145424,,,27.3,Safari 27.3,WebKit: A malicious website may exfiltrate data cross-origin,https://support.apple.com/en-us/150149
+2026-12-14,Safari,Apple,CVE-2026-145416,,,27.3,Safari 27.3,WebKit: Maliciously crafted web content may violate iframe sandboxing policy,https://support.apple.com/en-us/150149
+2026-12-14,Safari,Apple,CVE-2026-145410,,,27.3,Safari 27.3,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/150149
+2026-12-14,Safari,Apple,CVE-2026-145409,,,27.3,Safari 27.3,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/150149
+2026-12-14,Safari,Apple,CVE-2026-145407,,,27.3,Safari 27.3,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/150149
+2026-12-14,Safari,Apple,CVE-2026-145406,,,27.3,Safari 27.3,WebKit: An app may be able to read sensitive location information,https://support.apple.com/en-us/150149
+2026-12-14,Safari,Apple,CVE-2026-145405,,,27.3,Safari 27.3,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/150149
+2026-12-14,Safari,Apple,CVE-2026-145404,,,27.3,Safari 27.3,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/150149
+2026-12-14,Safari,Apple,CVE-2026-145397,,,27.3,Safari 27.3,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/150149
+2026-12-14,Safari,Apple,CVE-2026-145377,,,27.3,Safari 27.3,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/150149
+2026-12-14,Safari,Apple,CVE-2026-132528,,,27.3,Safari 27.3,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/150149
+2026-12-14,Safari,Apple,CVE-2026-132525,,,27.3,Safari 27.3,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/150149
+2026-12-14,Safari,Apple,CVE-2026-132522,,,27.3,Safari 27.3,WebKit: Processing maliciously crafted web content may result in the disclosure of process memory,https://support.apple.com/en-us/150149
+2026-12-14,Safari,Apple,CVE-2026-132521,,,27.3,Safari 27.3,WebKit Storage: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/150149
+2026-12-14,Safari,Apple,CVE-2026-132520,,,27.3,Safari 27.3,WebKit Storage: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/150149
+2026-12-14,Safari,Apple,CVE-2026-132519,,,27.3,Safari 27.3,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/150149
+2026-12-14,Safari,Apple,CVE-2026-132518,,,27.3,Safari 27.3,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/150149
+2026-12-14,Safari,Apple,CVE-2026-132517,,,27.3,Safari 27.3,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/150149
+2026-12-14,Safari,Apple,CVE-2026-132515,,,27.3,Safari 27.3,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/150149
+2026-12-14,Safari,Apple,CVE-2026-132514,,,27.3,Safari 27.3,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/150149
+2026-12-14,Safari,Apple,CVE-2026-132513,,,27.3,Safari 27.3,WebRTC: Processing maliciously crafted web content may result in the disclosure of process memory,https://support.apple.com/en-us/150149
+2026-12-14,Safari,Apple,CVE-2026-132512,,,27.3,Safari 27.3,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/150149
+2026-12-14,Safari,Apple,CVE-2026-132509,,,27.3,Safari 27.3,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/150149
+2026-12-14,Safari,Apple,CVE-2026-132452,,,27.3,Safari 27.3,WebKit Process Model: Processing maliciously crafted web content may disclose sensitive user information,https://support.apple.com/en-us/150149
+2026-12-14,Safari,Apple,CVE-2026-132415,,,27.3,Safari 27.3,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/150149
+2026-12-14,Safari,Apple,CVE-2026-132411,,,27.3,Safari 27.3,WebKit: Processing maliciously crafted web content may lead to unexpected behavior,https://support.apple.com/en-us/150149
+2026-12-14,Safari,Apple,CVE-2026-132408,,,27.3,Safari 27.3,WebKit: Processing maliciously crafted web content may lead to an unexpected process crash,https://support.apple.com/en-us/150149
+2026-12-14,Safari,Apple,CVE-2026-132406,,,27.3,Safari 27.3,WebKit: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/150149
+2026-12-14,Safari,Apple,CVE-2026-132374,,,27.3,Safari 27.3,Safari Downloads: An app may bypass Gatekeeper checks,https://support.apple.com/en-us/150149
+2026-12-14,Safari,Apple,CVE-2026-132361,,,27.3,Safari 27.3,WebKit: An attacker with arbitrary read and write capability may be able to bypass Pointer Authentication,https://support.apple.com/en-us/150149
+2026-12-14,Safari,Apple,CVE-2026-125350,,,27.3,Safari 27.3,libxslt: Processing maliciously crafted web content may lead to memory corruption,https://support.apple.com/en-us/150149
 2026-12-11,Zed,Zed Industries,GHSA-v428-q8gr-cfpg,high,,1.3.5,GHSA-v428-q8gr-cfpg,Zed Agent Remote Code Execution via Malicious Configuration and Symlink Bypass,https://github.com/zed-industries/zed/security/advisories/GHSA-v428-q8gr-cfpg
 2026-12-08,Visual Studio Code,Microsoft,CVE-2026-145694,high,,1.149.1,GHSA-r9cv-jv78-67q5,Information Disclosure via Unescaped Filename in Markdown Preview Error Page,https://github.com/microsoft/vscode/security/advisories/GHSA-r9cv-jv78-67q5
 2026-12-08,Visual Studio Code,Microsoft,CVE-2026-139932,high,,1.149.1,GHSA-79rc-jp25-34c5,Agent network policy bypass for reserved localhost subdomains,https://github.com/microsoft/vscode/security/advisories/GHSA-79rc-jp25-34c5
