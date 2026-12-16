@@ -1,9 +1,9 @@
 month,product,vendor,fixes,critical,high,exploited,releases
-2026-12,Google Chrome,Google,502,27,282,0,2
+2026-12,Google Chrome,Google,738,49,478,0,3
 2026-12,macOS,Apple,323,,,0,3
 2026-12,Thunderbird,Mozilla,131,0,68,0,2
-2026-12,Firefox,Mozilla,115,0,62,0,2
-2026-12,Firefox ESR,Mozilla,104,0,67,0,2
+2026-12,Firefox,Mozilla,116,0,64,0,3
+2026-12,Firefox ESR,Mozilla,104,0,69,0,2
 2026-12,Safari,Apple,31,,,0,1
 2026-12,Visual Studio Code,Microsoft,5,0,5,0,1
 2026-12,Xcode,Apple,3,,,0,1
