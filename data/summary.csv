@@ -7,7 +7,7 @@ month,product,vendor,fixes,critical,high,exploited,releases
 2026-12,Safari,Apple,31,,,0,1
 2026-12,Visual Studio Code,Microsoft,5,0,5,0,1
 2026-12,Xcode,Apple,3,,,0,1
-2026-12,Zed,Zed Industries,1,0,1,0,1
+2026-12,Zed,Zed Industries,2,0,1,0,2
 2026-11,Google Chrome,Google,507,19,223,1,5
 2026-11,Thunderbird,Mozilla,226,1,122,0,4
 2026-11,Firefox,Mozilla,212,0,118,0,4

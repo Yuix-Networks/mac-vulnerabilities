@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-16",
+  "product": "Zed",
+  "vendor": "Zed Industries",
+  "id": "CVE-2026-44464",
+  "severity": "medium",
+  "exploited": "",
+  "fixed_in": "1.33.0",
+  "advisory": "GHSA-fg2v-xgf3-rxqp",
+  "title": "Insufficient sanitization and review of externally supplied Agent prompts in Zed",
+  "url": "https://github.com/zed-industries/zed/security/advisories/GHSA-fg2v-xgf3-rxqp"
+ },
+ {
   "date": "2026-12-15",
   "product": "Google Chrome",
   "vendor": "Google",
