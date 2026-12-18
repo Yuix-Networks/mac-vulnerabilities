@@ -1,4 +1,20 @@
 date,product,vendor,id,severity,exploited,fixed_in,advisory,title,url
+2026-12-17,Google Chrome,Google,CVE-2026-155257,,,159.0.8154.112,Chrome 159.0.8154.112,,https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html
+2026-12-17,Google Chrome,Google,CVE-2026-155256,,,159.0.8154.112,Chrome 159.0.8154.112,,https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html
+2026-12-17,Google Chrome,Google,CVE-2026-155255,,,159.0.8154.112,Chrome 159.0.8154.112,,https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html
+2026-12-17,Google Chrome,Google,CVE-2026-155254,,,159.0.8154.112,Chrome 159.0.8154.112,,https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html
+2026-12-17,Google Chrome,Google,CVE-2026-155253,,,159.0.8154.112,Chrome 159.0.8154.112,,https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html
+2026-12-17,Google Chrome,Google,CVE-2026-155252,,,159.0.8154.112,Chrome 159.0.8154.112,,https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html
+2026-12-17,Google Chrome,Google,CVE-2026-155251,,,159.0.8154.112,Chrome 159.0.8154.112,,https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html
+2026-12-17,Google Chrome,Google,CVE-2026-155250,,,159.0.8154.112,Chrome 159.0.8154.112,,https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html
+2026-12-17,Google Chrome,Google,CVE-2026-155249,,,159.0.8154.112,Chrome 159.0.8154.112,,https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html
+2026-12-17,Google Chrome,Google,CVE-2026-155248,,,159.0.8154.112,Chrome 159.0.8154.112,,https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html
+2026-12-17,Google Chrome,Google,CVE-2026-155247,,,159.0.8154.112,Chrome 159.0.8154.112,,https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html
+2026-12-17,Google Chrome,Google,CVE-2026-155246,,,159.0.8154.112,Chrome 159.0.8154.112,,https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html
+2026-12-17,Google Chrome,Google,CVE-2026-155245,,,159.0.8154.112,Chrome 159.0.8154.112,,https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html
+2026-12-17,Google Chrome,Google,CVE-2026-155244,,,159.0.8154.112,Chrome 159.0.8154.112,,https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html
+2026-12-17,Google Chrome,Google,CVE-2026-155243,,,159.0.8154.112,Chrome 159.0.8154.112,,https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html
+2026-12-17,Google Chrome,Google,CVE-2026-155242,,,159.0.8154.112,Chrome 159.0.8154.112,,https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html
 2026-12-16,Zed,Zed Industries,CVE-2026-44464,medium,,1.33.0,GHSA-fg2v-xgf3-rxqp,Insufficient sanitization and review of externally supplied Agent prompts in Zed,https://github.com/zed-industries/zed/security/advisories/GHSA-fg2v-xgf3-rxqp
 2026-12-15,Google Chrome,Google,CVE-2026-153331,high,,159.0.8154.107,Chrome 159.0.8154.107,Out of bounds write in V8,https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html
 2026-12-15,Google Chrome,Google,CVE-2026-153330,low,,159.0.8154.107,Chrome 159.0.8154.107,UI misrepresentation in Autofill,https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html
