@@ -1,4 +1,11 @@
 date,product,vendor,id,severity,exploited,fixed_in,advisory,title,url
+2026-12-21,macOS,Apple,CVE-2026-145443,,,Golden Gate 27.3.1,macOS Golden Gate 27.3.1,WebKit: A website may be able to determine a user's IP address with Private Relay turned on,https://support.apple.com/en-us/150285
+2026-12-21,macOS,Apple,CVE-2026-114015,,,Golden Gate 27.3.1,macOS Golden Gate 27.3.1,boringssl: An attacker in a privileged network position may be able to intercept network traffic,https://support.apple.com/en-us/150285
+2026-12-21,macOS,Apple,CVE-2026-114015,,,Tahoe 26.7.5,macOS Tahoe 26.7.5,boringssl: An attacker in a privileged network position may be able to intercept network traffic,https://support.apple.com/en-us/150286
+2026-12-21,macOS,Apple,CVE-2026-114015,,,Sequoia 15.8.5,macOS Sequoia 15.8.5,boringssl: An attacker in a privileged network position may be able to intercept network traffic,https://support.apple.com/en-us/150287
+2026-12-21,macOS,Apple,CVE-2026-114015,,,Sonoma 14.8.10,macOS Sonoma 14.8.10,boringssl: An attacker in a privileged network position may be able to intercept network traffic,https://support.apple.com/en-us/150288
+2026-12-21,Safari,Apple,CVE-2026-145443,,,27.3.1,Safari 27.3.1,WebKit: A website may be able to determine a user's IP address with Private Relay turned on,https://support.apple.com/en-us/150293
+2026-12-21,Safari,Apple,CVE-2026-114015,,,27.3.1,Safari 27.3.1,boringssl: An attacker in a privileged network position may be able to intercept network traffic,https://support.apple.com/en-us/150293
 2026-12-17,Google Chrome,Google,CVE-2026-155257,,,159.0.8154.112,Chrome 159.0.8154.112,,https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html
 2026-12-17,Google Chrome,Google,CVE-2026-155256,,,159.0.8154.112,Chrome 159.0.8154.112,,https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html
 2026-12-17,Google Chrome,Google,CVE-2026-155255,,,159.0.8154.112,Chrome 159.0.8154.112,,https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html
@@ -732,6 +739,7 @@ date,product,vendor,id,severity,exploited,fixed_in,advisory,title,url
 2026-12-14,macOS,Apple,CVE-2026-65387,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,AppleFSCompression: An app may be able to disclose kernel memory,https://support.apple.com/en-us/150145
 2026-12-14,macOS,Apple,CVE-2026-65386,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Audio: An app may be able to access sensitive user data,https://support.apple.com/en-us/150145
 2026-12-14,macOS,Apple,CVE-2026-43761,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,AppleRAID: Mounting a malicious disk image may cause unexpected system termination,https://support.apple.com/en-us/150145
+2026-12-14,macOS,Apple,CVE-2026-145449,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,ImageIO: Processing a maliciously crafted image may lead to unexpected app termination,https://support.apple.com/en-us/150145
 2026-12-14,macOS,Apple,CVE-2026-145426,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,AVEVideoEncoder: An app may be able to cause unexpected system termination or write kernel memory,https://support.apple.com/en-us/150145
 2026-12-14,macOS,Apple,CVE-2026-145421,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Secure Exclaves: An attacker may be able to elevate their privileges,https://support.apple.com/en-us/150145
 2026-12-14,macOS,Apple,CVE-2026-145419,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Accounts: An app may be able to access sensitive user data,https://support.apple.com/en-us/150145
@@ -853,7 +861,6 @@ date,product,vendor,id,severity,exploited,fixed_in,advisory,title,url
 2026-12-14,macOS,Apple,CVE-2026-114018,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Unmount Assistant: An app may be able to disclose process memory,https://support.apple.com/en-us/150145
 2026-12-14,macOS,Apple,CVE-2026-114017,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,LoginWindow: An app may be able to gain root privileges,https://support.apple.com/en-us/150145
 2026-12-14,macOS,Apple,CVE-2026-114016,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Storage: An app may be able to access user-sensitive data,https://support.apple.com/en-us/150145
-2026-12-14,macOS,Apple,CVE-2026-114015,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,ImageIO: Processing a maliciously crafted image may lead to unexpected app termination,https://support.apple.com/en-us/150145
 2026-12-14,macOS,Apple,CVE-2026-114009,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,xar: Processing a maliciously crafted file may lead to heap corruption,https://support.apple.com/en-us/150145
 2026-12-14,macOS,Apple,CVE-2026-114007,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,Local Authentication: An app may be able to access sensitive user data,https://support.apple.com/en-us/150145
 2026-12-14,macOS,Apple,CVE-2026-114003,,,Sequoia 15.8.4,macOS Sequoia 15.8.4,PackageKit: An attacker may gain access to protected parts of the file system,https://support.apple.com/en-us/150145
